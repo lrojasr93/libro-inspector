@@ -1,0 +1,103 @@
+{
+ "fichas": [
+  {"et": 1, "t": "Qué define el Plan de convivencia", "r": "El Plan de Gestión de la Convivencia Educativa define objetivos, estrategias, acciones concretas y metas. Incluye promover el bienestar y la salud mental, prevenir la conducta suicida y prevenir el consumo de drogas, alcohol y tabaco.", "s": [["conv_ori21809", "p. 12"]]},
+  {"et": 2, "t": "Jornada del asistente público", "r": "En los Servicios Locales, la jornada de los asistentes no supera 44 horas semanales con un mismo empleador. El traslado en el día entre establecimientos del mismo empleador cuenta como tiempo trabajado, y su costo lo asume el empleador.", "s": [["l21109", "art. 39"]]},
+  {"et": 3, "t": "Violencia de terceros: medidas correctivas", "r": "Si la denuncia por Ley Karin es por violencia de terceros, como apoderados o proveedores, las conclusiones de la investigación incluyen las medidas correctivas que adoptará el empleador respecto de la causa que generó la denuncia.", "s": [["l21643", "art. 211-C Código del Trabajo"]]},
+  {"et": 3, "t": "Denuncia directa a la Inspección", "r": "Si un trabajador denuncia ante la Inspección del Trabajo, esta pide al empleador las medidas de resguardo en un plazo máximo de dos días hábiles. Quien coordina el equipo debe estar listo para proponer cómo separar espacios o redistribuir turnos.", "s": [["l21643", "art. 211-B bis Código del Trabajo"]]},
+  {"et": 4, "t": "Riesgos psicosociales en el protocolo", "r": "El protocolo de prevención de Ley Karin debe identificar peligros y evaluar riesgos psicosociales con perspectiva de género, fijar medidas de prevención con objetivos medibles, e informar y capacitar a los trabajadores sobre riesgos, derechos y responsabilidades.", "s": [["l21643", "art. 211-A Código del Trabajo"]]}
+ ],
+ "preguntas": [
+  {"n": 1, "et": 1, "q": "Según las orientaciones de Mineduc, ¿qué debe definir el Plan de Gestión de la Convivencia Educativa?", "o": ["Solo el calendario de actos", "La lista de sanciones del año", "Objetivos, estrategias, acciones concretas y metas", "Los turnos de patio de inspectoría"], "c": 2, "e": "El plan define objetivos, estrategias, acciones y metas, e incluye bienestar, salud mental y prevención.", "s": [["conv_ori21809", "p. 12"]]},
+  {"n": 1, "et": 2, "q": "Según la Ley Karin, ¿qué es la violencia en el trabajo ejercida por terceros?", "o": ["Conductas que afectan a los trabajadores con ocasión de su trabajo, provenientes de clientes, proveedores o usuarios, entre otros", "Solo las agresiones entre compañeros de trabajo", "Las discusiones entre estudiantes", "Las faltas del empleador a la jornada"], "c": 0, "e": "La ley la define por su origen: personas externas como clientes, proveedores o usuarios.", "s": [["l21643", "art. 2 letra c Código del Trabajo"]]},
+  {"n": 1, "et": 2, "q": "Quieres postular a un cargo de categoría técnica en un Servicio Local. ¿Qué exige la Ley 21.109?", "o": ["Solo licencia de educación básica", "Título técnico de nivel superior de al menos cuatro semestres, o título técnico de nivel medio", "Título profesional de ocho semestres", "Ningún requisito de estudios"], "c": 1, "e": "Así lo establece el art. 7 para la categoría técnica.", "s": [["l21109", "art. 7"]]},
+  {"n": 2, "et": 3, "q": "Una inspectora de tu equipo denunció acoso directamente ante la Inspección del Trabajo. ¿En qué plazo esta pide al empleador las medidas de resguardo?", "o": ["Treinta días", "Quince días hábiles", "Cuando termine la investigación", "Máximo dos días hábiles"], "c": 3, "e": "La Inspección del Trabajo solicita las medidas en un plazo máximo de dos días hábiles.", "s": [["l21643", "art. 211-B bis Código del Trabajo"]]},
+  {"n": 2, "et": 4, "q": "Una investigación por Ley Karin trata la violencia de un apoderado contra un inspector. ¿Qué deben contener sus conclusiones?", "o": ["La expulsión del hijo del apoderado", "Las medidas correctivas que adoptará el empleador respecto de la causa", "Una multa al apoderado", "Nada, porque el apoderado no es trabajador"], "c": 1, "e": "En violencia de terceros, la ley pide medidas correctivas del empleador sobre la causa de la denuncia.", "s": [["l21643", "art. 211-C Código del Trabajo"]]}
+ ],
+ "casos": [
+  {"n": 2, "et": 3, "titulo": "Audios ofensivos de un apoderado", "intro": "Coordinas el equipo de inspectoría de un liceo de un Servicio Local. Un inspector nuevo te muestra seis audios de WhatsApp que un apoderado le ha enviado en dos semanas, con insultos y descalificaciones por haber registrado los atrasos de su hijo.",
+   "pasos": [
+    {"q": "¿Qué haces primero?", "o": [
+     {"t": "Le digo que no le dé importancia, que es parte del trabajo.", "p": 0, "f": "Minimiza una posible violencia en el trabajo."},
+     {"t": "Lo escucho, valido lo que siente y le pido que guarde los audios como respaldo.", "p": 2, "f": "Contención y resguardo de antecedentes."},
+     {"t": "Llamo al apoderado para encararlo.", "p": 0, "f": "Puede escalar el conflicto y no sigue un canal formal."}]},
+    {"q": "¿Qué marco aplica?", "o": [
+     {"t": "Ninguno, porque son mensajes privados.", "p": 0, "f": "Afectan al trabajador con ocasión de su trabajo."},
+     {"t": "Solo el reglamento de convivencia de estudiantes.", "p": 1, "f": "El reglamento aplica, pero también la Ley Karin."},
+     {"t": "Violencia en el trabajo ejercida por terceros: el protocolo de Ley Karin y los protocolos del reglamento interno.", "p": 2, "f": "Así se protege al trabajador y se aborda la conducta del apoderado."}]},
+    {"q": "Si se presenta la denuncia, ¿qué puedes proponer al empleador?", "o": [
+     {"t": "Medidas como que la comunicación con ese apoderado pase por otro canal formal y no por el celular del inspector.", "p": 2, "f": "Es una medida correctiva sobre la causa de la denuncia."},
+     {"t": "Cambiar al inspector a otro colegio sin consultarle.", "p": 0, "f": "Las medidas no pueden menoscabar sus derechos ni imponerse sin su acuerdo."},
+     {"t": "Que el inspector deje de registrar atrasos de ese estudiante.", "p": 0, "f": "Cede ante la presión y afecta el registro."}]}
+   ],
+   "claves": ["Contener y resguardar antecedentes.", "Es violencia de terceros.", "Activar protocolos Ley Karin y del reglamento.", "Medidas correctivas sobre la causa."],
+   "s": [["l21643", "arts. 2 letra c y 211-C Código del Trabajo"], ["l21109", "art. 2"]]},
+  {"n": 1, "et": 3, "titulo": "Inducción en marzo", "intro": "Llega a tu equipo un inspector recién contratado en un liceo de un Servicio Local. Empieza mañana con turno de entrada y recreo. Tienes una hora para su inducción.",
+   "pasos": [
+    {"q": "¿Qué priorizas?", "o": [
+     {"t": "Le cuento anécdotas de los estudiantes más complicados.", "p": 0, "f": "Genera prejuicios y expone a estudiantes."},
+     {"t": "Le muestro dónde está el reglamento y lo dejo leer solo.", "p": 1, "f": "Es un recurso, pero solo no basta para su primer turno."},
+     {"t": "Los protocolos clave de su turno, su rol en emergencias y cómo registrar y reportar.", "p": 2, "f": "Es lo que necesita para actuar bien desde el primer día."}]},
+    {"q": "Te pregunta qué puede hacer si un día lo agreden o lo acosan. ¿Qué le dices?", "o": [
+     {"t": "Que lo resuelva conversando con el agresor.", "p": 0, "f": "No le das los canales que la ley asegura."},
+     {"t": "Le explico el protocolo de Ley Karin del empleador y los canales para denunciar.", "p": 2, "f": "Conocer los canales es parte de la prevención."},
+     {"t": "Que me avise a mí y yo veo.", "p": 1, "f": "Está bien que acuda a ti, pero debe conocer los canales formales."}]},
+    {"q": "¿Qué recurso le dejas a mano?", "o": [
+     {"t": "El mapeo de redes del territorio: salud, oficinas de la niñez, Carabineros y otras.", "p": 2, "f": "Facilita derivar y orientar a la comunidad."},
+     {"t": "Mi número personal, para todo.", "p": 1, "f": "Ayuda, pero no reemplaza las redes formales."},
+     {"t": "Nada: aprenderá con la práctica.", "p": 0, "f": "Una mala inducción aumenta errores."}]}
+   ],
+   "claves": ["Inducción en protocolos y rol en emergencias.", "Conocer los canales de Ley Karin.", "Mapeo de redes a mano.", "Registro y reporte desde el día uno."],
+   "s": [["l21643", "art. 211-A Código del Trabajo"], ["conv_ori21809", "p. 11"], ["lid_crit", "p. 11"]]},
+  {"n": 2, "et": 4, "titulo": "Un equipo agotado", "intro": "Tras un semestre con varias peleas y dos evacuaciones, tu equipo de inspectoría está agotado: hay licencias médicas y tensión entre colegas. La dirección te pide una propuesta.",
+   "pasos": [
+    {"q": "¿Por dónde empiezas?", "o": [
+     {"t": "Un diagnóstico participativo sobre el bienestar del equipo, con indicadores y metas acordadas.", "p": 2, "f": "Las orientaciones Mineduc proponen diagnosticar también el bienestar de los equipos."},
+     {"t": "Pido a cada uno que se esfuerce más.", "p": 0, "f": "No aborda las causas."},
+     {"t": "Hago una reunión para que se desahoguen.", "p": 1, "f": "Ayuda, pero no reemplaza un diagnóstico y un plan."}]},
+    {"q": "¿Cómo planteas las medidas?", "o": [
+     {"t": "Como buenas intenciones generales.", "p": 0, "f": "Sin objetivos no se puede evaluar."},
+     {"t": "Con objetivos medibles y acordes a los riesgos detectados, en línea con el protocolo de prevención.", "p": 2, "f": "La Ley Karin pide medidas de prevención con objetivos medibles."},
+     {"t": "Solo con capacitaciones externas.", "p": 1, "f": "La capacitación es parte, pero no la única medida."}]},
+    {"q": "¿Qué incluyes para el autocuidado del equipo?", "o": [
+     {"t": "Nada: el autocuidado es personal.", "p": 0, "f": "El cuidado de los equipos también es institucional."},
+     {"t": "Turnos dobles para cubrir las licencias.", "p": 0, "f": "Aumenta el desgaste."},
+     {"t": "Acciones de autocuidado de equipos e inducción en primeros auxilios psicológicos.", "p": 2, "f": "Mineduc las incluye en la preparación de los equipos."}]}
+   ],
+   "claves": ["Diagnosticar el bienestar del equipo.", "Medidas con objetivos medibles.", "Autocuidado institucional.", "Primeros auxilios psicológicos."],
+   "s": [["conv_ori21809", "p. 14"], ["l21643", "art. 211-A Código del Trabajo"], ["lid_crit", "p. 15"]]},
+  {"n": 1, "et": 4, "titulo": "Capacitación en vacaciones de invierno", "intro": "Trabajas en un liceo de un Servicio Local. El Servicio convoca al equipo de asistentes a una capacitación durante las vacaciones de invierno. Un inspector reclama que «en vacaciones no pueden pedirle nada».",
+   "pasos": [
+    {"q": "¿Qué le explicas?", "o": [
+     {"t": "Que la Ley 21.109 permite convocar a capacitación durante esos períodos, hasta por tres semanas consecutivas.", "p": 2, "f": "Así lo dice el art. 41."},
+     {"t": "Que tiene razón y no debe ir.", "p": 0, "f": "La ley sí lo permite."},
+     {"t": "Que debe ir porque lo dice el director.", "p": 1, "f": "Debe ir, pero el fundamento es la ley, no solo la orden."}]},
+    {"q": "Otra asistente pregunta si su labor de aseo al inicio del año le quita días de feriado. ¿Qué respondes?", "o": [
+     {"t": "Que pierde esos días.", "p": 0, "f": "La ley los compensa."},
+     {"t": "Que quienes hacen labores esenciales pueden ser llamadas a trabajar, y esos días se compensan en otra época del año.", "p": 2, "f": "Es lo que establece el art. 41."},
+     {"t": "Que se los pagarán como horas extra.", "p": 1, "f": "La ley habla de compensar los días."}]},
+    {"q": "¿Cómo cierras el tema con el equipo?", "o": [
+     {"t": "Les digo que pregunten a otra persona.", "p": 0, "f": "Pierdes la oportunidad de aclarar."},
+     {"t": "Lo dejo pasar, porque igual irán.", "p": 1, "f": "Quedan dudas que generan malestar."},
+     {"t": "Comparto la información por un canal formal y los oriento a dirigir sus dudas a quien corresponda en el Servicio.", "p": 2, "f": "Información clara y conducto formal."}]}
+   ],
+   "claves": ["Capacitación en vacaciones hasta tres semanas.", "Labores esenciales con días compensados.", "Explicar con fundamento legal.", "Canal formal para dudas."],
+   "s": [["l21109", "art. 41"]]},
+  {"n": 2, "et": 3, "titulo": "Aportar al Plan de convivencia", "intro": "El director pide a inspectoría aportes para actualizar el Plan de Gestión de la Convivencia Educativa. Coordinas el equipo y tienes los registros de atrasos e incidentes del año.",
+   "pasos": [
+    {"q": "¿Qué aportas?", "o": [
+     {"t": "Los registros de hechos sistematizados: cuándo, dónde y qué tipo de incidentes ocurren.", "p": 2, "f": "Datos objetivos ayudan a definir metas y acciones."},
+     {"t": "Una lista con los nombres de los estudiantes más conflictivos.", "p": 0, "f": "Expone a estudiantes y no sirve para un plan."},
+     {"t": "Opiniones generales del equipo.", "p": 1, "f": "Aportan, pero sin datos no se pueden fijar metas."}]},
+    {"q": "¿Qué contenidos debe tener el plan?", "o": [
+     {"t": "Solo sanciones más severas.", "p": 0, "f": "El plan no es un listado de sanciones."},
+     {"t": "Objetivos, estrategias, acciones concretas y metas, incluyendo bienestar, salud mental y prevención del consumo.", "p": 2, "f": "Así lo indican las orientaciones de la Ley 21.809."},
+     {"t": "Actividades recreativas.", "p": 1, "f": "Pueden ser parte, pero no reemplazan el resto."}]},
+    {"q": "¿Cómo llegan los resultados al Consejo Escolar?", "o": [
+     {"t": "El director, a través del coordinador/a de convivencia, presenta un informe con los principales resultados y propuestas.", "p": 2, "f": "Es el mecanismo de las orientaciones de la Ley 21.809."},
+     {"t": "Inspectoría los presenta por su cuenta.", "p": 1, "f": "Aportas, pero el informe lo presenta la dirección."},
+     {"t": "No es necesario informarlos.", "p": 0, "f": "El Consejo Escolar debe conocerlos."}]}
+   ],
+   "claves": ["Aportar registros sistematizados.", "Objetivos, estrategias, acciones y metas.", "Incluye bienestar y prevención.", "Informe al Consejo Escolar."],
+   "s": [["conv_ori21809", "pp. 7 y 12"]]}
+ ]
+}

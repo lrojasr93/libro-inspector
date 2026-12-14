@@ -1,0 +1,99 @@
+{
+  "fuentes": {
+    "l21325": { "n": "Ley 21.325 de Migración y Extranjería (2021)", "org": "BCN · Ley Chile", "u": "https://www.bcn.cl/leychile/navegar?idNorma=1158549" },
+    "l19253": { "n": "Ley 19.253 sobre protección, fomento y desarrollo de los pueblos indígenas (Ley Indígena)", "org": "BCN · Ley Chile", "u": "https://www.bcn.cl/leychile/navegar?idNorma=30620" },
+    "div_ipe": { "n": "Identificador Provisorio Escolar (IPE) e Identificador Provisorio del Apoderado (IPA) para personas extranjeras", "org": "ChileAtiende", "u": "https://www.chileatiende.gob.cl/fichas/49443-identificador-provisorio-escolar-ipe-para-personas-extranjeras" },
+    "div_ipe_ayuda": { "n": "Solicitud de Identificador Provisorio Escolar (IPE) e Identificador Provisorio de Apoderado (IPA)", "org": "Mineduc · Ayuda Mineduc", "u": "https://ayudamineduc.cl/ficha/solicitud-de-identificador-provisorio-escolar-ipe-e-identificador-provisorio-de-apoderado-ipa" },
+    "div_politica": { "n": "Actualización de la Política de Niños, Niñas y Estudiantes Extranjeros (2024)", "org": "Mineduc", "u": "https://www.mineduc.cl/wp-content/uploads/sites/19/2024/01/23.01.23-Documento-Poli%CC%81tica-Estudiantes-extranjeros-digital.pdf" },
+    "div_claves": { "n": "Comunidades educativas inclusivas: claves para la acción (2019)", "org": "Mineduc", "u": "https://migrantes.mineduc.cl/wp-content/uploads/sites/88/2020/03/Comunidades-Educativas-Inclusivas_Claves-la-acci%C3%B3n.pdf" },
+    "div_c812": { "n": "Seremi de Educación de Coquimbo: difusión de la Circular 812 de la Superintendencia de Educación sobre identidad de género", "org": "Mineduc · Seremi Coquimbo", "u": "https://coquimbo.mineduc.cl/2023/03/31/difunden-el-derecho-a-la-identidad-de-genero-de-ninas-ninos-y-adolescentes-en-establecimientos-educacionales-en-el-dia-internacional-de-la-visibilidad-transgenero/" },
+    "div_lgtbi": { "n": "Inclusión de los niños, niñas y estudiantes LGTBI (Circular 812, procedimiento de reconocimiento)", "org": "Mineduc · Ayuda Mineduc", "u": "https://www.ayudamineduc.cl/ficha/inclusion-de-los-ninos-ninas-y-estudiantes-lgtbi" }
+  },
+  "fichas": [
+    { "t": "Estudiantes migrantes: derecho a estudiar", "r": "El Estado garantiza a los extranjeros menores de edad el acceso a la educación parvularia, básica y media. Ese derecho no puede negarse ni limitarse por su condición migratoria irregular.", "s": [["l21325", "art. 17"]] },
+    { "t": "IPE: identificador provisorio escolar", "r": "Es un número único que entrega el Mineduc a estudiantes extranjeros sin RUN chileno. Se pide en línea o en una oficina Ayuda Mineduc, y se puede solicitar aunque el niño no tenga documento.", "s": [["div_ipe"]] },
+    { "t": "Con IPE, los mismos derechos", "r": "El estudiante con IPE tiene los mismos derechos que cualquier estudiante chileno en alimentación, textos, seguro y pase escolar. El IPE también permite certificar estudios y rendir exámenes de validación.", "s": [["div_ipe_ayuda"]] },
+    { "t": "Interculturalidad", "r": "La Ley General de Educación pide reconocer y valorar a cada estudiante en su especificidad cultural y de origen, considerando su lengua, cosmovisión e historia.", "s": [["lge", "art. 3 letra m"]] },
+    { "t": "Pueblos originarios", "r": "La Ley 19.253 reconoce, entre otros, a los pueblos Mapuche, Aimara, Rapa Nui, Atacameño, Quechua, Colla, Diaguita, Chango, Kawashkar, Yagán y Selk'nam. La discriminación manifiesta e intencionada contra indígenas se sanciona con multa.", "s": [["l19253", "arts. 1 y 8"]] },
+    { "t": "Motivos de discriminación", "r": "La Ley 20.609 nombra, entre otros: raza o etnia, nacionalidad, situación socioeconómica, idioma, religión, sexo, orientación sexual, identidad y expresión de género, apariencia personal, enfermedad o discapacidad.", "s": [["l20609", "art. 2"]] },
+    { "t": "Aislar también es acoso", "r": "El acoso escolar es agresión u hostigamiento reiterado entre estudiantes que provoca maltrato, humillación o fundado temor. La ley incluye el aislamiento injustificado y el ignorar deliberadamente a un estudiante.", "s": [["lge", "art. 16 B"]] },
+    { "t": "Estudiantes trans: Circular 812", "r": "Los adultos deben usar el nombre social del estudiante en los espacios educativos; el nombre legal se usa en documentos oficiales. Puede usar el uniforme que considere acorde a su identidad y se le dan facilidades para el uso de baños.", "s": [["div_c812"]] },
+    { "t": "Reconocimiento de identidad de género", "r": "Se solicita una entrevista con el director/a, que debe concretarse en un máximo de 5 días hábiles. Los acuerdos, medidas y plazos quedan en un acta simple firmada. El procedimiento debe estar en el reglamento interno.", "s": [["div_lgtbi"]] }
+  ],
+  "preguntas": [
+    { "n": 1, "q": "Una familia extranjera sin documentos chilenos pide matricular a su hijo. ¿Qué corresponde?", "o": ["Rechazar la matrícula hasta que regularice su situación", "Aceptarlo solo como alumno oyente", "Orientarla: el niño tiene derecho a estudiar sin importar su situación migratoria y puede solicitar el IPE", "Pedirle un certificado de residencia definitiva"], "c": 2, "e": "La Ley 21.325 prohíbe negar o limitar el acceso a la educación por condición migratoria irregular.", "s": [["l21325", "art. 17"], ["div_ipe"]] },
+    { "n": 1, "q": "¿Qué es el IPE?", "o": ["Un permiso de residencia", "Un número único que entrega el Mineduc a estudiantes extranjeros sin RUN", "Un certificado de notas", "Un beneficio de alimentación"], "c": 1, "e": "El IPE permite incorporarse al sistema escolar mientras no se tiene RUN.", "s": [["div_ipe"]] },
+    { "n": 1, "q": "Un estudiante con IPE pregunta si puede recibir almuerzo escolar. ¿Qué le respondes?", "o": ["Sí: tiene los mismos derechos que cualquier estudiante chileno en alimentación, textos, seguro y pase escolar", "No, hasta que tenga RUN", "Solo si su familia paga", "Solo recibe textos escolares"], "c": 0, "e": "Ayuda Mineduc señala que los estudiantes con IPE tienen los mismos derechos en esos beneficios.", "s": [["div_ipe_ayuda"]] },
+    { "n": 1, "q": "Un grupo deja de hablarle a una compañera y la excluye a propósito de todo, desde hace semanas. ¿Cómo lo entiendes?", "o": ["Es normal: no hay agresión física", "Solo sería acoso si pasara por redes sociales", "Es un asunto solo de las familias", "Puede ser acoso escolar: la ley incluye el aislamiento injustificado y el ignorar deliberadamente"], "c": 3, "e": "El artículo 16 B de la LGE incluye esas conductas cuando son reiteradas.", "s": [["lge", "art. 16 B"]] },
+    { "n": 1, "q": "Un estudiante se burla del acento de un compañero migrante. ¿Qué haces?", "o": ["Te ríes para bajar la tensión", "Detienes la burla, recuerdas que nadie puede ser discriminado y registras según el reglamento interno", "Le pides al estudiante migrante que hable menos", "No intervienes porque es una broma"], "c": 1, "e": "La nacionalidad y el idioma son motivos de discriminación arbitraria según la Ley 20.609.", "s": [["l20609", "art. 2"], ["lge", "art. 10 letra a"]] },
+    { "n": 1, "q": "¿Qué principio de la LGE pide valorar a cada estudiante en su especificidad cultural y de origen?", "o": ["Calidad", "Flexibilidad", "Interculturalidad", "Responsabilidad"], "c": 2, "e": "Es el principio de interculturalidad del artículo 3.", "s": [["lge", "art. 3 letra m"]] },
+    { "n": 2, "q": "¿En qué plazo se presenta la acción de no discriminación de la Ley 20.609?", "o": ["30 días hábiles desde el hecho", "6 meses desde el hecho", "No tiene plazo", "90 días corridos desde el hecho o desde que se conoció, y nunca después de un año"], "c": 3, "e": "El artículo 5 fija 90 días corridos, con un máximo de un año desde el acto.", "s": [["l20609", "art. 5"]] },
+    { "n": 2, "q": "Según la Circular 812, ¿qué nombre se usa para un estudiante trans?", "o": ["El nombre social en los espacios educativos y el nombre legal en los documentos oficiales", "Siempre el nombre legal", "El que decida cada profesor", "El nombre social solo si el apoderado firma ante notario"], "c": 0, "e": "La circular pide a los adultos usar el nombre social y reservar el legal para documentos oficiales.", "s": [["div_c812"]] },
+    { "n": 2, "q": "Un estudiante trans pide una entrevista para el reconocimiento de su identidad de género. ¿En qué plazo debe facilitarla el establecimiento?", "o": ["30 días corridos", "Un máximo de 5 días hábiles", "Al final del semestre", "No hay plazo"], "c": 1, "e": "Ayuda Mineduc indica un plazo máximo de 5 días hábiles.", "s": [["div_lgtbi"]] },
+    { "n": 2, "q": "¿Cómo sanciona la Ley 19.253 la discriminación manifiesta e intencionada contra personas indígenas?", "o": ["No tiene sanción", "Con amonestación verbal", "Como falta, con multa de uno a cinco ingresos mínimos mensuales", "Con expulsión del país"], "c": 2, "e": "El artículo 8 la define como falta sancionada con multa.", "s": [["l19253", "art. 8"]] }
+  ],
+  "casos": [
+    {
+      "n": 1,
+      "titulo": "Llega Jean",
+      "intro": "La mamá de Jean, de 10 años, llega a portería. Vienen de Haití, Jean habla poco español y no tienen documentos chilenos. Ella pregunta si su hijo puede estudiar en el colegio.",
+      "pasos": [
+        { "q": "¿Qué le respondes?", "o": [
+          { "t": "Le das el número 101 y le dices que vuelva cuando tenga todo resuelto.", "p": 1, "f": "Das un dato útil, pero no la orientas ni la acoges." },
+          { "t": "La recibes con respeto, la llevas con quien gestiona la matrícula y le informas que Jean puede estudiar y solicitar el IPE en línea o en Ayuda Mineduc.", "p": 2, "f": "Correcto: el acceso no depende de la situación migratoria." },
+          { "t": "Le dices que sin RUT no se puede matricular.", "p": 0, "f": "Es falso y niega un derecho garantizado por la ley." }
+        ] },
+        { "q": "En sus primeros días, Jean pasa los recreos solo. ¿Qué haces?", "o": [
+          { "t": "Lo observas de lejos sin intervenir.", "p": 1, "f": "Observar ayuda, pero la acogida requiere acciones." },
+          { "t": "Le dices que debe aprender español rápido si quiere tener amigos.", "p": 0, "f": "Desvaloriza su lengua materna y lo responsabiliza de su aislamiento." },
+          { "t": "Lo saludas, le das la bienvenida y coordinas con el profesor jefe un acompañamiento entre pares.", "p": 2, "f": "Bien: saludar, acoger y la tutoría entre pares favorecen la pertenencia." }
+        ] },
+        { "q": "Escuchas que unos compañeros le ponen apodos por su color de piel. ¿Qué haces?", "o": [
+          { "t": "Detienes la situación, registras el hecho y lo informas al coordinador/a de convivencia educativa para aplicar el reglamento y acciones formativas.", "p": 2, "f": "Correcto: es discriminación por raza o etnia y debe gestionarse." },
+          { "t": "Les pides que no lo hagan más, sin registrar nada.", "p": 1, "f": "Detenerlo está bien, pero sin registro no hay seguimiento." },
+          { "t": "Le dices a Jean que no se lo tome tan en serio.", "p": 0, "f": "Minimiza la discriminación y deja solo al afectado." }
+        ] }
+      ],
+      "claves": ["El acceso a la educación no depende de la situación migratoria", "Orientar sobre el IPE", "Acoger y favorecer la pertenencia", "Detener, registrar e informar la discriminación"],
+      "s": [["l21325", "art. 17"], ["div_ipe"], ["div_claves"], ["l20609", "art. 2"], ["c482"]]
+    },
+    {
+      "n": 2,
+      "titulo": "«Me llamo Camila»",
+      "intro": "Camila, de 15 años, es una estudiante trans de 1° medio. Te cuenta que un adulto la sigue llamando por su nombre legal frente al curso y que, desde entonces, algunos compañeros se burlan de ella en el patio.",
+      "pasos": [
+        { "q": "¿Qué le respondes?", "o": [
+          { "t": "La escuchas con respeto, la llamas por su nombre social y le explicas que puede pedir una entrevista con la dirección para el reconocimiento de su identidad de género.", "p": 2, "f": "Bien: acoges y orientas hacia el procedimiento formal." },
+          { "t": "La escuchas, pero le dices que tú no puedes hacer nada.", "p": 1, "f": "Escuchar ayuda, pero puedes orientarla sobre cómo pedir el reconocimiento." },
+          { "t": "Le dices que mientras no cambie su nombre legal se usará ese.", "p": 0, "f": "La Circular 812 pide usar el nombre social en los espacios educativos." }
+        ] },
+        { "q": "Ves a los compañeros burlándose de ella en el patio. ¿Qué haces?", "o": [
+          { "t": "Le sugieres a Camila que evite el patio.", "p": 0, "f": "La aísla a ella en vez de detener la conducta." },
+          { "t": "Detienes la burla, registras el hecho e informas al coordinador/a de convivencia educativa.", "p": 2, "f": "Correcto: la identidad de género es un motivo de discriminación arbitraria." },
+          { "t": "Hablas con los compañeros, pero no lo registras.", "p": 1, "f": "Sin registro no se puede dar seguimiento si se repite." }
+        ] },
+        { "q": "La dirección firmó un acta con medidas de apoyo para Camila. ¿Cuál es tu rol?", "o": [
+          { "t": "Esperas una instrucción escrita para cada situación antes de usar su nombre social.", "p": 1, "f": "El acta ya fija las medidas; aplícalas y consulta solo las dudas." },
+          { "t": "Comentas el caso con otros apoderados para que «entiendan».", "p": 0, "f": "Expone a la estudiante y puede afectar su bienestar." },
+          { "t": "Aplicas los acuerdos en tu trabajo diario, como usar su nombre social, y consultas a la dirección ante dudas.", "p": 2, "f": "Bien: los acuerdos se cumplen en la práctica cotidiana." }
+        ] }
+      ],
+      "claves": ["Escuchar y usar el nombre social", "Orientar sobre la entrevista con la dirección", "Detener y registrar la discriminación", "Aplicar las medidas del acta"],
+      "s": [["div_c812"], ["div_lgtbi"], ["l20609", "art. 2"], ["l21809"]]
+    }
+  ],
+  "vf": [
+    { "a": "Un niño extranjero puede matricularse aunque su familia esté en situación migratoria irregular.", "v": true, "e": "La Ley 21.325 prohíbe negar o limitar ese derecho por la condición migratoria.", "s": [["l21325", "art. 17"]] },
+    { "a": "El IPE solo puede pedirse si el niño tiene pasaporte vigente.", "v": false, "e": "ChileAtiende indica que, si el menor no tiene documento, igual puede solicitar el IPE.", "s": [["div_ipe"]] },
+    { "a": "La Ley 20.609 incluye la nacionalidad y el idioma entre los motivos de discriminación arbitraria.", "v": true, "e": "Ambos aparecen en la lista del artículo 2.", "s": [["l20609", "art. 2"]] },
+    { "a": "Ignorar deliberadamente y de forma reiterada a un estudiante nunca es acoso escolar.", "v": false, "e": "La LGE lo incluye expresamente como forma de acoso escolar.", "s": [["lge", "art. 16 B"]] },
+    { "a": "La Ley 19.253 reconoce al pueblo Selk'nam entre los pueblos indígenas de Chile.", "v": true, "e": "El artículo 1 lo menciona en su texto vigente.", "s": [["l19253", "art. 1"]] },
+    { "a": "Según la Circular 812, el uniforme de un estudiante trans depende de su sexo registral.", "v": false, "e": "Puede usar el uniforme o ropa deportiva que considere acorde a su identidad de género.", "s": [["div_c812"]] },
+    { "a": "La política de estudiantes extranjeros del Mineduc señala que los certificados de estudios no pueden condicionarse a la regularidad migratoria.", "v": true, "e": "Así lo indica la actualización de la política (2024).", "s": [["div_politica"]] },
+    { "a": "La interculturalidad implica pedir a los estudiantes que dejen de lado su lengua materna.", "v": false, "e": "La LGE y la política Mineduc piden valorar la lengua materna junto al aprendizaje del español.", "s": [["lge", "art. 3 letra m"], ["div_politica"]] }
+  ],
+  "orden": [
+    { "t": "Ordena los pasos para orientar a una familia extranjera sin RUN que quiere matricular a su hijo.", "pasos": ["Recibir a la familia con respeto e informarle que el niño tiene derecho a estudiar", "Llevarla con quien gestiona la matrícula en el establecimiento", "Orientarla a solicitar el IPE en línea o en una oficina Ayuda Mineduc", "Con el IPE, matricular al estudiante en el curso que corresponde", "Dar la bienvenida al estudiante y acompañar sus primeros días"], "e": "Primero se garantiza el derecho y la orientación; el IPE permite formalizar el ingreso y luego viene la acogida.", "s": [["l21325", "art. 17"], ["div_ipe"], ["div_ipe_ayuda"], ["div_claves"]] },
+    { "t": "Ordena el procedimiento para el reconocimiento de la identidad de género de un estudiante trans en el colegio.", "pasos": ["El estudiante o su familia pide una entrevista con el director/a", "El establecimiento facilita la reunión en un máximo de 5 días hábiles", "Se levanta un acta simple con acuerdos, medidas, plazos y seguimiento", "Todas las partes firman el acta y se entrega copia a quien lo solicitó", "La comunidad educativa aplica las medidas acordadas"], "e": "Es el procedimiento descrito por Ayuda Mineduc para la Circular 812.", "s": [["div_lgtbi"]] }
+  ]
+}

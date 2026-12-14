@@ -1,0 +1,449 @@
+{
+ "fuentes": {},
+ "etapas": {
+  "f141": 1,
+  "f150": 1,
+  "f142": 2,
+  "f143": 2,
+  "f144": 3,
+  "f146": 3,
+  "f147": 3,
+  "f148": 3,
+  "f145": 4,
+  "f149": 4,
+  "f151": 4,
+  "p154": 1,
+  "p147": 2,
+  "p157": 2,
+  "p148": 3,
+  "p151": 3,
+  "p153": 3,
+  "p155": 3,
+  "p149": 4,
+  "p150": 4,
+  "p152": 4,
+  "p156": 4,
+  "c28": 3,
+  "c29": 4,
+  "r117": 2,
+  "r113": 3,
+  "r114": 3,
+  "r116": 3,
+  "r118": 3,
+  "r119": 3,
+  "r120": 3,
+  "r111": 4,
+  "r112": 4,
+  "r115": 4
+ },
+ "lecturas": [
+  {
+   "et": 1,
+   "t": "Primeros auxilios en el colegio: qué son y hasta dónde llega tu rol",
+   "p": [
+    "Los primeros auxilios son los cuidados o la ayuda inmediata, temporal y necesaria que se da a una persona hasta que llega personal de salud calificado. Así los define la Guía de Primeros Auxilios Comunitarios de Cruz Roja Chilena, que Mineduc publica en su sección de seguridad escolar. No reemplazan la atención de salud: acompañan los primeros minutos.",
+    "En el colegio, el/la inspector/a suele ser de los primeros adultos en llegar. Su rol tiene tres partes: reconocer que ocurre algo grave, activar la ayuda llamando al 131 del SAMU y dar cuidados generales mientras llega la ambulancia. Según Salud Responde, se llama de inmediato al 131 si alguien pierde el conocimiento, sufre un accidente grave o no respira bien.",
+    "Hay límites claros. La guía pide actuar solo si tienes seguridad de lo que harás y, si no, pedir ayuda. Procedimientos como la reanimación cardiopulmonar (RCP) o las maniobras ante un atragantamiento requieren capacitación certificada y práctica: no se aprenden leyendo. Tampoco se administran medicamentos. La Ley 21.156 obliga a los establecimientos de educación básica, media y superior a tener un desfibrilador (DEA) en un lugar señalizado y de acceso libre de obstáculos.",
+    "Después de la emergencia, el trabajo sigue. Se activa el protocolo de accidente escolar del establecimiento y se avisa a la familia. Si quieres hacer más por tus estudiantes, el camino correcto es capacitarte en un curso certificado, no improvisar técnicas que no dominas."
+   ],
+   "s": [
+    [
+     "aux_cruzroja"
+    ],
+    [
+     "aux_saludresp"
+    ],
+    [
+     "l21156"
+    ]
+   ],
+   "preguntas": [
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿hasta cuándo se dan los primeros auxilios?",
+     "o": [
+      "Hasta que termina la jornada escolar",
+      "Hasta que llega personal de salud calificado",
+      "Hasta que el estudiante deja de llorar",
+      "Hasta que llega el apoderado"
+     ],
+     "c": 1,
+     "e": "La guía los define como ayuda inmediata y temporal hasta que llega personal de salud calificado.",
+     "s": [
+      [
+       "aux_cruzroja"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿cuáles son las tres partes del rol del/la inspector/a en primeros auxilios?",
+     "o": [
+      "Diagnosticar, recetar y dar el alta",
+      "Trasladar en su auto, operar y avisar",
+      "Grabar, publicar y denunciar",
+      "Reconocer la gravedad, activar el 131 y dar cuidados generales"
+     ],
+     "c": 3,
+     "e": "La lectura resume el rol en reconocer, activar la ayuda y dar cuidados generales.",
+     "s": [
+      [
+       "aux_cruzroja"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Si no tienes seguridad de lo que vas a hacer ante un herido, ¿qué recomienda la guía?",
+     "o": [
+      "Intentar igual lo que recuerdes de un video",
+      "Esperar sin hacer nada",
+      "Pedir ayuda",
+      "Retirarte del lugar"
+     ],
+     "c": 2,
+     "e": "La guía pide actuar solo con seguridad de lo que se hará y, si no, pedir ayuda.",
+     "s": [
+      [
+       "aux_cruzroja"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿qué se hace después de la emergencia?",
+     "o": [
+      "Se activa el protocolo de accidente escolar y se avisa a la familia",
+      "Se olvida el tema si el estudiante está bien",
+      "Se publica lo ocurrido en redes sociales",
+      "Se sanciona al estudiante accidentado"
+     ],
+     "c": 0,
+     "e": "Después se activa el protocolo de accidente escolar y se avisa a la familia.",
+     "s": [
+      [
+       "aux_cruzroja"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Reconocer y activar la ayuda: los primeros minutos",
+   "p": [
+    "Ante un estudiante lesionado, lo primero es preguntarte si la escena es segura. Mira si hay cables eléctricos, fuego, vapores, tránsito o riesgo de derrumbe. Si tú te lesionas, no podrás ayudar. Mantén la calma, pide apoyo a otro adulto y pregunta en voz alta quién tiene conocimientos de primeros auxilios.",
+    "Luego reconoce la gravedad. Son signos de alarma que no responda o pierda el conocimiento, que respire con dificultad o de forma entrecortada y superficial, que sangre en abundancia, o que esté pálido y frío. Si el estudiante está consciente, pídele permiso antes de atenderlo. No lo muevas, salvo que sea estrictamente necesario.",
+    "Si ves un signo de alarma, llama o pide que alguien llame al 131. Entrega la ubicación exacta, el teléfono desde donde llamas, cuántos afectados hay, su estado, sexo y edad aproximada. No cortes: responde una enfermera o un médico regulador, que puede orientarte. Si un estudiante estuvo inconsciente, se llama aunque recobre el conocimiento.",
+    "Mientras llega la ayuda, abrígalo, tranquilízalo y quédate a su lado. Si está inconsciente, no le des alimentos ni líquidos. No comentes en voz alta su estado de salud. Usa guantes si hay sangre y lávate las manos después. Al terminar, informa a la dirección para activar el protocolo de accidente escolar y avisar a la familia. Las técnicas como la RCP o las maniobras de desobstrucción solo las aplica quien tiene capacitación certificada."
+   ],
+   "s": [
+    [
+     "aux_cruzroja"
+    ],
+    [
+     "aux_chcc_urg"
+    ],
+    [
+     "aux_samu131"
+    ]
+   ],
+   "preguntas": [
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, ¿qué te preguntas antes de acercarte a un estudiante lesionado?",
+     "o": [
+      "Si la escena es segura",
+      "Quién tuvo la culpa",
+      "Si su apoderado está al día",
+      "En qué curso está"
+     ],
+     "c": 0,
+     "e": "El primer paso es revisar que la escena sea segura para no convertirte en otro afectado.",
+     "s": [
+      [
+       "aux_cruzroja"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Al llamar al 131, ¿cuál de estos datos pide entregar la lectura?",
+     "o": [
+      "El RUT del estudiante",
+      "El teléfono desde donde llamas",
+      "El promedio de notas",
+      "El nombre del profesor jefe"
+     ],
+     "c": 1,
+     "e": "Se entrega ubicación exacta, teléfono, número de afectados, su estado, sexo y edad aproximada.",
+     "s": [
+      [
+       "aux_cruzroja"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "El estudiante lesionado está consciente. Según la lectura, ¿qué haces antes de atenderlo?",
+     "o": [
+      "Lo levantas para llevarlo a inspectoría",
+      "Le das agua",
+      "Le pides permiso",
+      "Llamas primero a su apoderado"
+     ],
+     "c": 2,
+     "e": "La guía indica pedir autorización a la persona consciente antes de asistirla.",
+     "s": [
+      [
+       "aux_cruzroja"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, cuando termina la atención inicial, ¿a quién informas?",
+     "o": [
+      "A los estudiantes del curso",
+      "A nadie, si el estudiante está bien",
+      "A la prensa",
+      "A la dirección, para activar el protocolo de accidente escolar y avisar a la familia"
+     ],
+     "c": 3,
+     "e": "La lectura indica informar a la dirección para activar el protocolo y avisar a la familia.",
+     "s": [
+      [
+       "aux_cruzroja"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "et": 1,
+   "q": "Según Salud Responde, ¿en cuál de estas situaciones se llama de inmediato al 131?",
+   "o": [
+    "Un estudiante tiene fiebre leve",
+    "Un estudiante tiene una herida pequeña en un dedo",
+    "Un estudiante pierde el conocimiento",
+    "Un estudiante tiene un dolor moderado de cabeza"
+   ],
+   "c": 2,
+   "e": "Salud Responde indica llamar de inmediato al 131 si alguien pierde el conocimiento, sufre un accidente grave o no respira bien.",
+   "s": [
+    [
+     "aux_saludresp"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 1,
+   "q": "Según Salud Responde, ¿qué servicio atiende las 24 horas los casos graves o que ponen en riesgo la vida?",
+   "o": [
+    "La urgencia hospitalaria",
+    "El SAPU en la mañana",
+    "La farmacia del barrio",
+    "La enfermería del colegio"
+   ],
+   "c": 0,
+   "e": "La urgencia hospitalaria funciona las 24 horas y atiende casos graves o vitales.",
+   "s": [
+    [
+     "aux_saludresp"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 1,
+   "q": "Según el manual PISE 2025, ¿qué elementos muestra el mapa de riesgos interno del establecimiento?",
+   "o": [
+    "Las notas de cada curso",
+    "Las rutas, las zonas seguras, los extintores y los primeros auxilios",
+    "Los horarios de colación",
+    "Las direcciones de los apoderados"
+   ],
+   "c": 1,
+   "e": "El mapa interno muestra rutas, zonas seguras, extintores y la ubicación de primeros auxilios.",
+   "s": [
+    [
+     "seg_pise25"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Al llamar al 131, ¿quién contesta según el Minsal?",
+   "o": [
+    "Un operador de Bomberos",
+    "Un carabinero",
+    "Una grabación automática sin personas",
+    "Una enfermera o un médico regulador"
+   ],
+   "c": 3,
+   "e": "En el 131 responde una enfermera o un médico regulador, que puede guiar a quien llama.",
+   "s": [
+    [
+     "aux_samu131"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Según la guía de Cruz Roja publicada por Mineduc, ¿qué señales pueden indicar shock?",
+   "o": [
+    "Rostro pálido y pérdida de temperatura",
+    "Hambre y sueño",
+    "Risa nerviosa",
+    "Ganas de jugar"
+   ],
+   "c": 0,
+   "e": "La guía menciona el rostro pálido y la pérdida de temperatura como señales de shock.",
+   "s": [
+    [
+     "aux_cruzroja"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "¿Cuál de estos elementos forma parte del botiquín que sugiere la guía de Cruz Roja publicada por Mineduc?",
+   "o": [
+    "Mantequilla para quemaduras",
+    "Café para detener sangrados",
+    "Guantes desechables y gasas estériles",
+    "Algodón para cubrir heridas"
+   ],
+   "c": 2,
+   "e": "La guía incluye guantes desechables, gasas estériles, vendas, suero fisiológico y otros elementos básicos.",
+   "s": [
+    [
+     "aux_cruzroja"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Vas a atender a un estudiante que sangra. ¿Qué recomienda la guía de Cruz Roja publicada por Mineduc para protegerte?",
+   "o": [
+    "Usar guantes de nitrilo, látex o vinilo y lavarte bien las manos",
+    "Atenderlo sin guantes para ser más rápido",
+    "Pedirle que se limpie solo la sangre",
+    "Usar una bolsa de supermercado en la mano"
+   ],
+   "c": 0,
+   "e": "La guía pide usar guantes al atender fluidos corporales y lavarse bien las manos.",
+   "s": [
+    [
+     "aux_cruzroja"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Ya llamaste al 131 y esperas la ambulancia junto a un estudiante consciente. ¿Qué corresponde?",
+   "o": [
+    "Dejarlo solo para ir a buscar su ficha",
+    "Pedirle que camine para ver si puede",
+    "Llevarlo tú en auto para ahorrar tiempo",
+    "Abrigarlo, tranquilizarlo y quedarte a su lado"
+   ],
+   "c": 3,
+   "e": "La guía indica mantener la temperatura, dar apoyo emocional y permanecer junto a la persona hasta que llegue ayuda.",
+   "s": [
+    [
+     "aux_cruzroja"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Llegas primero a una emergencia en el patio. Según la guía de Cruz Roja, ¿qué conviene preguntar en voz alta?",
+   "o": [
+    "Quién tiene conocimientos de primeros auxilios",
+    "Quién empezó la pelea",
+    "Quién tiene un remedio",
+    "Quién está grabando"
+   ],
+   "c": 0,
+   "e": "La guía recomienda preguntar a los presentes quién sabe primeros auxilios.",
+   "s": [
+    [
+     "aux_cruzroja"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Mientras atiendes a un estudiante herido, sus compañeros te preguntan qué tan grave está. Según la guía de Cruz Roja, ¿qué corresponde?",
+   "o": [
+    "Explicarles tu opinión sobre su diagnóstico",
+    "Decirles que se va a morir para que se alejen",
+    "No hacer comentarios sobre su estado de salud",
+    "Grabar un audio para el grupo del curso"
+   ],
+   "c": 2,
+   "e": "La guía indica no hacer comentarios sobre el estado de salud del afectado.",
+   "s": [
+    [
+     "aux_cruzroja"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Para cubrir una herida, ¿qué materiales NO recomienda la guía de Cruz Roja publicada por Mineduc?",
+   "o": [
+    "Gasa estéril",
+    "Algodón, pañuelos o toallas de papel",
+    "Un apósito limpio",
+    "Un paño limpio"
+   ],
+   "c": 1,
+   "e": "La guía indica no usar algodón, pañuelos ni toallas de papel sobre las heridas.",
+   "s": [
+    [
+     "aux_cruzroja"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Según la Ley 21.156, ¿cómo debe estar el desfibrilador (DEA) del establecimiento?",
+   "o": [
+    "Guardado bajo llave en la oficina del director",
+    "En bodega, para que no se dañe",
+    "Apto para uso inmediato, en un lugar señalizado y de acceso expedito y libre de obstáculos",
+    "Solo disponible en horario de clases de educación física"
+   ],
+   "c": 2,
+   "e": "La ley exige que esté apto para funcionar de inmediato, señalizado y con acceso expedito.",
+   "s": [
+    [
+     "l21156"
+    ]
+   ]
+  }
+ ]
+}

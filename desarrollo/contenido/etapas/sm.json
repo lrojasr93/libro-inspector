@@ -1,0 +1,405 @@
+{
+ "fuentes": {},
+ "etapas": {
+  "f152": 1,
+  "f157": 1,
+  "f153": 2,
+  "f154": 2,
+  "f155": 2,
+  "f159": 2,
+  "f156": 3,
+  "f158": 3,
+  "f160": 3,
+  "f161": 3,
+  "f27": 4,
+  "f162": 4,
+  "p163": 1,
+  "p158": 2,
+  "p159": 2,
+  "p48": 3,
+  "p160": 3,
+  "p161": 3,
+  "p162": 3,
+  "p24": 4,
+  "p164": 4,
+  "p165": 4,
+  "p166": 4,
+  "c30": 3,
+  "c8": 4,
+  "r122": 2,
+  "r125": 2,
+  "r127": 2,
+  "r124": 3,
+  "r128": 3,
+  "r129": 3,
+  "r130": 3,
+  "r121": 4,
+  "r123": 4,
+  "r126": 4
+ },
+ "lecturas": [
+  {
+   "et": 1,
+   "t": "Salud mental en la escuela: el panorama",
+   "p": [
+    "Para Mineduc y Minsal, siguiendo el Plan Nacional de Salud Mental, la salud mental es la capacidad de las personas para interactuar entre sí y con su entorno. Incluye el bienestar subjetivo y el desarrollo de sus potencialidades. No equivale solo a no tener una enfermedad.",
+    "En 2022, como parte del Plan de Reactivación Educativa, se lanzó una estrategia de salud mental para las comunidades educativas. La elaboró una Mesa de Salud Mental de Mineduc y Minsal, con participación de SENDA y del Servicio Nacional de Protección Especializada a la Niñez y Adolescencia. Su serie de cartillas se llama «Comprender y cuidar la salud mental en las comunidades educativas».",
+    "La estrategia usa un modelo de tres niveles que funcionan al mismo tiempo. El primero es la promoción y prevención para toda la comunidad, por ejemplo, desarrollar habilidades socioemocionales. El segundo es la atención focalizada: acoger, apoyar y detectar a tiempo a un grupo de estudiantes, sin intervenciones especializadas. El tercero es la atención especializada, que se entrega en la red de salud, coordinada con el colegio.",
+    "En la escuela hay factores de riesgo, como el acoso escolar o la discriminación, y factores protectores, como un clima que promueve el sentido de pertenencia o las actividades de recreación y deporte. Docentes, asistentes y directivos son figuras importantes para los estudiantes, y su propio bienestar también influye en ellos. El/la inspector/a aporta desde la convivencia diaria: observa, acoge y avisa al equipo, sin diagnosticar."
+   ],
+   "s": [
+    [
+     "sm_c1"
+    ]
+   ],
+   "preguntas": [
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿quiénes formaron la Mesa de Salud Mental que elaboró la estrategia?",
+     "o": [
+      "Solo la Superintendencia de Educación",
+      "Los centros de padres de cada región",
+      "Mineduc y Minsal, con participación de SENDA y del Servicio de Protección Especializada",
+      "Una universidad privada"
+     ],
+     "c": 2,
+     "e": "La Mesa fue un trabajo conjunto de Mineduc y Minsal, con SENDA y el Servicio de Protección Especializada.",
+     "s": [
+      [
+       "sm_c1"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿qué incluye el segundo nivel, la atención focalizada?",
+     "o": [
+      "Acoger, apoyar y detectar a tiempo, sin intervenciones especializadas",
+      "Tratamiento psiquiátrico dentro del colegio",
+      "Solo talleres para toda la comunidad",
+      "La entrega de medicamentos"
+     ],
+     "c": 0,
+     "e": "La atención focalizada acoge, apoya y detecta, sin intervenciones especializadas.",
+     "s": [
+      [
+       "sm_c1"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿cuál es un factor de riesgo para la salud mental en la escuela?",
+     "o": [
+      "Las actividades de deporte",
+      "Un clima de pertenencia",
+      "Los espacios de diálogo",
+      "El acoso escolar"
+     ],
+     "c": 3,
+     "e": "El acoso escolar y la discriminación son factores de riesgo.",
+     "s": [
+      [
+       "sm_c1"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿por qué importa el bienestar de docentes, asistentes y directivos?",
+     "o": [
+      "Porque reemplaza el bienestar de los estudiantes",
+      "Porque también influye en los estudiantes",
+      "Porque solo así se cumple el horario",
+      "No importa para la salud mental escolar"
+     ],
+     "c": 1,
+     "e": "El bienestar de los adultos impacta en los estudiantes.",
+     "s": [
+      [
+       "sm_c1"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Detectar, derivar y acompañar",
+   "p": [
+    "Cualquier adulto cercano puede notar señales de alerta: la familia, un amigo, un docente, quien hace el transporte escolar o el/la inspector/a. Las señales cambian con la edad. Corresponde derivar a evaluación cuando duran semanas o meses y causan malestar o interfieren con la vida diaria, o cuando la familia o el propio estudiante piden ayuda.",
+    "Si el estudiante está en crisis, primero se le acoge en un espacio seguro, se le escucha sin presionar, se le ayuda a calmarse y se identifica a su adulto responsable. Pasada la crisis, el establecimiento decide con la familia si corresponde derivar. La ficha de derivación se entrega al apoderado en una reunión, idealmente con el estudiante presente, explicando los motivos.",
+    "El apoderado pide hora en el SOME del CESFAM que le corresponde por domicilio, con esa ficha. Por eso conviene registrar en la matrícula el centro de salud de cada estudiante. En la consulta se decide si se requiere una evaluación diagnóstica, y el equipo de salud asigna un referente que se comunica con el colegio.",
+    "El seguimiento también es tarea del colegio: saber si el estudiante fue atendido, estar atento a nuevas señales cuando vuelve a clases y llevar un registro de todos los derivados. Se sugieren reuniones periódicas con acta de acuerdos. La confidencialidad se respeta, pero tiene límites ante riesgo vital, riesgo de daño a sí mismo o a otros, o sospecha de delito. Si el riesgo suicida es inminente, se acude al servicio de urgencia más cercano."
+   ],
+   "s": [
+    [
+     "sm_c3"
+    ],
+    [
+     "sm_suic"
+    ]
+   ],
+   "preguntas": [
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, ¿quiénes pueden detectar señales de alerta en un estudiante?",
+     "o": [
+      "Solo un psiquiatra",
+      "Cualquier adulto cercano, como la familia, un docente o el/la inspector/a",
+      "Solo el director",
+      "Solo el propio estudiante"
+     ],
+     "c": 1,
+     "e": "La Cartilla 3 menciona a familia, amigos, docentes, transporte escolar y otros.",
+     "s": [
+      [
+       "sm_c3"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, ¿quién asigna un referente que se comunica con el colegio?",
+     "o": [
+      "El equipo de salud",
+      "El centro de estudiantes",
+      "La Superintendencia de Educación",
+      "El profesor de asignatura"
+     ],
+     "c": 0,
+     "e": "El equipo de salud asigna un referente para comunicarse con el establecimiento.",
+     "s": [
+      [
+       "sm_c3"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, pasada la crisis, ¿con quién decide el colegio si corresponde derivar?",
+     "o": [
+      "Con los compañeros de curso",
+      "Solo con el/la inspector/a",
+      "Con carabineros",
+      "Con la familia"
+     ],
+     "c": 3,
+     "e": "El establecimiento decide la derivación con la familia.",
+     "s": [
+      [
+       "sm_c3"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, ¿qué se sugiere para coordinarse con salud durante el seguimiento?",
+     "o": [
+      "Un único llamado telefónico al año",
+      "Publicar el caso en el diario mural",
+      "Reuniones periódicas con acta de acuerdos",
+      "Esperar a que salud se comunique, sin registro"
+     ],
+     "c": 2,
+     "e": "La Cartilla 3 sugiere reuniones periódicas de retroalimentación con acta formal de acuerdos.",
+     "s": [
+      [
+       "sm_c3"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "et": 1,
+   "q": "Según la Cartilla 1 de salud mental, ¿en qué se centra el trabajo de los establecimientos educacionales?",
+   "o": [
+    "En el diagnóstico de trastornos",
+    "En el tratamiento con fármacos",
+    "En la promoción y la prevención",
+    "En la hospitalización de estudiantes"
+   ],
+   "c": 2,
+   "e": "El foco de los establecimientos es la promoción y la prevención.",
+   "s": [
+    [
+     "sm_c1"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 1,
+   "q": "Según la Cartilla 1, ¿quién tiene un rol protagónico en la estrategia de salud mental escolar?",
+   "o": [
+    "La comunidad educativa",
+    "Solo el equipo de salud del CESFAM",
+    "Solo la Superintendencia",
+    "Solo las familias"
+   ],
+   "c": 0,
+   "e": "La estrategia da a la comunidad educativa un rol protagónico.",
+   "s": [
+    [
+     "sm_c1"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 1,
+   "q": "¿En qué plan se enmarcó la estrategia de salud mental en comunidades educativas de 2022?",
+   "o": [
+    "En el Plan Integral de Seguridad Escolar",
+    "En el Plan de Formación Ciudadana",
+    "En el plan de vacunación escolar",
+    "En el Plan de Reactivación Educativa"
+   ],
+   "c": 3,
+   "e": "Forma parte del Plan de Reactivación Educativa, eje Convivencia, Bienestar y Salud Mental.",
+   "s": [
+    [
+     "sm_c1"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Según el Modelo de Dos Continuos que presenta la Cartilla 1, la salud mental:",
+   "o": [
+    "Es lo mismo que no tener un diagnóstico",
+    "No equivale a la ausencia de enfermedad",
+    "Solo se mide con exámenes médicos",
+    "Depende solo de las notas"
+   ],
+   "c": 1,
+   "e": "El modelo plantea que salud mental y enfermedad no son simples opuestos.",
+   "s": [
+    [
+     "sm_c1"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "En el modelo multinivel de la Cartilla 1, ¿dónde se entrega la atención especializada?",
+   "o": [
+    "En la red territorial de salud, coordinada con el establecimiento",
+    "En la oficina de inspectoría",
+    "En la sala de clases, a cargo del profesor jefe",
+    "En el centro de padres"
+   ],
+   "c": 0,
+   "e": "La atención especializada es tratamiento en la red de salud, en coordinación con el colegio.",
+   "s": [
+    [
+     "sm_c1"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "¿Cuál de estos es un factor protector de la salud mental según la Cartilla 1?",
+   "o": [
+    "La discriminación",
+    "El fracaso escolar",
+    "Las relaciones familiares conflictivas",
+    "Un clima escolar nutritivo que promueve el sentido de pertenencia"
+   ],
+   "c": 3,
+   "e": "El clima escolar nutritivo y la pertenencia amortiguan los riesgos.",
+   "s": [
+    [
+     "sm_c1"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Según la Cartilla 3, ¿cómo se entrega la ficha de derivación a la familia?",
+   "o": [
+    "Por correo, sin conversar",
+    "Pegada en la libreta del estudiante",
+    "En una reunión con el apoderado, idealmente con el estudiante presente, explicando los motivos",
+    "Por medio de un compañero de curso"
+   ],
+   "c": 2,
+   "e": "La ficha se entrega en reunión, explicando la necesidad de apoyo y sus motivos.",
+   "s": [
+    [
+     "sm_c3"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Según la Cartilla 3, ¿qué hace el colegio en el seguimiento de los estudiantes derivados?",
+   "o": [
+    "Lleva un registro de todos los derivados y averigua si fueron atendidos",
+    "Se desentiende, porque el caso ya está en salud",
+    "Solicita el diagnóstico completo al médico sin permiso de la familia",
+    "Espera al año siguiente para preguntar"
+   ],
+   "c": 0,
+   "e": "El establecimiento debe registrar a los derivados y saber si recibieron atención.",
+   "s": [
+    [
+     "sm_c3"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Un estudiante te cuenta en reserva algo que te hace sospechar que se cometió un delito en su contra. Según la Cartilla 3:",
+   "o": [
+    "Debes guardar el secreto porque te lo pidió",
+    "La confidencialidad tiene límites: ante sospecha de delito, la denuncia es obligatoria",
+    "Solo puedes actuar si el estudiante firma una autorización",
+    "Debes esperar a que la familia decida si denuncia"
+   ],
+   "c": 1,
+   "e": "La Cartilla 3 fija límites a la confidencialidad, entre ellos la sospecha de delito.",
+   "s": [
+    [
+     "sm_c3"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Un docente te pide copia del informe del psiquiatra que atiende a un estudiante, para conocer su tratamiento. Según la Cartilla 3:",
+   "o": [
+    "Se entrega a cualquier docente que lo pida",
+    "Se publica en el libro de clases",
+    "El/la inspector/a decide a quién mostrarlo",
+    "Compartir información de tratamientos externos requiere el consentimiento previo de la familia"
+   ],
+   "c": 3,
+   "e": "La información de tratamientos externos solo se comparte con consentimiento previo de la familia.",
+   "s": [
+    [
+     "sm_c3"
+    ]
+   ]
+  }
+ ]
+}

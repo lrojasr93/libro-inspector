@@ -1,0 +1,78 @@
+{
+  "fuentes": {
+    "viol_cart10": { "n": "Política Nacional de Convivencia Educativa 2024-2030, Cartilla 10: ¿Cómo prevenir y abordar la violencia en la comunidad educativa?", "org": "Mineduc", "u": "https://culturaeducativa.mineduc.gob.cl/wp-content/uploads/2025/12/Cartilla-10.pdf" },
+    "viol_cart7": { "n": "Política Nacional de Convivencia Educativa 2024-2030, Cartilla 7: Convivencia inclusiva", "org": "Mineduc", "u": "https://culturaeducativa.mineduc.gob.cl/wp-content/uploads/2025/12/Cartilla-7.pdf" },
+    "viol_ciber": { "n": "Ciberacoso en 100 palabras (glosario de formas de violencia digital)", "org": "Mineduc · Cultura Educativa", "u": "https://culturaeducativa.mineduc.gob.cl/wp-content/uploads/2019/03/Ciberacoso-en-100-palabras-1.pdf" }
+  },
+  "fichas": [
+    { "t": "Tipos de violencia escolar", "r": "Agresiones físicas; violencia psicológica (insultos, burlas, amenazas, también virtuales); violencia colectiva o social (rumores, aislamiento); violencia de género; violencia sexual; y discriminación, que también es un tipo de violencia.", "s": [["viol_cart10"]] },
+    { "t": "Agresividad no es lo mismo que violencia", "r": "La agresividad es una reacción defensiva ante una amenaza. Se vuelve violencia cuando es desproporcionada o pasa a ser un modo permanente de relacionarse, con uso ilegítimo de la fuerza o el poder.", "s": [["viol_cart10"]] },
+    { "t": "Ciberacoso", "r": "Intimidación, hostigamiento o humillación entre pares por medios digitales, sostenida en el tiempo y con una audiencia potencialmente ilimitada. La ley considera acoso el que ocurre por medios tecnológicos.", "s": [["viol_cart10"], ["l21809", "art. 16 B LGE"]] },
+    { "t": "Formas de violencia digital", "r": "Grooming: un adulto gana la confianza de un menor por internet con fines sexuales. Sextorsión: chantaje con una imagen íntima. Happy slapping: grabar una agresión para difundirla. Doxing: divulgar datos privados de alguien.", "s": [["viol_ciber"]] },
+    { "t": "Los testigos importan", "r": "En el acoso hay víctimas, agresores y testigos. Los testigos pueden reforzar al agresor, no intervenir o ayudar a la víctima. Los adultos deben evitar que se instale la «ley del silencio».", "s": [["viol_cart10"], ["viol_ciber"]] },
+    { "t": "Proteger a la persona afectada", "r": "Desde que el colegio conoce los hechos se aplican medidas de protección, como separar de aula a denunciante y denunciado. La suspensión de un estudiante como protección procede solo si no hay otra medida, por máximo 15 días hábiles y con monitoreo pedagógico.", "s": [["l21809", "art. 16 E letra j LGE"]] },
+    { "t": "Discriminación arbitraria", "r": "Toda distinción, exclusión o restricción sin justificación razonable que prive, perturbe o amenace derechos fundamentales, por motivos como nacionalidad, etnia, situación socioeconómica, orientación sexual, identidad de género, apariencia o discapacidad.", "s": [["l20609", "art. 2"]] },
+    { "t": "Estereotipos y prejuicios", "r": "Un estereotipo es una idea fija que generaliza; un prejuicio es un estereotipo con carga emocional negativa. Están en la base de la discriminación y del acoso. Si una agresión tiene motivación discriminatoria, se aplican medidas formativas de igualdad y no discriminación.", "s": [["viol_cart7"], ["l21809", "art. 16 B LGE"]] },
+    { "t": "Seguimiento del caso", "r": "Tras derivar, el colegio monitorea el proceso y procura que la persona afectada siga su trayectoria educativa. La investigación con estudiantes dura como máximo dos meses y el equipo de convivencia evalúa si las medidas funcionaron.", "s": [["viol_cart10"], ["l21809", "art. 16 E letra g LGE"]] }
+  ],
+  "preguntas": [
+    { "n": 1, "q": "Un grupo graba una agresión a un compañero para subirla a redes. ¿Cómo se llama esta forma de violencia digital?", "o": ["Doxing", "Happy slapping", "Grooming", "Funa"], "c": 1, "e": "Happy slapping es grabar una agresión física para subirla a internet o compartirla.", "s": [["viol_ciber"]] },
+    { "n": 1, "q": "¿Qué es el grooming?", "o": ["Que un adulto gane la confianza de un menor por internet con fines sexuales", "Excluir a alguien de un grupo de chat", "Publicar rumores falsos sobre un compañero", "Hacerse pasar por otra persona en redes"], "c": 0, "e": "El grooming es la conducta de un adulto que se gana la confianza de un menor en internet con fines sexuales.", "s": [["viol_ciber"]] },
+    { "n": 1, "q": "Además de ser reiterado, ¿qué caracteriza al acoso escolar según el Mineduc?", "o": ["Que ocurra solo en la sala de clases", "Que lo cometa un adulto", "Que exista una asimetría o posición de superioridad del agresor", "Que siempre haya agresión física"], "c": 2, "e": "El acoso se distingue por ser reiterado en el tiempo y por la posición de superioridad del agresor.", "s": [["viol_cart10"]] },
+    { "n": 2, "q": "Como medida de protección, ¿cuánto puede durar como máximo la suspensión de un estudiante denunciado según la Ley 21.809?", "o": ["5 días hábiles", "15 días hábiles", "Dos meses", "Hasta que termine el año escolar"], "c": 1, "e": "Solo procede si no hay otra forma de resguardar a la persona afectada y no puede pasar de 15 días hábiles.", "s": [["l21809", "art. 16 E letra j LGE"]] },
+    { "n": 2, "q": "¿Cuál es el plazo máximo de una investigación de convivencia cuando involucra a estudiantes?", "o": ["Dos meses", "10 días hábiles", "Un año", "No tiene plazo"], "c": 0, "e": "El art. 16 E letra g de la LGE fija dos meses como plazo máximo en el caso de estudiantes.", "s": [["l21809", "art. 16 E letra g LGE"]] },
+    { "n": 1, "q": "Según la Ley 20.609, una discriminación arbitraria es:", "o": ["Cualquier sanción aplicada por el reglamento interno", "Una diferencia de notas entre estudiantes", "Una distinción, exclusión o restricción sin justificación razonable que afecta derechos fundamentales", "Solo las agresiones físicas por motivos raciales"], "c": 2, "e": "La ley la define como una distinción sin justificación razonable que priva, perturba o amenaza derechos fundamentales.", "s": [["l20609", "art. 2"]] },
+    { "n": 2, "q": "¿En qué plazo se debe presentar la acción de no discriminación de la Ley 20.609?", "o": ["5 días hábiles", "30 días corridos", "Dos años", "90 días corridos desde el acto o desde que se conoció"], "c": 3, "e": "El plazo es de 90 días corridos y nunca después de un año desde el acto.", "s": [["l20609", "art. 5"]] },
+    { "n": 1, "q": "Ves una pelea en curso en el patio. Según el Mineduc, lo primero es:", "o": ["Grabarla para tener evidencia", "Intervenir de manera directa e inmediata, según tus posibilidades, sin actuar solo ni en forma precipitada", "Esperar a que termine y luego anotar a los involucrados", "Llamar a los apoderados antes de hacer nada"], "c": 1, "e": "El primer paso es detener la situación, pidiendo apoyo de otros adultos si hace falta.", "s": [["viol_cart10"]] },
+    { "n": 1, "q": "¿Cómo considera el Mineduc a la discriminación en la comunidad educativa?", "o": ["Como un conflicto menor entre pares", "Como un problema solo de las familias", "Como un tipo de violencia que puede menoscabar la dignidad", "Como algo que solo ocurre entre adultos"], "c": 2, "e": "La Cartilla 10 reconoce la discriminación como un tipo de violencia.", "s": [["viol_cart10"]] }
+  ],
+  "casos": [
+    {
+      "n": 2,
+      "titulo": "La pelea grabada",
+      "intro": "En el patio, un estudiante de 1° medio golpea a otro mientras dos compañeros graban con el celular. Minutos después, el video circula en redes. El estudiante agredido tiene un corte en la ceja.",
+      "pasos": [
+        {
+          "q": "¿Qué haces en el momento?",
+          "o": [
+            { "t": "Detienes la agresión pidiendo apoyo a otro adulto, proteges al agredido y gestionas su atención por la lesión.", "p": 2, "f": "Primero se detiene, se protege y se atiende la lesión, que cubre el seguro escolar." },
+            { "t": "Separas a los estudiantes y los mandas a todos a la sala.", "p": 1, "f": "Detienes la pelea, pero falta atender la lesión y proteger al afectado." },
+            { "t": "Grabas tú también para tener tu propia evidencia.", "p": 0, "f": "Tu rol es detener y proteger; grabar aumenta la exposición de la víctima." }
+          ]
+        },
+        {
+          "q": "El video sigue circulando. ¿Qué haces?",
+          "o": [
+            { "t": "No lo reenvías, registras por escrito quién grabó y dónde circula, e informas a dirección y convivencia.", "p": 2, "f": "Difundir una agresión es otra forma de violencia digital; el registro objetivo permite activar el protocolo." },
+            { "t": "Esperas a que deje de circular solo.", "p": 1, "f": "No lo difundes, pero el acoso por medios tecnológicos debe reportarse." },
+            { "t": "Lo compartes en el grupo de apoderados para identificar a los responsables.", "p": 0, "f": "Reenviarlo multiplica el daño y expone al estudiante agredido." }
+          ]
+        },
+        {
+          "q": "¿Cómo sigue el abordaje?",
+          "o": [
+            { "t": "La dirección informa a cada familia por separado, evalúa denunciar dentro de 24 horas si hay delito y aplica medidas de protección y seguimiento.", "p": 2, "f": "Informar sin minimizar, denunciar cuando corresponde y acompañar a ambos son parte del protocolo." },
+            { "t": "Citas a ambas familias juntas para que se pongan de acuerdo.", "p": 1, "f": "La información a los apoderados se entrega a cada parte por separado." },
+            { "t": "Exiges la expulsión inmediata de quienes grabaron.", "p": 0, "f": "Las medidas se deciden con debido proceso y se privilegian las formativas; la expulsión es excepcional." }
+          ]
+        }
+      ],
+      "claves": ["Detener, proteger y atender la lesión", "Nunca reenviar ni difundir el video", "Informar a cada familia por separado y denunciar en 24 horas si hay delito", "Medidas de protección, formativas y seguimiento"],
+      "s": [["viol_cart10"], ["viol_ciber"], ["l21809", "arts. 16 B y 16 E LGE"], ["seguro"], ["cpp", "art. 175"]]
+    }
+  ],
+  "vf": [
+    { "a": "El ciberacoso solo cuenta como acoso escolar si ocurre durante el horario de clases.", "v": false, "e": "La ley considera acoso el que ocurre dentro o fuera del establecimiento y por medios tecnológicos.", "s": [["l21809", "art. 16 B LGE"]] },
+    { "a": "La agresividad se transforma en violencia cuando es desproporcionada o se vuelve un modo permanente de relación.", "v": true, "e": "La agresividad es una reacción defensiva natural; la violencia implica uso ilegítimo de la fuerza o el poder.", "s": [["viol_cart10"]] },
+    { "a": "El establecimiento debe hacer procesos terapéuticos reparatorios con la víctima.", "v": false, "e": "El colegio no realiza procesos terapéuticos: deriva a los organismos competentes.", "s": [["viol_cart10"]] },
+    { "a": "Ante un hecho de violencia, se informa a los apoderados de cada parte por separado, sin ocultar ni minimizar los hechos.", "v": true, "e": "Así lo recomienda la Cartilla 10 de la Política Nacional de Convivencia Educativa.", "s": [["viol_cart10"]] },
+    { "a": "La suspensión de un estudiante como medida de protección puede durar todo lo que dure la investigación.", "v": false, "e": "No puede pasar de 15 días hábiles; si vence el plazo, se adoptan otras medidas.", "s": [["l21809", "art. 16 E letra j LGE"]] },
+    { "a": "Si una agresión tiene motivación discriminatoria, deben aplicarse medidas formativas de igualdad y no discriminación.", "v": true, "e": "Lo exige el art. 16 B de la LGE incorporado por la Ley 21.809.", "s": [["l21809", "art. 16 B LGE"]] },
+    { "a": "En el acoso escolar los testigos no tienen ningún papel.", "v": false, "e": "Los testigos pueden reforzar al agresor, no intervenir o ayudar a la víctima.", "s": [["viol_cart10"], ["viol_ciber"]] },
+    { "a": "La Ley 20.609 incluye la apariencia personal entre los motivos de discriminación arbitraria.", "v": true, "e": "Su art. 2 menciona, entre otros, la apariencia personal, la nacionalidad y la discapacidad.", "s": [["l20609", "art. 2"]] }
+  ],
+  "orden": [
+    { "t": "Ordena los pasos ante un episodio de violencia entre estudiantes.", "pasos": ["Detener la situación de forma directa, con apoyo de otros adultos", "Proteger a las personas afectadas", "Acoger a la víctima y explicarle el procedimiento", "Informar a los apoderados de cada parte por separado", "Registrar por escrito lo conversado con cada involucrado", "Derivar y denunciar según corresponda"], "e": "Primero se detiene y protege; luego se acoge, se informa, se registra y se activa la red que corresponda.", "s": [["viol_cart10"]] },
+    { "t": "Ordena la respuesta ante un posible acoso por redes sociales.", "pasos": ["Escuchar y acoger al estudiante afectado", "Registrar por escrito los hechos y dónde ocurren, sin reenviar contenido", "Reportar al equipo directivo o a quien indique el reglamento", "Activar el protocolo de acoso escolar", "Aplicar medidas de protección y formativas", "Hacer seguimiento del caso con el equipo de convivencia"], "e": "El deber de reportar y el protocolo vienen después de acoger y registrar; el seguimiento cierra el ciclo.", "s": [["l21809", "arts. 16 B y 16 E LGE"], ["viol_cart10"]] }
+  ]
+}

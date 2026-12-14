@@ -1,0 +1,482 @@
+{
+ "fuentes": {},
+ "etapas": {
+  "f95": 1,
+  "f98": 1,
+  "f96": 2,
+  "f97": 2,
+  "f99": 3,
+  "f100": 3,
+  "f101": 3,
+  "f103": 3,
+  "f102": 4,
+  "f104": 4,
+  "f105": 4,
+  "p101": 1,
+  "p100": 2,
+  "p106": 2,
+  "p107": 2,
+  "p102": 3,
+  "p103": 3,
+  "p104": 3,
+  "p105": 3,
+  "p108": 4,
+  "p109": 4,
+  "c19": 3,
+  "c20": 4,
+  "r52": 1,
+  "r57": 1,
+  "r51": 2,
+  "r55": 2,
+  "r56": 2,
+  "r58": 3,
+  "r59": 3,
+  "r60": 3,
+  "r53": 4,
+  "r54": 4
+ },
+ "lecturas": [
+  {
+   "et": 1,
+   "t": "El TDAH en el colegio: qué es y por qué importa",
+   "p": [
+    "El déficit atencional es un trastorno de inicio temprano, que surge en los primeros 7 años de vida. Se manifiesta como inatención, impulsividad y, en algunos casos, hiperactividad. Según la guía del Mineduc, es más frecuente en niños que en niñas, en una proporción de 4 a 1. En las niñas suele predominar la inatención, por eso puede pasar inadvertido.",
+    "Su origen está ligado al desarrollo del sistema nervioso. El ambiente no lo causa, pero sí influye: los factores psicosociales determinan su intensidad, su duración y las posibilidades de integración escolar. Además, el Minsal advierte que con frecuencia persiste en la adolescencia y en la vida adulta. No es un problema que se acabe al salir de básica.",
+    "Para el Decreto 170, el déficit atencional es una necesidad educativa especial transitoria. Por eso un estudiante puede recibir apoyos del Programa de Integración Escolar (PIE). El diagnóstico lo hace un médico, con información de varias fuentes, incluido el informe escolar. El colegio no diagnostica, pero sí observa, informa y apoya.",
+    "Aquí entra el/la inspector/a. Está en el patio, en la fila del comedor y en los pasillos, los momentos menos estructurados de la jornada, donde estos estudiantes suelen tener más conflictos y accidentes. Su tarea no es diagnosticar ni etiquetar. Su tarea es observar, aplicar apoyos simples, como dar instrucciones por partes, y coordinarse con el profesor jefe y el equipo. El apoyo funciona mejor cuando familia, profesor y especialista trabajan juntos."
+   ],
+   "s": [
+    [
+     "tdah_guia"
+    ],
+    [
+     "tdah_minsal"
+    ],
+    [
+     "d170"
+    ]
+   ],
+   "preguntas": [
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la guía Mineduc, ¿en qué proporción se presenta el déficit atencional entre niños y niñas?",
+     "o": [
+      "Igual en ambos",
+      "4 niños por cada niña",
+      "4 niñas por cada niño",
+      "2 niños por cada niña"
+     ],
+     "c": 1,
+     "e": "La guía señala que es más frecuente en niños, en una proporción de 4 a 1.",
+     "s": [
+      [
+       "tdah_guia",
+       "p. 15"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "¿Qué advierte el Minsal sobre la evolución del trastorno?",
+     "o": [
+      "Desaparece siempre al llegar a la pubertad",
+      "Solo existe en educación parvularia",
+      "Con frecuencia persiste en la adolescencia y la vida adulta",
+      "Se cura con un año de apoyo escolar"
+     ],
+     "c": 2,
+     "e": "La Guía Clínica indica que puede persistir hacia la adolescencia y la vida adulta.",
+     "s": [
+      [
+       "tdah_minsal"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Para el Decreto 170, el déficit atencional es una necesidad educativa especial:",
+     "o": [
+      "Transitoria",
+      "Permanente",
+      "Que no da derecho a apoyos",
+      "Exclusiva de la educación media"
+     ],
+     "c": 0,
+     "e": "El Decreto 170 lo clasifica entre las NEE transitorias.",
+     "s": [
+      [
+       "d170"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿qué le corresponde al/la inspector/a frente a estos estudiantes?",
+     "o": [
+      "Diagnosticar el trastorno",
+      "Indicar el medicamento",
+      "Decidir si entra al PIE",
+      "Observar, aplicar apoyos simples y coordinarse con el equipo"
+     ],
+     "c": 3,
+     "e": "El/la inspector/a no diagnostica ni etiqueta: observa, apoya y se coordina.",
+     "s": [
+      [
+       "tdah_guia"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Conflicto en el recreo: cómo intervenir paso a paso",
+   "p": [
+    "Los conflictos de estudiantes con déficit atencional suelen aparecer en recreos y momentos poco estructurados. Ante una reacción impulsiva, lo primero es detener el riesgo y recuperar la calma del grupo. Evita retarlo frente a los demás y no tomes la reacción como algo personal. La conversación de fondo viene después, cuando todos estén tranquilos.",
+    "La guía del Mineduc propone un procedimiento claro. Reúne a todas las personas involucradas y escucha a cada una, siguiendo un orden al azar, para que nadie sienta que hay un favorito. Luego describan juntos los hechos, busquen puntos en común y evalúen en qué se actuó bien y en qué se erró. El error se toma como una oportunidad de aprender. Al final, acuerden cómo actuar si vuelve a pasar algo parecido.",
+    "La guía pide mirar la conducta con un enfoque interaccional, es decir, considerando a los otros y al contexto. Pregúntate qué ocurrió justo antes, en qué lugar pasó y con quién se relaciona el estudiante. En una conversación posterior, a solas, se revisa la cadena de sucesos, las señales de alerta que avisaron que venía el problema y las alternativas que pudo usar.",
+    "Después, registra lo ocurrido según el reglamento interno e informa al profesor jefe, para que el equipo dé continuidad a los apoyos. Si los conflictos se repiten en el patio, la guía sugiere trabajar con el Centro de Alumnos un «contrato de convivencia de patio». En todo momento, no comentes el diagnóstico ni la medicación del estudiante frente a otros."
+   ],
+   "s": [
+    [
+     "tdah_guia",
+     "pp. 47-52"
+    ],
+    [
+     "c482"
+    ]
+   ],
+   "preguntas": [
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, ¿cómo se trata el error en la conversación sobre el conflicto?",
+     "o": [
+      "Como motivo de castigo inmediato",
+      "Como una oportunidad de aprender",
+      "Como algo que no se menciona",
+      "Como prueba del diagnóstico"
+     ],
+     "c": 1,
+     "e": "La guía propone evaluar lo que se hizo bien y mal, tomando el error como aprendizaje.",
+     "s": [
+      [
+       "tdah_guia",
+       "p. 51"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "¿Qué significa mirar la conducta con un enfoque interaccional?",
+     "o": [
+      "Considerar a los otros y al contexto: qué pasó antes, dónde y con quién",
+      "Buscar solo al culpable",
+      "Revisar únicamente las notas del estudiante",
+      "Preguntar solo al estudiante con diagnóstico"
+     ],
+     "c": 0,
+     "e": "El enfoque interaccional considera a los demás y al contexto en que ocurre la conducta.",
+     "s": [
+      [
+       "tdah_guia",
+       "p. 50"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "En la conversación posterior a solas, ¿qué se revisa con el estudiante?",
+     "o": [
+      "La lista de sanciones del año",
+      "Su diagnóstico médico",
+      "La cadena de sucesos, las señales de alerta y las alternativas",
+      "Las notas de sus compañeros"
+     ],
+     "c": 2,
+     "e": "La guía sugiere conversar sobre la secuencia de hechos, las señales previas y otras formas de actuar.",
+     "s": [
+      [
+       "tdah_guia",
+       "p. 52"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "¿Con qué paso termina el procedimiento de resolución de conflictos que describe la lectura?",
+     "o": [
+      "Con una anotación negativa automática",
+      "Con la citación inmediata al médico",
+      "Con la suspensión del recreo para todo el curso",
+      "Con un acuerdo sobre cómo actuar en situaciones similares"
+     ],
+     "c": 3,
+     "e": "El último paso es acordar cómo actuar si se repite una situación parecida.",
+     "s": [
+      [
+       "tdah_guia",
+       "p. 51"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "et": 1,
+   "q": "Según la guía Mineduc, ¿qué porcentaje de estudiantes presenta déficit atencional?",
+   "o": [
+    "Menos de 1%",
+    "Entre 3% y 7%",
+    "Entre 20% y 30%",
+    "Más de la mitad"
+   ],
+   "c": 1,
+   "e": "La guía estima que entre un 3% y un 7% de los estudiantes lo presenta.",
+   "s": [
+    [
+     "tdah_guia",
+     "p. 10"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 1,
+   "q": "¿Qué origen le atribuye la guía Mineduc al déficit atencional?",
+   "o": [
+    "La falta de límites en la casa",
+    "La mala voluntad del estudiante",
+    "Factores ligados al desarrollo del sistema nervioso, con un fuerte componente genético",
+    "El exceso de tareas escolares"
+   ],
+   "c": 2,
+   "e": "La guía lo describe como neurobiológico y señala que el factor de riesgo principal es genético.",
+   "s": [
+    [
+     "tdah_guia",
+     "pp. 16-17"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 1,
+   "q": "¿Qué tipo de tratamiento recomienda la Guía Clínica del Minsal?",
+   "o": [
+    "Solo castigos en el colegio",
+    "Un plan multimodal que combina intervenciones psicosociales y, si corresponde, fármacos",
+    "Solo cambio de colegio",
+    "Ningún tratamiento hasta la adultez"
+   ],
+   "c": 1,
+   "e": "El Minsal propone un tratamiento multimodal, con psicoeducación, apoyo escolar y fármacos cuando se indican.",
+   "s": [
+    [
+     "tdah_minsal"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Según la guía Mineduc, ¿qué papel tienen los factores psicosociales en el déficit atencional?",
+   "o": [
+    "No lo originan, pero influyen en su intensidad, duración e integración escolar",
+    "Son su única causa",
+    "No tienen ninguna influencia",
+    "Solo importan en adultos"
+   ],
+   "c": 0,
+   "e": "La guía aclara que no lo causan, pero determinan su intensidad y evolución.",
+   "s": [
+    [
+     "tdah_guia",
+     "p. 17"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "¿Qué dice la guía Mineduc sobre el nivel intelectual de los estudiantes con déficit atencional?",
+   "o": [
+    "Siempre tienen discapacidad intelectual",
+    "Nunca rinden bien",
+    "Solo afecta a estudiantes con bajo rendimiento",
+    "También se presenta en estudiantes con nivel intelectual normal o superior"
+   ],
+   "c": 3,
+   "e": "El trastorno no depende de la inteligencia: aparece también con nivel intelectual normal o superior.",
+   "s": [
+    [
+     "tdah_guia",
+     "p. 22"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Según la guía Mineduc, ¿qué es frecuente en las niñas con déficit atencional?",
+   "o": [
+    "Peleas físicas diarias",
+    "Olvidos, dificultad para empezar tareas y ansiedad ante las evaluaciones",
+    "Ausencia total de dificultades",
+    "Hiperactividad muy visible"
+   ],
+   "c": 1,
+   "e": "En las niñas predominan los olvidos, las dificultades de inicio y la ansiedad frente a las evaluaciones.",
+   "s": [
+    [
+     "tdah_guia",
+     "p. 15"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Un estudiante con déficit atencional interrumpe a cada rato para preguntar. ¿Qué apoyo sugiere la guía Mineduc?",
+   "o": [
+    "Prohibirle preguntar",
+    "Sacarlo de la sala",
+    "Darle tarjetas pequeñas para anotar sus preguntas sin interrumpir",
+    "Ignorarlo hasta que se calle"
+   ],
+   "c": 2,
+   "e": "La guía propone tarjetas de 3 x 5 para anotar preguntas sin cortar la clase.",
+   "s": [
+    [
+     "tdah_guia",
+     "p. 57"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Al terminar el recreo, el curso vuelve muy agitado. ¿Qué actividad propone la guía Mineduc?",
+   "o": [
+    "Formar filas y avanzar a un ritmo cada vez más lento, hasta llegar a la respiración",
+    "Dar una prueba sorpresa",
+    "Correr en el patio diez minutos más",
+    "Dejar que cada uno entre cuando quiera"
+   ],
+   "c": 0,
+   "e": "La guía sugiere bajar el ritmo de a poco, terminando con respiración, antes de volver a los asientos.",
+   "s": [
+    [
+     "tdah_guia",
+     "p. 59"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 3,
+   "q": "Según la guía Mineduc, ¿cómo se trabaja un contrato de convivencia de aula?",
+   "o": [
+    "Lo redacta solo el/la inspector/a y se firma en inspectoría",
+    "Se elabora con ideas de todo el curso, se publica y se evalúa diaria o semanalmente",
+    "Se aplica solo al estudiante con diagnóstico",
+    "Se guarda en reserva y no se revisa"
+   ],
+   "c": 1,
+   "e": "El contrato se construye con todo el curso, se publica con sus normas y se revisa con frecuencia.",
+   "s": [
+    [
+     "tdah_guia",
+     "p. 47"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Un docente dice frente al curso: «hoy se le olvidó la pastilla». ¿Qué falla según la guía Mineduc?",
+   "o": [
+    "Ninguna, porque es información útil para el curso",
+    "Solo falla si lo dice en una prueba",
+    "La medicación es confidencial y solo la manejan los adultos a cargo de su cuidado; comentarla lo etiqueta",
+    "Solo falla si el apoderado no autorizó el comentario"
+   ],
+   "c": 2,
+   "e": "La guía pide manejar el apoyo farmacológico de forma confidencial y advierte que comentarlo etiqueta al niño.",
+   "s": [
+    [
+     "tdah_guia",
+     "p. 39"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Una estudiante pasa distraída y te parece claro que «es TDAH». ¿Por qué no debes asumirlo?",
+   "o": [
+    "Porque las niñas nunca lo presentan",
+    "Porque conductas parecidas pueden deberse a ansiedad u otros cuadros, y el especialista debe descartarlos",
+    "Porque la distracción siempre es pereza",
+    "Porque solo se diagnostica en media"
+   ],
+   "c": 1,
+   "e": "La guía exige diagnóstico diferencial: hay que descartar trastornos sensoriales, intelectuales o de ansiedad.",
+   "s": [
+    [
+     "tdah_guia",
+     "pp. 19-21"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Compañeros reclaman que a Diego «lo dejan» pararse en clases y a ellos no. ¿Qué sugiere la guía Mineduc?",
+   "o": [
+    "Retar a Diego para que nadie reclame",
+    "Prohibir que cualquiera se levante",
+    "Dejar que todos se levanten cuando quieran",
+    "Explicitar en las normas del curso sus necesidades de movimiento, para que no se vean como una falta"
+   ],
+   "c": 3,
+   "e": "La guía pide explicitar estas necesidades para que el resto no las vea como incumplimiento de la norma.",
+   "s": [
+    [
+     "tdah_guia",
+     "p. 48"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Un apoderado dice: «Mi hijo ya va al neurólogo, así que el colegio no tiene que hacer nada». ¿Qué señala la guía Mineduc?",
+   "o": [
+    "Que el especialista no resuelve las situaciones cotidianas de la escuela; el colegio también debe apoyar",
+    "Que tiene razón y el colegio se desentiende",
+    "Que el colegio debe cambiar el tratamiento médico",
+    "Que el estudiante debe salir del PIE"
+   ],
+   "c": 0,
+   "e": "La guía advierte que el especialista no resolverá lo que ocurre a diario dentro de la escuela.",
+   "s": [
+    [
+     "tdah_guia",
+     "p. 20"
+    ]
+   ]
+  }
+ ],
+ "fichas": []
+}

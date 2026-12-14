@@ -1,0 +1,444 @@
+{
+ "fuentes": {},
+ "etapas": {
+  "f66": 1,
+  "f68": 1,
+  "f67": 2,
+  "f114": 2,
+  "f115": 2,
+  "f116": 2,
+  "f117": 2,
+  "f118": 3,
+  "f119": 3,
+  "f120": 3,
+  "f121": 4,
+  "f122": 4,
+  "p67": 2,
+  "p121": 2,
+  "p124": 2,
+  "p125": 2,
+  "p118": 3,
+  "p119": 3,
+  "p120": 3,
+  "p122": 3,
+  "p123": 3,
+  "p69": 4,
+  "p126": 4,
+  "c23": 3,
+  "c24": 4,
+  "r77": 1,
+  "r72": 2,
+  "r73": 2,
+  "r75": 3,
+  "r76": 3,
+  "r79": 3,
+  "r80": 3,
+  "r71": 4,
+  "r74": 4,
+  "r78": 4
+ },
+ "lecturas": [
+  {
+   "et": 1,
+   "t": "Un marco legal para estudiar sin barreras",
+   "p": [
+    "La Ley 20.422 busca asegurar la igualdad de oportunidades y la inclusión social de las personas con discapacidad. Define a la persona con discapacidad como quien tiene deficiencias físicas, mentales o sensoriales, temporales o permanentes, que al encontrarse con barreras del entorno ven impedida o restringida su participación plena. La discapacidad, entonces, no está solo en la persona: también está en las escaleras sin rampa, en los avisos solo sonoros o en las actitudes.",
+    "En educación, la ley obliga al Estado a garantizar el acceso a los establecimientos públicos y a los privados que reciben aportes del Estado. Los colegios regulares deben introducir adecuaciones curriculares, de infraestructura y materiales de apoyo. Solo cuando la integración en cursos regulares no es posible, la enseñanza se imparte en clases o escuelas especiales.",
+    "La Ley 21.303 reforzó los derechos de las personas sordas. Reconoce la lengua de señas chilena como lengua oficial de ellas y exige que su educación use esa lengua como primera lengua y el español escrito como segunda. Además, dispone que la enseñanza de la lengua de señas la realicen preferentemente personas sordas calificadas.",
+    "¿Qué significa esto para el/la inspector/a? Que su trabajo diario influye en que un estudiante con discapacidad física, visual o auditiva pueda moverse, comunicarse y participar. Detecta barreras en pasillos, accesos y avisos, y las informa a quien corresponde. Aplica las pautas de trato de Senadis. Y sabe que, ante un acto arbitrario que afecte estos derechos, la ley permite acudir al juez de policía local."
+   ],
+   "s": [
+    [
+     "l20422",
+     "arts. 1, 5, 34, 36 y 57"
+    ],
+    [
+     "l21303"
+    ],
+    [
+     "fis_senadis"
+    ]
+   ],
+   "preguntas": [
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la Ley 20.422, ¿qué tipos de deficiencia pueden dar lugar a una discapacidad?",
+     "o": [
+      "Solo las físicas permanentes",
+      "Físicas, mentales o sensoriales, temporales o permanentes",
+      "Solo las sensoriales",
+      "Solo las que aparecen al nacer"
+     ],
+     "c": 1,
+     "e": "El artículo 5 incluye deficiencias físicas, mentales o sensoriales, temporales o permanentes.",
+     "s": [
+      [
+       "l20422",
+       "art. 5"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿cuándo se imparte la enseñanza en clases o escuelas especiales?",
+     "o": [
+      "Siempre que el estudiante tenga una discapacidad",
+      "Cuando lo pide otro apoderado",
+      "Solo cuando la integración en cursos regulares no es posible",
+      "Cuando el colegio no quiere hacer adecuaciones"
+     ],
+     "c": 2,
+     "e": "El artículo 36 prioriza la educación regular y deja la especial para cuando la integración no es posible.",
+     "s": [
+      [
+       "l20422",
+       "art. 36"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la Ley 21.303, ¿quiénes deben enseñar preferentemente la lengua de señas?",
+     "o": [
+      "Personas sordas calificadas",
+      "Cualquier docente de lenguaje",
+      "Los inspectores",
+      "Los apoderados del curso"
+     ],
+     "c": 0,
+     "e": "La ley dispone que la enseñanza de la LSCh la realicen preferentemente personas sordas calificadas.",
+     "s": [
+      [
+       "l21303"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿qué hace el/la inspector/a con las barreras que detecta en pasillos, accesos y avisos?",
+     "o": [
+      "Las ignora si nadie reclama",
+      "Las informa a quien corresponde",
+      "Las resuelve sacando al estudiante de la actividad",
+      "Las comenta con los apoderados"
+     ],
+     "c": 1,
+     "e": "Detectar barreras e informarlas es parte del rol cotidiano del/la inspector/a.",
+     "s": [
+      [
+       "fis_senadis"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Evacuación inclusiva: antes, durante y después",
+   "p": [
+    "Una evacuación se prepara antes de la emergencia. Senadis recomienda identificar a las personas que necesitarán apoyo, siempre con su consentimiento y protegiendo sus datos sensibles. También pide rutas sin barreras y alertas por varios canales a la vez: sonoras, luminosas, escritas, táctiles o vibratorias. En los simulacros, conviene que personas con discapacidad tengan roles definidos para evaluar si las alertas, los tiempos y los accesos funcionan.",
+    "Durante la emergencia, pregunta antes de ayudar: «¿Cómo te puedo apoyar?». No manipules ni muevas sillas de ruedas, bastones u otros implementos sin autorización, y asegúrate de que las ayudas técnicas se trasladen junto con la persona. Nadie debe ser separado de su persona cuidadora, de su familia ni de su perro de asistencia. Senadis también pide dar atención preferente y prioritaria en evacuaciones y rescates.",
+    "Cada estudiante necesita un contacto distinto. Con un estudiante sordo, usa toques suaves, háblale de frente y apóyate en notas escritas o en un intérprete de lengua de señas. Con un estudiante ciego o con baja visión, preséntate con voz clara antes de tocarlo y ofrécele tu codo como guía. Ante un peligro inmediato, usa una orden breve: «alto, no siga».",
+    "Después del ejercicio, el/la inspector/a revisa qué funcionó y qué no. ¿Hubo una puerta estrecha, una escalera sin pasamanos o un aviso que alguien no percibió? Esas barreras se informan al equipo responsable del plan de seguridad del colegio, para corregirlas antes de la próxima emergencia. Senadis recomienda, además, capacitar al personal de forma permanente en trato digno."
+   ],
+   "s": [
+    [
+     "fis_emerg"
+    ],
+    [
+     "fis_senadis"
+    ],
+    [
+     "seg_pise25"
+    ]
+   ],
+   "preguntas": [
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, ¿qué debe resguardarse al identificar a las personas que necesitarán apoyo en una evacuación?",
+     "o": [
+      "Su consentimiento y sus datos sensibles",
+      "Que su nombre se publique en el diario mural",
+      "Que los apoderados del curso lo sepan",
+      "Nada, porque es una emergencia"
+     ],
+     "c": 0,
+     "e": "Senadis pide hacer el catastro con consentimiento y protegiendo los datos sensibles.",
+     "s": [
+      [
+       "fis_emerg"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "¿Qué papel sugiere Senadis para las personas con discapacidad en los simulacros?",
+     "o": [
+      "Quedarse en la sala hasta el final",
+      "No participar",
+      "Tener roles definidos en los equipos de respuesta",
+      "Salir antes que todos sin aviso"
+     ],
+     "c": 2,
+     "e": "Senadis propone incorporarlas en roles definidos para evaluar alertas, tiempos y accesibilidad.",
+     "s": [
+      [
+       "fis_emerg"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, ¿cómo te presentas ante un estudiante ciego durante una evacuación?",
+     "o": [
+      "Lo tomas del brazo sin hablar",
+      "Le hablas a su acompañante",
+      "Le tocas el hombro y lo empujas hacia la salida",
+      "Te identificas con voz clara antes de tocarlo y le ofreces tu codo"
+     ],
+     "c": 3,
+     "e": "Senadis indica presentarse con voz clara antes de tocar y ofrecer el codo como guía.",
+     "s": [
+      [
+       "fis_emerg"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, ¿qué se hace con las barreras detectadas después del simulacro?",
+     "o": [
+      "Se anotan solo si hubo heridos",
+      "Se informan al equipo responsable del plan de seguridad para corregirlas",
+      "Se esperan al próximo año",
+      "Se le pide al estudiante que se adapte"
+     ],
+     "c": 1,
+     "e": "Revisar el ejercicio e informar las barreras permite corregirlas antes de una emergencia real.",
+     "s": [
+      [
+       "seg_pise25"
+      ],
+      [
+       "fis_emerg"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "et": 1,
+   "q": "¿Cuál de estos es un principio de la Ley 20.422?",
+   "o": [
+    "Vida independiente",
+    "Selección por méritos",
+    "Educación separada",
+    "Asistencialismo"
+   ],
+   "c": 0,
+   "e": "La ley nombra la vida independiente, la accesibilidad y el diseño universal, la intersectorialidad y la participación.",
+   "s": [
+    [
+     "l20422",
+     "art. 3"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 1,
+   "q": "Según la Ley 20.422, ¿qué es la educación especial?",
+   "o": [
+    "Un castigo para estudiantes con mala conducta",
+    "Un colegio privado sin subvención",
+    "Una modalidad del sistema escolar que provee servicios y recursos especializados",
+    "Un taller optativo de los sábados"
+   ],
+   "c": 2,
+   "e": "El artículo 35 la define como una modalidad que entrega servicios y recursos especializados.",
+   "s": [
+    [
+     "l20422",
+     "art. 35"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 1,
+   "q": "¿Qué organismo público publica las pautas de trato y accesibilidad para personas con discapacidad que usa este módulo?",
+   "o": [
+    "La Superintendencia de Pensiones",
+    "El Servicio Nacional de la Discapacidad (Senadis)",
+    "El Servicio de Impuestos Internos",
+    "La Dirección del Trabajo"
+   ],
+   "c": 1,
+   "e": "Senadis elabora recomendaciones de trato, lenguaje, accesibilidad y emergencias.",
+   "s": [
+    [
+     "fis_senadis"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Según Senadis, ¿cuál es la expresión correcta?",
+   "o": [
+    "Lenguaje de señas",
+    "Lengua de señas",
+    "Idioma de gestos",
+    "Mímica sorda"
+   ],
+   "c": 1,
+   "e": "Senadis recomienda «lengua de señas» y desaconseja «lenguaje de señas».",
+   "s": [
+    [
+     "fis_lenguaje"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Según la Ley 20.422, un estudiante que debe estar hospitalizado o en tratamiento ambulatorio:",
+   "o": [
+    "Pierde su matrícula",
+    "Recibe atención escolar en el lugar que indique la prescripción médica",
+    "Debe repetir el año",
+    "Solo puede rendir exámenes libres"
+   ],
+   "c": 1,
+   "e": "El artículo 40 asegura atención escolar donde indique la prescripción médica.",
+   "s": [
+    [
+     "l20422",
+     "art. 40"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Le explicas a un estudiante ciego dónde dejar su mochila. ¿Qué evitas, según Senadis?",
+   "o": [
+    "Hablarle directamente",
+    "Decirle tu nombre",
+    "Usar palabras como «aquí», «allí» o «esto»",
+    "Describir el lugar"
+   ],
+   "c": 2,
+   "e": "Senadis pide evitar palabras que dependen de ver, como «aquí» o «allí».",
+   "s": [
+    [
+     "fis_senadis"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Conversas con un estudiante ciego en inspectoría y debes salir un momento. ¿Qué haces?",
+   "o": [
+    "Le avisas que te vas a ausentar",
+    "Sales en silencio para no interrumpirlo",
+    "Le pides a otro estudiante que lo vigile sin decirle",
+    "Cierras la puerta con llave"
+   ],
+   "c": 0,
+   "e": "Senadis recomienda avisar a la persona cuando uno se retira de la habitación.",
+   "s": [
+    [
+     "fis_senadis"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Se planea una rampa de acceso al patio. Según Senadis, ¿cuál es la pendiente recomendada?",
+   "o": [
+    "Hasta 25 cm por metro",
+    "No importa la pendiente si hay ayuda",
+    "Cualquiera, siempre que tenga color",
+    "Hasta 8 cm de altura por cada metro de largo, con pasamanos en dos alturas"
+   ],
+   "c": 3,
+   "e": "Senadis recomienda una pendiente de hasta 8% y pasamanos a dos alturas.",
+   "s": [
+    [
+     "fis_senadis"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Según la Ley 20.422, ¿qué multa arriesga quien comete un acto arbitrario contra los derechos de una persona con discapacidad?",
+   "o": [
+    "De 10 a 120 UTM, que se duplica si reincide",
+    "De 1 a 5 UTM, sin recargo",
+    "Ninguna, solo una amonestación",
+    "Una multa fija de 1 UF"
+   ],
+   "c": 0,
+   "e": "El artículo 58 fija multas de 10 a 120 UTM, duplicadas en caso de reincidencia.",
+   "s": [
+    [
+     "l20422",
+     "art. 58"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Revisas las salidas de emergencia del colegio. Según Senadis, ¿qué ancho mínimo deben tener?",
+   "o": [
+    "50 cm",
+    "0,90 m o más",
+    "70 cm",
+    "No hay recomendación"
+   ],
+   "c": 1,
+   "e": "Senadis indica salidas de emergencia con un ancho igual o superior a 0,90 m.",
+   "s": [
+    [
+     "fis_senadis"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Según la Ley 20.422, ¿qué deben adoptar progresivamente los establecimientos respecto de estudiantes sordos, ciegos o sordociegos?",
+   "o": [
+    "Exigirles que usen solo lengua oral",
+    "Derivarlos a otro colegio",
+    "Medidas que promuevan el respeto por sus diferencias lingüísticas",
+    "Eximirlos de todas las evaluaciones"
+   ],
+   "c": 2,
+   "e": "El artículo 42 pide medidas progresivas de respeto por las diferencias lingüísticas de estas personas.",
+   "s": [
+    [
+     "l20422",
+     "art. 42"
+    ]
+   ]
+  }
+ ],
+ "fichas": []
+}

@@ -1,0 +1,576 @@
+{
+ "fichas": [
+  {
+   "et": 1,
+   "t": "Permanecer es un derecho",
+   "r": "En establecimientos con reconocimiento oficial, el rendimiento no impide renovar la matrícula y se puede repetir una vez en básica y una vez en media sin perder la matrícula. El embarazo, la maternidad y la paternidad tampoco impiden ingresar ni permanecer.",
+   "s": [
+    [
+     "lge",
+     "art. 11"
+    ]
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Baja por ausencia continua",
+   "r": "Desde 2023 se puede dar de baja del Registro General de Matrícula al estudiante que se ausenta de manera continua y cuyos tutores legales no pueden ser ubicados. Se hace mediante un procedimiento regulado en el reglamento interno.",
+   "s": [
+    [
+     "adm_rex432"
+    ]
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Acompañamiento tras un mal año",
+   "r": "El establecimiento debe dar acompañamiento pedagógico el año siguiente a estudiantes que fueron analizados por riesgo, hayan sido promovidos o no. Estas medidas deben ser autorizadas por el apoderado.",
+   "s": [
+    [
+     "asis_d67",
+     "arts. 11 y 12"
+    ]
+   ]
+  },
+  {
+   "et": 4,
+   "t": "Casos especiales en el reglamento",
+   "r": "El reglamento de evaluación debe fijar criterios para ingreso tardío, cierre anticipado del año, embarazo, servicio militar, certámenes deportivos y becas. También regula la eximición de evaluaciones y los plazos de las recuperativas.",
+   "s": [
+    [
+     "asis_d67",
+     "art. 18 letras i y l"
+    ]
+   ]
+  },
+  {
+   "et": 4,
+   "t": "Premios con cuidado",
+   "r": "Los premios materiales suelen tener un efecto temporal y obligan a subir el estímulo. La competencia entre cursos puede desmotivar a quienes sienten que no pueden ganar. Reconocer el esfuerzo suele funcionar mejor.",
+   "s": [
+    [
+     "asis_idps_consejo",
+     "p. 6 y 7"
+    ]
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "et": 1,
+   "q": "En octubre, un apoderado con mensualidades atrasadas pregunta si su hijo puede seguir viniendo a clases. ¿Qué le respondes?",
+   "o": [
+    "No, hasta que se ponga al día",
+    "Sí: durante el año escolar no se puede cancelar la matrícula ni suspender al estudiante por deudas",
+    "Sí, pero sin derecho a sus notas",
+    "Solo si firma un pagaré"
+   ],
+   "c": 1,
+   "e": "La LGE prohíbe cancelar matrícula, suspender o retener documentos por deudas durante el año.",
+   "s": [
+    [
+     "lge",
+     "art. 11"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Un estudiante de 4° medio técnico-profesional pasa dos días a la semana aprendiendo en una empresa como parte de su formación. Según el Decreto 67, esos días:",
+   "o": [
+    "Se cuentan como inasistencia",
+    "Se cuentan como medio día",
+    "Solo cuentan si el estudiante lo justifica",
+    "Se consideran asistencia regular"
+   ],
+   "c": 3,
+   "e": "Las actividades de aprendizaje en empresas de la formación TP se consideran asistencia regular.",
+   "s": [
+    [
+     "asis_d67",
+     "art. 10"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Una estudiante de 2° medio cuenta que está embarazada y que deberá faltar a controles médicos. ¿Qué corresponde?",
+   "o": [
+    "Sugerirle que congele el año",
+    "Darle las facilidades académicas y administrativas que permitan que siga estudiando, según el reglamento",
+    "Pedirle que no lo cuente a sus compañeros",
+    "Cambiarla de jornada sin consultarle"
+   ],
+   "c": 1,
+   "e": "El embarazo no impide permanecer y el establecimiento debe dar facilidades académicas y administrativas.",
+   "s": [
+    [
+     "lge",
+     "art. 11"
+    ],
+    [
+     "asis_d67",
+     "art. 18 letra l"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "El centro de alumnos propone un concurso entre cursos con un viaje para el de mejor asistencia. Según la ficha de Mineduc para el consejo de profesores, ¿qué riesgo hay?",
+   "o": [
+    "Que la competencia desmotive a los cursos que sienten que no pueden ganar",
+    "Ninguno, los premios siempre mejoran la asistencia",
+    "Que el viaje no se pueda financiar",
+    "Que los estudiantes falten más el día del viaje"
+   ],
+   "c": 0,
+   "e": "Los incentivos externos tienen efecto temporal y la competencia puede desmotivar.",
+   "s": [
+    [
+     "asis_idps_consejo",
+     "p. 6 y 7"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Un estudiante dejó de venir hace semanas y su familia no ha podido ser ubicada. Según la Res. Ex. 432 de 2023, ¿cuándo puede darse de baja del Registro de Matrícula?",
+   "o": [
+    "Cuando lo decida el profesor jefe",
+    "Al día siguiente de la primera falta",
+    "Nunca, aunque no vuelva",
+    "Cuando la ausencia es continua y los tutores no pueden ser ubicados, siguiendo el procedimiento del reglamento interno"
+   ],
+   "c": 3,
+   "e": "La baja exige ausencia continua, tutores no ubicables y un procedimiento regulado en el reglamento interno.",
+   "s": [
+    [
+     "adm_rex432"
+    ]
+   ]
+  }
+ ],
+ "casos": [
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "Los viernes a mediodía",
+   "intro": "Revisando el registro de salida ves que un estudiante de 7° básico es retirado por su padre casi todos los viernes a las 12:00. Lleva así dos meses.",
+   "pasos": [
+    {
+     "q": "¿Qué haces primero?",
+     "o": [
+      {
+       "t": "Le prohíbo al padre retirarlo antes de la hora.",
+       "p": 0,
+       "f": "El apoderado puede retirar a su hijo; lo que corresponde es entender el motivo."
+      },
+      {
+       "t": "No hago nada: los retiros los firma el apoderado.",
+       "p": 0,
+       "f": "Los retiros anticipados reiterados son una señal de alerta."
+      },
+      {
+       "t": "Reviso su asistencia y anotaciones, y lo comento con su profesor o profesora jefe.",
+       "p": 2,
+       "f": "Se mira el patrón completo y se informa a quien acompaña al curso."
+      }
+     ]
+    },
+    {
+     "q": "¿Cómo abordas a la familia?",
+     "o": [
+      {
+       "t": "Lo cito para explicarle por qué importa cada clase y preguntarle qué dificulta que el estudiante se quede hasta el final.",
+       "p": 2,
+       "f": "Se explica el sentido de asistir y se buscan las razones."
+      },
+      {
+       "t": "Le envío una comunicación diciendo que está infringiendo el reglamento.",
+       "p": 1,
+       "f": "Informa, pero cierra el diálogo antes de conocer el motivo."
+      },
+      {
+       "t": "Le pregunto al estudiante frente al curso por qué se va temprano.",
+       "p": 0,
+       "f": "Exponer al estudiante no corresponde."
+      }
+     ]
+    },
+    {
+     "q": "El padre cuenta que lo lleva a trabajar con él en la feria. ¿Qué haces?",
+     "o": [
+      {
+       "t": "Lo amenazo con la pérdida de la matrícula.",
+       "p": 0,
+       "f": "Las amenazas alejan a la familia y no resuelven la barrera."
+      },
+      {
+       "t": "Registro la barrera, la informo al equipo de convivencia o apoyo y acordamos un seguimiento mensual de su asistencia.",
+       "p": 2,
+       "f": "Se deriva y se hace seguimiento."
+      },
+      {
+       "t": "Le pido que firme un compromiso y doy el tema por cerrado.",
+       "p": 1,
+       "f": "El compromiso ayuda, pero sin derivación ni seguimiento el problema sigue."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Los retiros anticipados reiterados son señal de alerta.",
+    "Mirar el patrón y avisar al profesor jefe.",
+    "Dialogar con la familia sobre las barreras.",
+    "Derivar y hacer seguimiento."
+   ],
+   "s": [
+    [
+     "asis_idps_gestion"
+    ],
+    [
+     "asis_idps_consejo",
+     "p. 6"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "titulo": "Embarazada en 3° medio",
+   "intro": "Una estudiante de 3° medio está embarazada. Falta a clases por controles médicos y un profesor le sugiere en el pasillo que «mejor se retire y vuelva el próximo año».",
+   "pasos": [
+    {
+     "q": "La estudiante te cuenta lo que le dijeron y está angustiada. ¿Qué haces?",
+     "o": [
+      {
+       "t": "Le digo que el profesor tiene razón.",
+       "p": 0,
+       "f": "El embarazo no puede ser impedimento para permanecer."
+      },
+      {
+       "t": "La escucho, le explico que tiene derecho a seguir estudiando y lo informo a dirección o UTP.",
+       "p": 2,
+       "f": "Se acoge, se informa el derecho y se canaliza."
+      },
+      {
+       "t": "Le digo que hable directamente con el profesor.",
+       "p": 1,
+       "f": "Puede ayudar, pero el colegio debe hacerse cargo formalmente."
+      }
+     ]
+    },
+    {
+     "q": "¿Cómo se manejan sus inasistencias por controles médicos?",
+     "o": [
+      {
+       "t": "Se registran con su justificación y se aplican los criterios que fija el reglamento de evaluación para embarazo.",
+       "p": 2,
+       "f": "El reglamento de evaluación debe tener criterios para estas situaciones."
+      },
+      {
+       "t": "Se borran del registro.",
+       "p": 0,
+       "f": "El registro de asistencia no se altera."
+      },
+      {
+       "t": "Se cuentan igual que cualquier falta, sin más.",
+       "p": 1,
+       "f": "Se registran, pero además hay que aplicar los criterios especiales del reglamento."
+      }
+     ]
+    },
+    {
+     "q": "Su asistencia baja del 85%. ¿Qué le dices a su apoderada?",
+     "o": [
+      {
+       "t": "Que va a repetir sí o sí.",
+       "p": 0,
+       "f": "El director puede autorizar la promoción con menor asistencia."
+      },
+      {
+       "t": "Que el director, con el jefe técnico y consultando al consejo de profesores, puede autorizar su promoción, y que se le darán facilidades.",
+       "p": 2,
+       "f": "Así lo prevé el Decreto 67."
+      },
+      {
+       "t": "Que el profesor jefe decidirá solo.",
+       "p": 0,
+       "f": "La decisión es del director junto al jefe técnico, consultando al consejo."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "El embarazo no impide permanecer.",
+    "Facilidades académicas y administrativas.",
+    "Criterios especiales en el reglamento de evaluación.",
+    "Promoción con menos de 85%: decide el director."
+   ],
+   "s": [
+    [
+     "lge",
+     "art. 11"
+    ],
+    [
+     "asis_d67",
+     "arts. 10 y 18 letra l"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "De vuelta después de la operación",
+   "intro": "Un estudiante de 6° básico vuelve tras cinco semanas de licencia por una cirugía. Se perdió varias pruebas y su madre está preocupada.",
+   "pasos": [
+    {
+     "q": "¿Cómo lo recibes?",
+     "o": [
+      {
+       "t": "Le pido el certificado y lo mando a clases.",
+       "p": 1,
+       "f": "El certificado se registra, pero conviene una bienvenida y coordinar apoyos."
+      },
+      {
+       "t": "Le doy la bienvenida, registro el certificado y aviso al profesor jefe y a UTP para organizar sus evaluaciones pendientes.",
+       "p": 2,
+       "f": "Se recibe con cuidado y se coordinan las evaluaciones recuperativas."
+      },
+      {
+       "t": "Le digo que tendrá que dar todas las pruebas esta misma semana.",
+       "p": 0,
+       "f": "Las recuperativas siguen plazos del reglamento y no se concentran sin criterio."
+      }
+     ]
+    },
+    {
+     "q": "La madre pregunta si las faltas con licencia «cuentan». ¿Qué le dices?",
+     "o": [
+      {
+       "t": "Que quedan registradas como inasistencia, aunque estén justificadas, y que eso permite al colegio apoyarlo.",
+       "p": 2,
+       "f": "Toda ausencia cuenta en el registro; la justificación da contexto para apoyarlo."
+      },
+      {
+       "t": "Que con licencia no cuentan para nada.",
+       "p": 0,
+       "f": "Las ausencias justificadas también son inasistencia."
+      },
+      {
+       "t": "Que va a repetir por las faltas.",
+       "p": 0,
+       "f": "No se adelanta una decisión que no corresponde a inspectoría."
+      }
+     ]
+    },
+    {
+     "q": "UTP propone medidas de acompañamiento pedagógico. ¿Qué te toca?",
+     "o": [
+      {
+       "t": "Aplicarlas yo sin avisar a la madre, para ganar tiempo.",
+       "p": 0,
+       "f": "Las medidas de acompañamiento deben ser autorizadas por el apoderado."
+      },
+      {
+       "t": "Seguir su asistencia cada mes y avisar al profesor jefe si vuelve a caer.",
+       "p": 2,
+       "f": "El seguimiento mensual permite actuar a tiempo."
+      },
+      {
+       "t": "Nada: el acompañamiento es solo tema de UTP.",
+       "p": 1,
+       "f": "UTP lo diseña, pero el seguimiento de asistencia es parte de tu rol."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Recibir con bienvenida.",
+    "Coordinar evaluaciones recuperativas con UTP.",
+    "Toda ausencia queda registrada.",
+    "Acompañamiento pedagógico si hay riesgo."
+   ],
+   "s": [
+    [
+     "asis_d67",
+     "arts. 10, 12 y 18 letra i"
+    ],
+    [
+     "asis_idps_gestion"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "titulo": "Sin clases hasta que pague",
+   "intro": "Una apoderada te dice que su hijo de 5° básico lleva tres días sin venir porque «del colegio le dijeron que no entraba hasta pagar la mensualidad atrasada».",
+   "pasos": [
+    {
+     "q": "¿Qué le respondes?",
+     "o": [
+      {
+       "t": "Que el estudiante puede y debe venir a clases: durante el año no se puede suspender ni cancelar la matrícula por deudas.",
+       "p": 2,
+       "f": "Así lo establece la LGE."
+      },
+      {
+       "t": "Que efectivamente debe pagar antes de volver.",
+       "p": 0,
+       "f": "Condicionar la asistencia a una deuda está prohibido."
+      },
+      {
+       "t": "Que lo consulte con administración.",
+       "p": 1,
+       "f": "Derivar sin aclarar el derecho deja al estudiante sin clases más días."
+      }
+     ]
+    },
+    {
+     "q": "¿Qué haces luego?",
+     "o": [
+      {
+       "t": "Nada más: ya le expliqué a la apoderada.",
+       "p": 0,
+       "f": "Hay que corregir la causa para que no se repita."
+      },
+      {
+       "t": "Lo comento con los apoderados del curso.",
+       "p": 0,
+       "f": "La situación económica de una familia es confidencial."
+      },
+      {
+       "t": "Registro el relato e informo a dirección de inmediato, para que el mensaje se corrija.",
+       "p": 2,
+       "f": "Se canaliza formalmente."
+      }
+     ]
+    },
+    {
+     "q": "El estudiante vuelve. ¿Cómo registras los tres días?",
+     "o": [
+      {
+       "t": "Los borro del registro para que no le afecten.",
+       "p": 0,
+       "f": "El registro de asistencia no se altera."
+      },
+      {
+       "t": "Quedan como inasistencias y dejo constancia del motivo informado, para que dirección lo considere.",
+       "p": 2,
+       "f": "El registro se mantiene y se documenta el contexto."
+      },
+      {
+       "t": "Le pongo una anotación por faltar.",
+       "p": 0,
+       "f": "El estudiante no fue responsable de las faltas."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "No se suspende ni cancela matrícula por deudas.",
+    "Informar a dirección.",
+    "Confidencialidad de la situación económica.",
+    "El registro no se altera; se documenta el contexto."
+   ],
+   "s": [
+    [
+     "lge",
+     "art. 11"
+    ],
+    [
+     "adm_ede"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "titulo": "El ranking de asistencia",
+   "intro": "En junio la asistencia de 2° básico cae mucho. El director propone un ranking mensual de cursos con un paseo para el ganador.",
+   "pasos": [
+    {
+     "q": "¿Qué le planteas al director?",
+     "o": [
+      {
+       "t": "Que el ranking es buena idea si el premio es más grande.",
+       "p": 0,
+       "f": "Subir el premio no resuelve el efecto temporal de los incentivos."
+      },
+      {
+       "t": "Que la competencia puede desmotivar a los cursos que sienten que no pueden ganar, y que reconocer el esfuerzo suele funcionar mejor.",
+       "p": 2,
+       "f": "Así lo advierte la ficha de Mineduc para el consejo de profesores."
+      },
+      {
+       "t": "Que se haga el ranking, pero solo entre cursos de básica.",
+       "p": 1,
+       "f": "Acota el problema, pero la competencia sigue desmotivando a algunos."
+      }
+     ]
+    },
+    {
+     "q": "¿Cómo analizas la caída de 2° básico?",
+     "o": [
+      {
+       "t": "Reviso la asistencia acumulada de ese curso, la comparo con otros y miro quiénes ya tenían ausentismo crónico el año anterior.",
+       "p": 2,
+       "f": "Se analiza por grupos pequeños y se cruza con el año anterior."
+      },
+      {
+       "t": "Asumo que es por el frío y espero que pase.",
+       "p": 0,
+       "f": "Sin datos no se puede actuar a tiempo."
+      },
+      {
+       "t": "Llamo a todos los apoderados del colegio.",
+       "p": 1,
+       "f": "Contactar ayuda, pero sin análisis no se prioriza a quienes más lo necesitan."
+      }
+     ]
+    },
+    {
+     "q": "La profesora jefe te pide los datos para contactar a las familias. ¿Qué le entregas?",
+     "o": [
+      {
+       "t": "La nómina por correo a todo el consejo de profesores.",
+       "p": 0,
+       "f": "La nómina se comparte solo con quien la necesita, resguardando la confidencialidad."
+      },
+      {
+       "t": "La nómina de su curso en forma confidencial, marcando a quienes tienen más de 20% de inasistencia para priorizarlos.",
+       "p": 2,
+       "f": "Se comparte con el profesor jefe y se prioriza el ausentismo crónico severo."
+      },
+      {
+       "t": "Solo el porcentaje general del curso.",
+       "p": 1,
+       "f": "Sirve para dimensionar, pero no le permite contactar a quienes más faltan."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Evitar la competencia entre cursos.",
+    "Reconocer el esfuerzo más que premiar.",
+    "Analizar por curso y comparar con el año anterior.",
+    "Nómina confidencial; priorizar el ausentismo severo."
+   ],
+   "s": [
+    [
+     "asis_idps_gestion"
+    ],
+    [
+     "asis_idps_consejo",
+     "p. 6 y 7"
+    ]
+   ]
+  }
+ ]
+}

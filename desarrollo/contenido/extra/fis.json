@@ -1,0 +1,573 @@
+{
+ "fichas": [
+  {
+   "et": 2,
+   "t": "Certificación y registro",
+   "r": "La COMPIN certifica la discapacidad. Con ese certificado, la persona puede inscribirse en el Registro Nacional de la Discapacidad y recibir una credencial del Registro Civil. Para menores de 14 años, la pide el padre, la madre o un tercero con poder.",
+   "s": [
+    [
+     "fis_rnd"
+    ]
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Atención en el mesón",
+   "r": "Senadis recomienda mesones con cubierta de 0,78 a 0,83 m de alto y espacio libre debajo, para atender a una persona en silla de ruedas. Pregunta primero si puedes ayudar y evita mirar fijamente sus bastones o muletas.",
+   "s": [
+    [
+     "fis_senadis"
+    ]
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Información para personas ciegas",
+   "r": "Senadis sugiere material en braille o en formato audible, grabado con voz clara y pausada. Si envías un archivo digital, descríbelo e indica su formato. El Decreto 83 incluye el braille entre los modos alternativos de presentar la información.",
+   "s": [
+    [
+     "fis_senadis"
+    ],
+    [
+     "d83",
+     "p. 9"
+    ]
+   ]
+  },
+  {
+   "et": 4,
+   "t": "El baño accesible no es bodega",
+   "r": "Según Senadis, el baño accesible necesita puerta de 0,90 m, un giro libre de 1,50 m y un espacio de transferencia de 0,80 x 1,20 m junto al inodoro. Si ves cajas o útiles de aseo guardados ahí, infórmalo: bloquean su uso.",
+   "s": [
+    [
+     "fis_senadis"
+    ]
+   ]
+  },
+  {
+   "et": 4,
+   "t": "Más palabras a revisar",
+   "r": "Senadis pide cambiar «postrado» por «persona en situación de dependencia», y «capacidades diferentes», «necesidades especiales» o «anormal» por «persona en situación de discapacidad». Todo lenguaje que descalifica vulnera derechos.",
+   "s": [
+    [
+     "fis_lenguaje"
+    ]
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "et": 1,
+   "q": "¿Qué organismo certifica la discapacidad antes de inscribirse en el Registro Nacional de la Discapacidad?",
+   "o": [
+    "El colegio",
+    "La Superintendencia de Educación",
+    "La COMPIN",
+    "El Juzgado de Policía Local"
+   ],
+   "c": 2,
+   "e": "Según ChileAtiende, primero se obtiene la certificación de la COMPIN y luego se inscribe en el registro.",
+   "s": [
+    [
+     "fis_rnd"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Según Senadis, ¿qué expresión reemplaza a «postrado»?",
+   "o": [
+    "Persona en situación de dependencia",
+    "Persona enferma",
+    "Persona inválida",
+    "Persona confinada"
+   ],
+   "c": 0,
+   "e": "La situación de dependencia puede ser transitoria o permanente.",
+   "s": [
+    [
+     "fis_lenguaje"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Debes entregar la citación a reunión a una apoderada ciega. Según Senadis, ¿qué opción es accesible?",
+   "o": [
+    "Pegarla en el diario mural",
+    "Entregársela impresa en letra grande",
+    "Pedirle a su hijo que se la lea",
+    "Enviarla en braille o en un audio claro y pausado"
+   ],
+   "c": 3,
+   "e": "Senadis recomienda braille o formato audible, y describir los archivos digitales.",
+   "s": [
+    [
+     "fis_senadis"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Ves que en el baño accesible guardan escobas y cajas. ¿Qué haces?",
+   "o": [
+    "Nada, porque se usa poco",
+    "Informas a quien corresponde para despejarlo, porque necesita espacio libre de giro y de transferencia",
+    "Pones un cartel de «fuera de servicio»",
+    "Sacas tú las cajas y las dejas en el pasillo"
+   ],
+   "c": 1,
+   "e": "Senadis indica un giro libre de 1,50 m y un espacio de transferencia junto al inodoro.",
+   "s": [
+    [
+     "fis_senadis"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Un apoderado con discapacidad psíquica eleva la voz en inspectoría porque no entiende un trámite. Según Senadis, ¿qué haces?",
+   "o": [
+    "Llamas de inmediato a Carabineros",
+    "Le pides que vuelva otro día",
+    "Mantienes la calma, tienes paciencia y buscas una solución",
+    "Le contestas en el mismo tono para poner límites"
+   ],
+   "c": 2,
+   "e": "Senadis pide paciencia y calma, evaluando la situación y buscando una solución positiva.",
+   "s": [
+    [
+     "fis_senadis"
+    ]
+   ]
+  }
+ ],
+ "casos": [
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "Reunión en el segundo piso",
+   "intro": "La reunión de apoderados de 4° básico es en una sala del segundo piso. El colegio no tiene ascensor. Llega a portería la mamá de Florencia, que es usuaria de silla de ruedas.",
+   "s": [
+    [
+     "l20422",
+     "art. 8"
+    ],
+    [
+     "fis_senadis"
+    ]
+   ],
+   "pasos": [
+    {
+     "q": "¿Cómo la recibes?",
+     "o": [
+      {
+       "t": "Le digo que lamentablemente la reunión es arriba.",
+       "p": 0,
+       "f": "Dejarla fuera es una barrera que se puede evitar."
+      },
+      {
+       "t": "La saludo, le pregunto si necesita ayuda y cómo prefiere recibirla.",
+       "p": 2,
+       "f": "Preguntar primero respeta su autonomía."
+      },
+      {
+       "t": "Tomo su silla y la llevo hasta la escalera.",
+       "p": 0,
+       "f": "No se manipula la silla sin autorización."
+      }
+     ]
+    },
+    {
+     "q": "¿Qué solución buscas?",
+     "o": [
+      {
+       "t": "Coordino con el profesor jefe trasladar la reunión a una sala del primer piso.",
+       "p": 2,
+       "f": "Es un ajuste necesario, simple y sin carga desproporcionada."
+      },
+      {
+       "t": "Le ofrezco que dos apoderados la suban con su silla.",
+       "p": 0,
+       "f": "Es riesgoso y no respeta su decisión."
+      },
+      {
+       "t": "Le ofrezco que el profesor le cuente después lo que se habló.",
+       "p": 1,
+       "f": "Le da información, pero no participa en la reunión."
+      }
+     ]
+    },
+    {
+     "q": "Terminada la reunión, ¿qué haces?",
+     "o": [
+      {
+       "t": "Informo la barrera a dirección y sugiero que las próximas reuniones de ese curso sean en el primer piso.",
+       "p": 2,
+       "f": "Las barreras detectadas se informan para que no se repitan."
+      },
+      {
+       "t": "Nada, se resolvió.",
+       "p": 1,
+       "f": "Se resolvió hoy, pero puede repetirse."
+      },
+      {
+       "t": "Le pido que avise con anticipación cada vez que venga.",
+       "p": 0,
+       "f": "Traslada a ella la responsabilidad de la accesibilidad."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Preguntar antes de ayudar.",
+    "Ajuste necesario: sala accesible.",
+    "Informar la barrera."
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "El horario en el diario mural",
+   "intro": "Vicente, de 3° medio, tiene baja visión. Se publicó el nuevo horario de pruebas solo en el diario mural, con letra pequeña. Llega a inspectoría preguntando cuándo es su prueba de Física.",
+   "s": [
+    [
+     "d83",
+     "p. 9"
+    ],
+    [
+     "fis_senadis"
+    ]
+   ],
+   "pasos": [
+    {
+     "q": "¿Qué haces en ese momento?",
+     "o": [
+      {
+       "t": "Le leo el horario completo de su curso y le pregunto si lo quiere anotado o grabado.",
+       "p": 2,
+       "f": "Le das la información y le preguntas qué formato le sirve."
+      },
+      {
+       "t": "Le digo que se acerque más al diario mural.",
+       "p": 0,
+       "f": "No resuelve la barrera."
+      },
+      {
+       "t": "Le pido que le saque una foto con el celular.",
+       "p": 1,
+       "f": "Puede servirle, pero no le das la información en ese momento."
+      }
+     ]
+    },
+    {
+     "q": "¿Cómo aseguras que reciba los próximos horarios?",
+     "o": [
+      {
+       "t": "Le pido a un compañero que se los dicte siempre.",
+       "p": 1,
+       "f": "Ayuda, pero no es un formato accesible institucional."
+      },
+      {
+       "t": "Coordino con el equipo PIE y el profesor jefe para entregárselos en un formato accesible, como texto ampliado o digital.",
+       "p": 2,
+       "f": "El Decreto 83 contempla presentar la información por modos alternativos."
+      },
+      {
+       "t": "Le recomiendo que venga cada semana a preguntar.",
+       "p": 0,
+       "f": "Le traspasas la carga a él."
+      }
+     ]
+    },
+    {
+     "q": "¿Qué sugieres sobre el diario mural?",
+     "o": [
+      {
+       "t": "Sacarlo.",
+       "p": 0,
+       "f": "Sirve a otros; el problema es cómo se presenta la información."
+      },
+      {
+       "t": "Que la información sea legible, con buen contraste, y que se publique también en otro formato.",
+       "p": 2,
+       "f": "Senadis pide información legible y con buen contraste, y en más de un formato."
+      },
+      {
+       "t": "Escribir todo con plumón rojo.",
+       "p": 1,
+       "f": "Destaca, pero no asegura contraste ni tamaño."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Entregar la información en el momento.",
+    "Formato accesible coordinado con PIE.",
+    "Información legible y en varios formatos."
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "titulo": "La versión de Ignacio",
+   "intro": "Ignacio, de 8° básico, es sordo y usa lengua de señas chilena. Un compañero lo acusa de haberle quitado el celular y ambos llegan alterados a inspectoría. Ignacio intenta explicar con señas.",
+   "s": [
+    [
+     "l21303"
+    ],
+    [
+     "fis_senadis"
+    ],
+    [
+     "l21809",
+     "art. 16 E LGE"
+    ]
+   ],
+   "pasos": [
+    {
+     "q": "¿Qué haces primero?",
+     "o": [
+      {
+       "t": "Escucho al compañero, que se expresa mejor, y decido.",
+       "p": 0,
+       "f": "Decidir con una sola versión vulnera el debido proceso."
+      },
+      {
+       "t": "Separo a ambos, les pido calma y me ubico de frente a Ignacio para que vea mi rostro.",
+       "p": 2,
+       "f": "Calmar y asegurar la comunicación visual."
+      },
+      {
+       "t": "Le pido a Ignacio que hable más fuerte.",
+       "p": 0,
+       "f": "No considera su forma de comunicación."
+      }
+     ]
+    },
+    {
+     "q": "¿Cómo recoges la versión de Ignacio?",
+     "o": [
+      {
+       "t": "Le pido a un compañero que sabe algunas señas que traduzca.",
+       "p": 1,
+       "f": "Puede ayudar a contenerlo, pero no asegura una traducción fiel de su versión."
+      },
+      {
+       "t": "Le pregunto solo con gestos y saco conclusiones.",
+       "p": 0,
+       "f": "Arriesgas malinterpretar lo que dice."
+      },
+      {
+       "t": "Pido apoyo al intérprete o al equipo que maneja LSCh y, mientras tanto, uso notas escritas.",
+       "p": 2,
+       "f": "La ley reconoce la LSCh como su lengua; las notas sirven mientras llega el apoyo."
+      }
+     ]
+    },
+    {
+     "q": "¿Cómo sigues?",
+     "o": [
+      {
+       "t": "Registro ambas versiones e informo al coordinador/a de convivencia educativa para que siga el procedimiento.",
+       "p": 2,
+       "f": "Registro y reporte, escuchando a ambas partes."
+      },
+      {
+       "t": "Sanciono a Ignacio porque el celular apareció en su banco.",
+       "p": 0,
+       "f": "Se debe escuchar a ambas partes antes de aplicar el reglamento."
+      },
+      {
+       "t": "Doy el tema por cerrado si devuelve el celular.",
+       "p": 1,
+       "f": "Resuelve el objeto, pero no se registra ni se reporta."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Comunicación visual de frente.",
+    "Su versión en su lengua.",
+    "Debido proceso para ambos."
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "Seis semanas con muletas",
+   "intro": "Catalina, de 6° básico, vuelve al colegio con el pie enyesado y muletas por seis semanas. Su sala está en el segundo piso y los recreos en el patio son muy concurridos.",
+   "s": [
+    [
+     "l20422"
+    ],
+    [
+     "fis_senadis"
+    ],
+    [
+     "pise"
+    ]
+   ],
+   "pasos": [
+    {
+     "q": "¿Cómo la recibes?",
+     "o": [
+      {
+       "t": "Le pregunto cómo está y en qué necesita apoyo, sin quedarme mirando sus muletas.",
+       "p": 2,
+       "f": "Preguntar y tratarla con naturalidad."
+      },
+      {
+       "t": "Le cargo la mochila sin preguntarle.",
+       "p": 1,
+       "f": "La intención es buena, pero primero se pregunta."
+      },
+      {
+       "t": "Le digo que mejor se quede en casa hasta que se recupere.",
+       "p": 0,
+       "f": "Una deficiencia temporal no le quita el derecho a asistir."
+      }
+     ]
+    },
+    {
+     "q": "¿Qué propones para los recreos y las escaleras?",
+     "o": [
+      {
+       "t": "Que se quede en la sala en todos los recreos.",
+       "p": 0,
+       "f": "La aísla de sus compañeros."
+      },
+      {
+       "t": "Coordinar con el profesor jefe que baje unos minutos antes del timbre, acompañada por una compañera.",
+       "p": 2,
+       "f": "Evita las aglomeraciones sin excluirla."
+      },
+      {
+       "t": "Que baje cuando todos ya bajaron.",
+       "p": 1,
+       "f": "Reduce el riesgo, pero pierde parte del recreo."
+      }
+     ]
+    },
+    {
+     "q": "¿Qué más consideras?",
+     "o": [
+      {
+       "t": "Nada, son solo seis semanas.",
+       "p": 0,
+       "f": "En una emergencia necesita un apoyo definido."
+      },
+      {
+       "t": "Que ella misma vea cómo evacuar si hay una emergencia.",
+       "p": 1,
+       "f": "Su opinión importa, pero el plan lo coordina el colegio."
+      },
+      {
+       "t": "Informar al encargado del plan de seguridad para definir con ella cómo evacuaría en esas semanas.",
+       "p": 2,
+       "f": "El plan de seguridad debe considerar a quienes necesitan apoyo."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Preguntar antes de ayudar.",
+    "Ajustar sin aislar.",
+    "Considerarla en el plan de seguridad."
+   ]
+  },
+  {
+   "n": 1,
+   "et": 4,
+   "titulo": "Estacionamiento ocupado",
+   "intro": "A la hora de entrada, el auto de un funcionario ocupa el estacionamiento accesible del colegio. Llega un apoderado usuario de silla de ruedas que viene a dejar a su hija de kínder y no tiene dónde bajar.",
+   "s": [
+    [
+     "fis_senadis"
+    ],
+    [
+     "l20422"
+    ]
+   ],
+   "pasos": [
+    {
+     "q": "¿Qué haces primero?",
+     "o": [
+      {
+       "t": "Le pido que se estacione en la calle.",
+       "p": 0,
+       "f": "Lo dejas sin la ruta accesible que necesita."
+      },
+      {
+       "t": "Le indico que espere mientras ubico al dueño del auto, y le ofrezco apoyo para su hija.",
+       "p": 2,
+       "f": "Resolver el problema y atender a quien llega."
+      },
+      {
+       "t": "Le ofrezco llevar a su hija a la sala por él.",
+       "p": 1,
+       "f": "Ayuda a la niña, pero no resuelve su acceso."
+      }
+     ]
+    },
+    {
+     "q": "Ubicas al funcionario. ¿Qué le dices?",
+     "o": [
+      {
+       "t": "Que mueva el auto ahora, porque ese espacio es exclusivo para personas con discapacidad.",
+       "p": 2,
+       "f": "El estacionamiento accesible debe quedar libre."
+      },
+      {
+       "t": "Nada, es un colega.",
+       "p": 0,
+       "f": "Ser funcionario no da derecho a usar ese espacio."
+      },
+      {
+       "t": "Que la próxima vez no lo haga.",
+       "p": 1,
+       "f": "Falta liberar el espacio ahora."
+      }
+     ]
+    },
+    {
+     "q": "¿Qué haces después?",
+     "o": [
+      {
+       "t": "Lo comento en la sala de profesores como chiste.",
+       "p": 0,
+       "f": "Ridiculizar no corrige la práctica."
+      },
+      {
+       "t": "Informo a dirección y reviso que el estacionamiento tenga su símbolo en el piso y señalética vertical.",
+       "p": 2,
+       "f": "Senadis pide el símbolo de accesibilidad en el piso y señalética vertical."
+      },
+      {
+       "t": "Pongo un cono en el estacionamiento.",
+       "p": 1,
+       "f": "Ayuda, pero no reemplaza la señalética ni el aviso formal."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "El estacionamiento accesible se respeta.",
+    "Resolver en el momento.",
+    "Señalética visible e informe a dirección."
+   ]
+  }
+ ],
+ "fuentes": {
+  "fis_rnd": {
+   "n": "Registro Nacional de la Discapacidad (RND)",
+   "org": "ChileAtiende",
+   "u": "https://www.chileatiende.gob.cl/fichas/3349-registro-nacional-de-la-discapacidad-rnd"
+  }
+ }
+}

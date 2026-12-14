@@ -1,0 +1,400 @@
+{
+ "fuentes": {},
+ "etapas": {
+  "f75": 1,
+  "f78": 1,
+  "f86": 2,
+  "f87": 2,
+  "f77": 3,
+  "f88": 3,
+  "f89": 3,
+  "f90": 3,
+  "f76": 4,
+  "f85": 4,
+  "p62": 1,
+  "p87": 2,
+  "p88": 2,
+  "p90": 2,
+  "p91": 2,
+  "p86": 3,
+  "p89": 3,
+  "p93": 3,
+  "p68": 4,
+  "p92": 4,
+  "p94": 4,
+  "c12": 3,
+  "c17": 4,
+  "r31": 1,
+  "r37": 1,
+  "r33": 2,
+  "r34": 2,
+  "r38": 2,
+  "r35": 3,
+  "r36": 3,
+  "r39": 3,
+  "r40": 3,
+  "r32": 4
+ },
+ "lecturas": [
+  {
+   "et": 1,
+   "t": "Tutor sombra: qué es y qué dijo la Corte",
+   "p": [
+    "Un tutor sombra es una persona que la familia contrata para acompañar a su hijo o hija dentro de la sala. No es funcionario del colegio y su remuneración la paga la familia. La normativa no regula esta figura en detalle: la deja al acuerdo entre el establecimiento y los apoderados.",
+    "No hay que confundirlo con el Programa de Integración Escolar (PIE). El PIE es un apoyo del propio colegio, con especialistas que trabajan en el aula común junto al profesor de curso. El tutor sombra se suma a ese trabajo, pero no reemplaza los apoyos que el establecimiento debe entregar.",
+    "El caso más citado es un fallo de la Corte de Apelaciones de Copiapó, de junio de 2024. Un liceo negó el ingreso de la tutora que acompañaba desde 2019 a una estudiante autista de séptimo básico. La familia presentó un recurso de protección y la Corte lo acogió. Estimó que el colegio no dio razones suficientes y que, como la discapacidad es una categoría sospechosa, la negativa exigía una justificación especialmente sólida. El interés superior de la niña fue determinante.",
+    "La Corte citó, entre otras normas, la Ley 21.545, la Ley 20.422 y la Ley 20.609. Ordenó permitir el ingreso al aula de la tutora, quien debía cumplir las prescripciones del Ministerio de Educación. Para el/la inspector/a, la lección es simple: el tutor sombra puede existir, tiene requisitos mínimos y su ingreso se decide con dirección, no en la portería."
+   ],
+   "s": [
+    [
+     "copiapo"
+    ],
+    [
+     "pie"
+    ]
+   ],
+   "preguntas": [
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿desde qué año acompañaba la tutora a la estudiante en el caso de Copiapó?",
+     "o": [
+      "Desde 2023",
+      "Desde 2019",
+      "Desde 2015",
+      "Desde el mismo año del fallo"
+     ],
+     "c": 1,
+     "e": "La tutora acompañaba a la estudiante desde 2019.",
+     "s": [
+      [
+       "copiapo"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿qué acción judicial presentó la familia?",
+     "o": [
+      "Un recurso de protección",
+      "Una demanda laboral",
+      "Una querella penal",
+      "Un reclamo en la Contraloría"
+     ],
+     "c": 0,
+     "e": "La familia presentó un recurso de protección, que la Corte acogió.",
+     "s": [
+      [
+       "copiapo"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿cuál es la relación entre el tutor sombra y el PIE?",
+     "o": [
+      "El tutor reemplaza al PIE",
+      "El PIE contrata al tutor",
+      "Son la misma figura con distinto nombre",
+      "El tutor se suma al trabajo del PIE, pero no lo reemplaza"
+     ],
+     "c": 3,
+     "e": "El tutor sombra se suma a los apoyos del colegio, sin reemplazarlos.",
+     "s": [
+      [
+       "pie"
+      ],
+      [
+       "copiapo"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿dónde se decide el ingreso de un tutor sombra?",
+     "o": [
+      "En la portería, por el inspector/a de turno",
+      "En la sala, por el profesor de asignatura",
+      "Con dirección",
+      "Por votación del curso"
+     ],
+     "c": 2,
+     "e": "El ingreso se decide con dirección, no en la portería.",
+     "s": [
+      [
+       "copiapo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Cuando llega un tutor sombra: la tarea de inspectoría",
+   "p": [
+    "El ingreso de un tutor sombra parte con una autorización escrita. Según lo que la Seremi informó en el caso de Copiapó, citando un dictamen de Contraloría, la firma el representante legal del sostenedor o el director, para ingresar y permanecer en el establecimiento. Si alguien llega a la portería diciendo que es tutor y no hay información, se consulta con dirección antes de dejarlo pasar a la sala.",
+    "Los requisitos citados en ese fallo son: autorización escrita, remuneración pagada por la familia, idoneidad psicológica, moral y técnica, no estar inhabilitado para trabajar con menores de edad y cumplir el reglamento interno. La decisión de autorizar es de dirección. El/la inspector/a se asegura de conocer por escrito lo acordado.",
+    "Con la autorización a la vista, el ingreso del tutor se registra como el de cualquier adulto externo. Conviene tener por escrito el horario, los espacios y las funciones acordadas. Aunque el tutor apoye, el cuidado de todos los estudiantes sigue siendo responsabilidad del colegio.",
+    "En el día a día, el tutor se coordina con el equipo. Si el estudiante tiene un PAEC, quienes trabajan directamente con él deben conocerlo, igual que sus cambios. Las adecuaciones curriculares las define el equipo del establecimiento en el PACI, con participación de la familia. Acompañar no es hacer las cosas por el estudiante, sino ayudarle a participar de forma cada vez más autónoma. Si surge una duda o un problema, el/la inspector/a lo canaliza al equipo PIE o de convivencia."
+   ],
+   "s": [
+    [
+     "copiapo"
+    ],
+    [
+     "tea_paec"
+    ],
+    [
+     "d83"
+    ]
+   ],
+   "preguntas": [
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, ¿quién firma la autorización para que un tutor sombra ingrese y permanezca en el colegio?",
+     "o": [
+      "El/la inspector/a general",
+      "El profesor jefe",
+      "El representante legal del sostenedor o el director",
+      "El centro de padres"
+     ],
+     "c": 2,
+     "e": "Según lo citado en el fallo, firma el representante legal del sostenedor o el director.",
+     "s": [
+      [
+       "copiapo"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, ¿qué conviene tener por escrito sobre el trabajo del tutor?",
+     "o": [
+      "El horario, los espacios y las funciones acordadas",
+      "Su historial médico",
+      "Las notas de sus estudios",
+      "Su opinión sobre el colegio"
+     ],
+     "c": 0,
+     "e": "Conocer por escrito horario, espacios y funciones permite a inspectoría actuar con claridad.",
+     "s": [
+      [
+       "copiapo"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, ¿cuál de estos es un requisito citado en el fallo de Copiapó?",
+     "o": [
+      "Ser apoderado de otro estudiante del curso",
+      "Vivir cerca del colegio",
+      "Tener contrato con el sostenedor",
+      "Idoneidad psicológica, moral y técnica"
+     ],
+     "c": 3,
+     "e": "El fallo cita la idoneidad psicológica, moral y técnica entre los requisitos.",
+     "s": [
+      [
+       "copiapo"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, si alguien llega a portería diciendo ser tutor sombra y no hay información, ¿qué se hace?",
+     "o": [
+      "Se le deja entrar si muestra su carnet",
+      "Se consulta con dirección antes de dejarlo pasar a la sala",
+      "Se le pide que espere en la sala con el estudiante",
+      "Se llama a la familia para que lo autorice por teléfono"
+     ],
+     "c": 1,
+     "e": "Sin autorización conocida, se consulta con dirección antes del ingreso al aula.",
+     "s": [
+      [
+       "copiapo"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "et": 1,
+   "q": "En el caso de la tutora sombra resuelto en Copiapó en 2024, ¿qué ley sobre autismo citó la Corte?",
+   "o": [
+    "La Ley 21.128",
+    "La Ley 20.000",
+    "La Ley 21.156",
+    "La Ley 21.545"
+   ],
+   "c": 3,
+   "e": "La Corte citó la Ley 21.545 sobre inclusión de personas con TEA.",
+   "s": [
+    [
+     "copiapo"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 1,
+   "q": "Además de la Ley TEA, la Corte de Copiapó citó la ley que establece medidas contra la discriminación. ¿Cuál es?",
+   "o": [
+    "La Ley 20.609",
+    "La Ley 19.464",
+    "La Ley 21.325",
+    "La Ley 20.529"
+   ],
+   "c": 0,
+   "e": "La Ley 20.609 (Ley Zamudio) define la discriminación arbitraria y fue citada en el fallo.",
+   "s": [
+    [
+     "copiapo"
+    ],
+    [
+     "l20609"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 1,
+   "q": "Cuando un tutor sombra acompaña a un estudiante en la sala, ¿quién sigue a cargo del cuidado de todos los estudiantes?",
+   "o": [
+    "El tutor sombra",
+    "El colegio",
+    "La familia que lo contrató",
+    "Nadie en particular"
+   ],
+   "c": 1,
+   "e": "El tutor apoya, pero el cuidado sigue siendo responsabilidad del colegio.",
+   "s": [
+    [
+     "copiapo"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "¿Por qué la Corte de Copiapó exigió una justificación especialmente sólida para negar la tutora sombra?",
+   "o": [
+    "Porque la tutora era funcionaria pública",
+    "Porque la familia pagaba la mensualidad",
+    "Porque la discapacidad es una categoría sospechosa de discriminación",
+    "Porque el colegio no tenía PIE"
+   ],
+   "c": 2,
+   "e": "Ante una categoría sospechosa como la discapacidad, una negativa requiere una justificación muy sólida.",
+   "s": [
+    [
+     "copiapo"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Un apoderado te pregunta en portería si su hijo puede tener un tutor sombra. ¿Qué haces?",
+   "o": [
+    "Lo orientas a plantearlo a dirección, que es quien autoriza y fija los acuerdos",
+    "Le dices que sí y que traiga al tutor mañana",
+    "Le dices que está prohibido por ley",
+    "Lo autorizas si el tutor tiene título"
+   ],
+   "c": 0,
+   "e": "La autorización y los acuerdos son de dirección; inspectoría orienta y canaliza.",
+   "s": [
+    [
+     "copiapo"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 3,
+   "q": "Un docente te comenta que el tutor sombra hace las tareas por el estudiante. ¿Qué corresponde?",
+   "o": [
+    "Retirar al tutor de la sala por tu cuenta",
+    "Ignorarlo, porque el tutor lo contrata la familia",
+    "Pedirle al estudiante que lo reemplace otro compañero",
+    "Comunicarlo al equipo PIE o de convivencia, porque el acompañamiento debe promover la autonomía"
+   ],
+   "c": 3,
+   "e": "El Decreto 83 busca que el estudiante acceda de forma autónoma; las dudas se canalizan al equipo.",
+   "s": [
+    [
+     "d83"
+    ],
+    [
+     "copiapo"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 3,
+   "q": "El acuerdo escrito dice que la tutora acompaña al estudiante en la sala. Ella te pide acompañarlo también en el comedor. ¿Qué haces?",
+   "o": [
+    "La dejas pasar, porque ya está autorizada",
+    "Le prohíbes para siempre volver al colegio",
+    "Revisas los acuerdos y consultas a dirección, porque los espacios se definen por escrito",
+    "Le pides al estudiante que decida"
+   ],
+   "c": 2,
+   "e": "Los espacios del tutor son parte de los acuerdos escritos con dirección.",
+   "s": [
+    [
+     "copiapo"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Un colegio argumenta que fortaleció su PIE y por eso no autoriza la tutora sombra. ¿Qué dijo la Corte de Copiapó sobre ese argumento?",
+   "o": [
+    "Que no explicaba por qué el colegio se oponía a la tutora",
+    "Que era suficiente para rechazarla",
+    "Que obligaba a la familia a retirar a la estudiante",
+    "Que el PIE debía pagar a la tutora"
+   ],
+   "c": 0,
+   "e": "La Corte estimó que el fortalecimiento del PIE no justificaba la negativa.",
+   "s": [
+    [
+     "copiapo"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "El fallo de Copiapó ordenó permitir el ingreso de la tutora sombra. ¿Con qué condición?",
+   "o": [
+    "Que el colegio le pagara el sueldo",
+    "Que cumpliera las prescripciones del Ministerio de Educación, mientras el interés superior de la niña lo requiriera",
+    "Que la tutora reemplazara al profesor jefe",
+    "Que la estudiante renunciara al PIE"
+   ],
+   "c": 1,
+   "e": "La Corte condicionó el ingreso al cumplimiento de lo establecido por Mineduc y al interés superior de la niña.",
+   "s": [
+    [
+     "copiapo"
+    ]
+   ]
+  }
+ ]
+}

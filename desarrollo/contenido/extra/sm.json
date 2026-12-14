@@ -1,0 +1,577 @@
+{
+ "fichas": [
+  {
+   "et": 1,
+   "t": "Salud mental en la Ley 21.809",
+   "r": "La Ley 21.809 pone la salud mental de toda la comunidad educativa como un eje central de acción. El Plan de Gestión de la convivencia debe considerar el desarrollo socioemocional y la salud mental desde un enfoque pedagógico y de prevención de factores de riesgo.",
+   "s": [
+    [
+     "conv_ori21809",
+     "p. 4 y 12"
+    ],
+    [
+     "l21809",
+     "art. 16 D LGE"
+    ]
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Nivel de riesgo: a quién se informa",
+   "r": "En la guía Minsal, si el riesgo suicida es bajo se informa al área de convivencia; si es medio o alto, al director, que contacta a la familia y se entrega la ficha de derivación. En todo caso de riesgo se informa al equipo de convivencia. Tú no evalúas solo: avisas de inmediato.",
+   "s": [
+    [
+     "sm_suic",
+     "p. 38-39"
+    ]
+   ]
+  },
+  {
+   "et": 3,
+   "t": "El regreso tras un intento",
+   "r": "Según Minsal, volver a clases y a las rutinas es vital para recuperarse. El regreso se conversa con los padres, el encargado, los profesores y el estudiante, y se acuerdan apoyos, como parcelar las evaluaciones pendientes. Después, el colegio sigue atento a nuevas señales.",
+   "s": [
+    [
+     "sm_suic",
+     "p. 43-44"
+    ],
+    [
+     "sm_c3",
+     "p. 17"
+    ]
+   ]
+  },
+  {
+   "et": 4,
+   "t": "Aviso al Deprov",
+   "r": "Las orientaciones de la Ley 21.809 indican que, ante un suicidio o un intento, el equipo directivo informa al Departamento Provincial de Educación. Eso activa un protocolo coordinado entre Mineduc y Minsal para las primeras 24 horas. Si te enteras, avisas de inmediato a dirección.",
+   "s": [
+    [
+     "conv_ori21809",
+     "p. 12"
+    ]
+   ]
+  },
+  {
+   "et": 4,
+   "t": "Comunicar sin dañar",
+   "r": "Minsal pide una versión única para evitar rumores y nunca dar detalles de un intento. Tras una muerte, no se informa a los estudiantes hasta consultar a la familia, solo el portavoz habla con la prensa y se evitan memoriales que muestren al estudiante como figura heroica.",
+   "s": [
+    [
+     "sm_suic",
+     "p. 43-46"
+    ]
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "et": 1,
+   "q": "Según las orientaciones de la Ley 21.809, ¿qué lugar tiene la salud mental de la comunidad educativa?",
+   "o": [
+    "Es un eje central de acción",
+    "Es un tema exclusivo de los centros de salud",
+    "Solo se aborda si hay un diagnóstico",
+    "Es responsabilidad única de la familia"
+   ],
+   "c": 0,
+   "e": "La ley la pone como eje central y la integra al Plan de Gestión con enfoque preventivo.",
+   "s": [
+    [
+     "conv_ori21809",
+     "p. 4"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Según la guía Minsal, ¿cuál de estos es un factor protector frente a la conducta suicida?",
+   "o": [
+    "Evitar hablar de los problemas",
+    "Tener muchos seguidores en redes sociales",
+    "Pasar más tiempo solo para pensar",
+    "Tener buenas relaciones con compañeros y la capacidad de pedir ayuda"
+   ],
+   "c": 3,
+   "e": "Minsal nombra las buenas relaciones con pares, buscar ayuda y contar con apoyo como factores protectores.",
+   "s": [
+    [
+     "sm_suic",
+     "p. 14"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Un estudiante te muestra una publicación de una compañera que dice que quiere «desaparecer para siempre». ¿Qué haces?",
+   "o": [
+    "Le dices que seguro es para llamar la atención",
+    "Lo tomas en serio e informas de inmediato al equipo de convivencia según el protocolo",
+    "Le escribes tú a la compañera por redes sociales",
+    "Esperas a ver si publica algo más"
+   ],
+   "c": 1,
+   "e": "Minsal pide considerar en serio toda amenaza e informar siempre al equipo de convivencia ante riesgo.",
+   "s": [
+    [
+     "sm_suic",
+     "p. 38-39"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Tras la muerte de un estudiante, un periodista llama a inspectoría para pedir detalles. Según la guía Minsal:",
+   "o": [
+    "Le cuentas lo que sabes, para evitar versiones falsas",
+    "Le das el teléfono de la familia",
+    "Solo el portavoz designado habla con los medios; tú derivas la llamada",
+    "Le confirmas la causa, pero sin nombres"
+   ],
+   "c": 2,
+   "e": "El colegio no inicia contacto con medios y solo el portavoz está autorizado para hablar.",
+   "s": [
+    [
+     "sm_suic",
+     "p. 46"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Tras el intento de suicidio de una estudiante, su curso pide saber qué pasó. Según la guía Minsal:",
+   "o": [
+    "Si ella y sus padres lo permiten, se puede hablar de cómo apoyarla, sin dar nunca detalles del intento",
+    "Se cuenta todo, para que aprendan",
+    "Se prohíbe hablar del tema en el colegio",
+    "El/la inspector/a explica lo ocurrido en el recreo"
+   ],
+   "c": 0,
+   "e": "Minsal permite hablar con autorización de cómo apoyarla y prohíbe dar detalles del intento.",
+   "s": [
+    [
+     "sm_suic",
+     "p. 43-44"
+    ]
+   ]
+  }
+ ],
+ "casos": [
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "Lo que contó una amiga",
+   "intro": "En el recreo, Antonia, de 1° medio, te busca nerviosa. Te muestra un mensaje de su amiga Camila, del mismo curso, que dice que ya no quiere vivir. Antonia te pide que no le digas a nadie que ella te lo contó.",
+   "pasos": [
+    {
+     "q": "¿Qué le respondes a Antonia?",
+     "o": [
+      {
+       "t": "Le agradezco la confianza, le explico que por la seguridad de Camila debo avisar al equipo, y que cuidaremos su nombre en lo posible.",
+       "p": 2,
+       "f": "Los pensamientos suicidas nunca se mantienen en secreto; se cuida a quien avisa."
+      },
+      {
+       "t": "Le prometo que no diré nada.",
+       "p": 0,
+       "f": "Ante riesgo vital la confidencialidad tiene límites."
+      },
+      {
+       "t": "Le digo que hable ella con Camila primero.",
+       "p": 0,
+       "f": "Una compañera no carga con esa responsabilidad."
+      }
+     ]
+    },
+    {
+     "q": "Camila está en clases. ¿Qué haces ahora?",
+     "o": [
+      {
+       "t": "Espero al final del día para ver cómo sale.",
+       "p": 0,
+       "f": "El riesgo se informa de inmediato."
+      },
+      {
+       "t": "Informo de inmediato al equipo de convivencia para que un profesional converse con Camila en privado, y ayudo a que no quede sola mientras tanto.",
+       "p": 2,
+       "f": "Aviso inmediato, conversación privada y acompañamiento."
+      },
+      {
+       "t": "La saco de la sala delante de todos para preguntarle si es verdad.",
+       "p": 1,
+       "f": "Actuar rápido es correcto, pero la conversación debe ser privada y con el equipo."
+      }
+     ]
+    },
+    {
+     "q": "¿Qué haces después con Antonia?",
+     "o": [
+      {
+       "t": "Le digo que ya no se preocupe, que no es su tema.",
+       "p": 1,
+       "f": "Liberarla de la responsabilidad está bien, pero también necesita apoyo."
+      },
+      {
+       "t": "Le pido que vigile a Camila y me avise.",
+       "p": 0,
+       "f": "El seguimiento es de los adultos, no de una compañera."
+      },
+      {
+       "t": "Le recuerdo que hizo lo correcto, le pregunto cómo está y le digo dónde puede pedir apoyo, incluida la línea *4141.",
+       "p": 2,
+       "f": "Quien avisa también puede quedar afectado y necesita saber dónde buscar ayuda."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Nunca guardar en secreto un riesgo suicida.",
+    "Avisar de inmediato al equipo.",
+    "Conversación privada con un profesional.",
+    "Cuidar también a quien avisa."
+   ],
+   "s": [
+    [
+     "sm_suic",
+     "p. 16, 34 y 38-39"
+    ],
+    [
+     "sm_4141"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "titulo": "«Hoy lo voy a hacer»",
+   "intro": "Al final del recreo, Valentina, de 3° medio, se queda atrás y te dice en voz baja que ya decidió quitarse la vida hoy y que solo quería despedirse de alguien.",
+   "pasos": [
+    {
+     "q": "¿Qué haces en ese momento?",
+     "o": [
+      {
+       "t": "Le digo que no piense esas cosas y que vuelva a clases.",
+       "p": 0,
+       "f": "Minimizar es peligroso; toda amenaza se toma en serio."
+      },
+      {
+       "t": "La dejo en inspectoría y voy a buscar al psicólogo.",
+       "p": 0,
+       "f": "No se deja sola a una estudiante en riesgo inminente."
+      },
+      {
+       "t": "La invito a un lugar privado, me quedo con ella, la escucho con calma y pido por radio que venga un integrante del equipo de convivencia o dirección.",
+       "p": 2,
+       "f": "Ante riesgo alto nunca se deja sola; se escucha y se pide ayuda sin separarse de ella."
+      }
+     ]
+    },
+    {
+     "q": "Llega la encargada de convivencia y confirma riesgo inminente. ¿Qué corresponde según Minsal?",
+     "o": [
+      {
+       "t": "Llevarla al servicio de urgencia más cercano, acompañada, y avisar a los padres al mismo tiempo.",
+       "p": 2,
+       "f": "Así lo indica la guía Minsal ante riesgo inminente."
+      },
+      {
+       "t": "Esperar a que lleguen los padres para decidir.",
+       "p": 1,
+       "f": "Los padres se avisan, pero el traslado a urgencias no se posterga."
+      },
+      {
+       "t": "Mandarla a su casa para que descanse.",
+       "p": 0,
+       "f": "El riesgo inminente requiere atención de urgencia y compañía."
+      }
+     ]
+    },
+    {
+     "q": "Días después, Valentina vuelve al colegio. ¿Cuál es tu aporte?",
+     "o": [
+      {
+       "t": "Le pregunto en el pasillo por lo que pasó.",
+       "p": 0,
+       "f": "No se expone a la estudiante; el apoyo se acuerda con el equipo."
+      },
+      {
+       "t": "La saludo con naturalidad, respeto lo acordado por el equipo para su regreso y aviso de inmediato si noto nuevas señales.",
+       "p": 2,
+       "f": "Seguimiento discreto y atención a nuevas señales."
+      },
+      {
+       "t": "Cuento a otros funcionarios lo que vi, para que estén atentos.",
+       "p": 1,
+       "f": "Estar atentos es útil, pero la información sensible es confidencial y la maneja el equipo."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Nunca dejarla sola.",
+    "Pedir ayuda sin separarse de ella.",
+    "Riesgo inminente: urgencia y aviso a los padres.",
+    "Seguimiento discreto al regreso."
+   ],
+   "s": [
+    [
+     "sm_suic",
+     "p. 37-39 y 43-44"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "El regreso de Tomás",
+   "intro": "Tomás, de 2° medio, vuelve al colegio dos semanas después de un intento de suicidio. En el patio circulan rumores y un profesor te dice que quiere «hablar con el curso de lo que hizo Tomás, con todos los detalles, para que aprendan».",
+   "pasos": [
+    {
+     "q": "¿Qué respondes al profesor?",
+     "o": [
+      {
+       "t": "Que me parece bien, porque así se evita que se repita.",
+       "p": 0,
+       "f": "Nunca se dan detalles de un intento."
+      },
+      {
+       "t": "Que lo plantee al equipo a cargo: solo con permiso de Tomás y su familia se habla de cómo apoyarlo, y nunca de detalles.",
+       "p": 2,
+       "f": "Así lo indica la guía Minsal."
+      },
+      {
+       "t": "Que no se hable nunca del tema en el colegio.",
+       "p": 1,
+       "f": "Evitar detalles es correcto, pero con permiso se puede hablar de cómo apoyarlo."
+      }
+     ]
+    },
+    {
+     "q": "Escuchas a un grupo de estudiantes comentando versiones falsas en el pasillo. ¿Qué haces?",
+     "o": [
+      {
+       "t": "Les cuento la versión real para que dejen de inventar.",
+       "p": 0,
+       "f": "La información sensible es confidencial."
+      },
+      {
+       "t": "Los anoto a todos.",
+       "p": 1,
+       "f": "Frenar el rumor está bien, pero el foco es cuidar, no sancionar."
+      },
+      {
+       "t": "Les pido con calma que no difundan rumores, porque pueden dañar, y lo informo al equipo para que se entregue la versión acordada.",
+       "p": 2,
+       "f": "Minsal busca una versión única para evitar rumores."
+      }
+     ]
+    },
+    {
+     "q": "Durante las semanas siguientes, ¿qué te corresponde?",
+     "o": [
+      {
+       "t": "Estar atento a nuevas señales de alerta y avisar al equipo, que coordina con la familia y salud.",
+       "p": 2,
+       "f": "Seguimiento coordinado y atención a señales."
+      },
+      {
+       "t": "Nada, porque ya está en tratamiento.",
+       "p": 0,
+       "f": "El colegio sigue atento a nuevas señales tras la derivación."
+      },
+      {
+       "t": "Revisar su mochila cada día.",
+       "p": 0,
+       "f": "No corresponde: el seguimiento lo coordina el equipo con la familia y salud."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Nunca detalles del intento.",
+    "Versión única para evitar rumores.",
+    "El regreso se acuerda con la familia.",
+    "Atención a nuevas señales."
+   ],
+   "s": [
+    [
+     "sm_suic",
+     "p. 43-44"
+    ],
+    [
+     "sm_c3",
+     "p. 17"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "titulo": "La noticia del lunes",
+   "intro": "El lunes temprano llegan llamadas: un estudiante de 4° medio murió el fin de semana. En redes circulan versiones sobre la causa, un periodista espera en la puerta y un grupo de alumnos quiere pegar fotos suyas en el muro del patio.",
+   "pasos": [
+    {
+     "q": "Un apoderado llama para preguntar si fue un suicidio. ¿Qué respondes?",
+     "o": [
+      {
+       "t": "Le digo que el colegio entregará la información oficial, y aviso a dirección de la llamada.",
+       "p": 2,
+       "f": "La información se entrega de forma coordinada, tras consultar a la familia."
+      },
+      {
+       "t": "Le digo lo que escuché a otros funcionarios.",
+       "p": 0,
+       "f": "No se difunde información no confirmada."
+      },
+      {
+       "t": "Le confirmo que sí, porque ya circula en redes.",
+       "p": 0,
+       "f": "La causa no se informa a la comunidad sin consultar a la familia."
+      }
+     ]
+    },
+    {
+     "q": "El periodista te pide una declaración. ¿Qué haces?",
+     "o": [
+      {
+       "t": "Le doy una declaración breve para que no inventen.",
+       "p": 0,
+       "f": "El personal no habla con medios."
+      },
+      {
+       "t": "Le digo que solo el portavoz del colegio está autorizado y le doy el contacto de dirección.",
+       "p": 2,
+       "f": "Solo el portavoz habla con los medios."
+      },
+      {
+       "t": "Le pido que se vaya y cierro la puerta sin explicarle.",
+       "p": 1,
+       "f": "No declarar es correcto, pero conviene derivarlo al portavoz con respeto."
+      }
+     ]
+    },
+    {
+     "q": "¿Qué haces con los alumnos que quieren pegar fotos en el muro?",
+     "o": [
+      {
+       "t": "Los dejo, porque es su forma de despedirse.",
+       "p": 1,
+       "f": "Su necesidad es legítima, pero Minsal pide evitar memoriales que lo muestren como figura heroica."
+      },
+      {
+       "t": "Retiro las fotos sin hablar con ellos.",
+       "p": 0,
+       "f": "Se acoge el duelo; no se reprime."
+      },
+      {
+       "t": "Los acojo, les explico que el colegio está organizando formas cuidadas de recordarlo y aviso al equipo, que pone atención especial en sus amigos cercanos.",
+       "p": 2,
+       "f": "Se acoge el duelo, se evitan memoriales riesgosos y se cuida a los más vulnerables."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "No informar la causa sin consultar a la familia.",
+    "Solo el portavoz habla con la prensa.",
+    "Evitar memoriales que lo muestren como héroe.",
+    "Cuidar a los amigos cercanos."
+   ],
+   "s": [
+    [
+     "sm_suic",
+     "p. 44-46"
+    ],
+    [
+     "conv_ori21809",
+     "p. 12"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "Dolor de guatita todos los días",
+   "intro": "Desde hace tres semanas, Benjamín, de 3° básico, pasa casi todas las mañanas por inspectoría diciendo que le duele la guata. La TENS no encuentra nada y él pide llamar a su mamá.",
+   "pasos": [
+    {
+     "q": "¿Cómo lo recibes hoy?",
+     "o": [
+      {
+       "t": "Le digo que no está enfermo y que vuelva a clases.",
+       "p": 0,
+       "f": "Los dolores sin causa médica pueden ser una señal de alerta."
+      },
+      {
+       "t": "Llamo a su mamá para que lo retire todos los días.",
+       "p": 1,
+       "f": "Avisar a la familia sirve, pero retirarlo siempre no aborda lo que le pasa."
+      },
+      {
+       "t": "Lo acojo con calma, le pregunto cómo está y lo escucho sin presionarlo a contar.",
+       "p": 2,
+       "f": "Primera respuesta: acoger y escuchar sin presionar."
+      }
+     ]
+    },
+    {
+     "q": "Benjamín cuenta que le da miedo una prueba y que en la casa «hay peleas». ¿Qué haces?",
+     "o": [
+      {
+       "t": "Registro su relato con sus palabras y lo informo al profesor jefe y al equipo de convivencia.",
+       "p": 2,
+       "f": "Registrar y canalizar al equipo es tu rol."
+      },
+      {
+       "t": "Le prometo que no le contarás a nadie.",
+       "p": 0,
+       "f": "No se promete reserva de algo que puede requerir protección."
+      },
+      {
+       "t": "Le pregunto detalles de las peleas para saber si hay un delito.",
+       "p": 0,
+       "f": "No investigas: registras su relato y lo informas."
+      }
+     ]
+    },
+    {
+     "q": "El equipo evalúa el caso. ¿Qué aportas?",
+     "o": [
+      {
+       "t": "Le doy mi diagnóstico: es ansiedad.",
+       "p": 0,
+       "f": "El personal no diagnostica."
+      },
+      {
+       "t": "El registro de sus visitas: fechas, horas y lo que dijo, para que el equipo decida con la familia si corresponde derivar.",
+       "p": 2,
+       "f": "Las señales que duran semanas pueden requerir derivación, que se decide con la familia."
+      },
+      {
+       "t": "Sugiero que se le prohíba ir a inspectoría.",
+       "p": 1,
+       "f": "Limitar visitas no ayuda; las visitas son un dato útil."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Los dolores sin causa pueden ser señal.",
+    "Acoger sin presionar.",
+    "Registrar y canalizar, sin investigar.",
+    "El equipo decide derivar con la familia."
+   ],
+   "s": [
+    [
+     "sm_c3",
+     "p. 8-11"
+    ]
+   ]
+  }
+ ]
+}

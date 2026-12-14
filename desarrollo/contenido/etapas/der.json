@@ -1,0 +1,67 @@
+{
+  "fuentes": {},
+  "etapas": {
+    "f30": 1, "f126": 1,
+    "f15": 2, "f29": 2, "f123": 2, "f124": 2,
+    "f24": 3, "f25": 3, "f125": 3,
+    "f22": 4, "f26": 4, "f28": 4,
+    "p23": 1, "p128": 1,
+    "p12": 2, "p21": 2, "p25": 2, "p127": 2, "p130": 2,
+    "p19": 3, "p20": 3, "p129": 3,
+    "p17": 4, "p22": 4, "p131": 4, "p132": 4,
+    "c2": 3, "c25": 3, "c7": 4,
+    "r81": 1, "r88": 1,
+    "r82": 2, "r83": 2, "r86": 2,
+    "r87": 3, "r89": 3, "r90": 3,
+    "r84": 4, "r85": 4
+  },
+  "lecturas": [
+    {
+      "et": 1,
+      "t": "Niños, niñas y adolescentes con derechos",
+      "p": [
+        "Chile promulgó en 1990 la Convención sobre los Derechos del Niño, que considera niño a toda persona menor de 18 años. Más tarde, la Ley 21.430 creó un Sistema de Garantías y Protección Integral de los Derechos de la Niñez y Adolescencia. Ese sistema reúne políticas, instituciones y normas, entre ellas los tribunales, los órganos del Estado y la Defensoría de la Niñez. Si hay duda sobre si alguien es menor de 18 años, la ley presume que lo es cuando eso favorece sus derechos.",
+        "La ley dice que respetar, promover y proteger estos derechos es deber de la familia, de los órganos del Estado y de la sociedad. Sus principios guían el trabajo diario en la escuela: el interés superior del niño, la igualdad y no discriminación, la autonomía progresiva y el derecho a ser oído. Cuando un adulto con autoridad no puede acoger la opinión de un niño, debe explicarle las razones de forma que las entienda.",
+        "En el ámbito escolar, la Ley 21.430 prohíbe todo maltrato físico o psíquico y todo trato degradante. Señala que ningún niño puede ser excluido del sistema educacional por discriminación arbitraria, y que las medidas pedagógicas y disciplinarias deben basarse en un procedimiento que respete sus derechos. También protege su vida privada, honra e imagen, y prohíbe divulgar información que lo estigmatice. Por eso la Superintendencia exige protocolos, como el de vulneración de derechos y el de agresiones sexuales.",
+        "Para el inspector o inspectora esto significa ser un adulto garante: observar, escuchar sin juzgar, cuidar la reserva y activar el protocolo cuando algo no está bien. No reemplazas a los tribunales ni a la Fiscalía, pero tu reacción oportuna puede ser el primer paso para proteger a un niño."
+      ],
+      "s": [["l21430", "arts. 1, 2, 7, 8, 11, 28, 33, 34, 36 y 41"], ["d830"], ["c482"]],
+      "preguntas": [
+        {"n": 1, "et": 1, "q": "Según la Ley 21.430, ¿de quién es el deber de respetar, promover y proteger los derechos de niños, niñas y adolescentes?", "o": ["Solo de la familia", "De la familia, de los órganos del Estado y de la sociedad", "Solo del Ministerio de Educación", "Solo de los tribunales de familia"], "c": 1, "e": "El artículo 2 reparte ese deber entre la familia, el Estado y la sociedad.", "s": [["l21430", "art. 2"]]},
+        {"n": 1, "et": 1, "q": "Si hay duda sobre si un estudiante es menor de 18 años, ¿qué dispone la Ley 21.430?", "o": ["Se presume que es menor de edad, cuando eso favorece sus derechos", "Se presume que es mayor de edad", "Se le pide un certificado antes de actuar", "Se espera la decisión de un tribunal"], "c": 0, "e": "La ley presume la minoría de edad cuando ello beneficie sus derechos.", "s": [["l21430", "art. 1"]]},
+        {"n": 1, "et": 1, "q": "Un niño pide algo que el adulto a cargo no puede acoger. Según la Ley 21.430, el adulto debe:", "o": ["Ignorar la petición para no generar expectativas", "Derivar la petición a la Defensoría", "Explicarle las razones de forma comprensible", "Pedir a la familia que se lo explique en casa"], "c": 2, "e": "El derecho a ser oído incluye que se expliquen las razones cuando su opinión no puede atenderse.", "s": [["l21430", "art. 28"]]},
+        {"n": 1, "et": 1, "q": "Según la Ley 21.430, ¿en qué deben basarse las medidas pedagógicas y disciplinarias en la escuela?", "o": ["En la decisión inmediata del adulto que ve la falta", "En la opinión de la mayoría del curso", "En el rendimiento académico del estudiante", "En un procedimiento que respete los derechos del niño"], "c": 3, "e": "El artículo 41 exige un procedimiento que respete sus derechos.", "s": [["l21430", "art. 41"]]}
+      ]
+    },
+    {
+      "et": 3,
+      "t": "Protocolo ante una sospecha de vulneración: paso a paso",
+      "p": [
+        "Una vulneración de derechos es cualquier transgresión a los derechos que reconoce la Convención. Puede ser o no un delito, pero siempre es grave. Las orientaciones de la Subsecretaría de Educación Parvularia describen un protocolo que sirve como modelo. Empieza con la detección: estar atento a señales físicas, emocionales o de conducta. Si un niño relata algo, se le escucha y contiene sin interrogarlo, sin dudar de lo que dice y sin pedirle que lo repita.",
+        "Luego se informa al director o directora, a más tardar dentro de 24 horas. Se reúnen con cautela los antecedentes en un informe del caso: identificación, contexto familiar, indicadores y riesgos. Si hay señales físicas o el niño se queja de dolor, se le traslada al centro asistencial más cercano. Quien designe el director avisa a la familia de ese traslado; no se necesita su autorización. Pero si se sospecha que el apoderado podría haber participado en los hechos, no se le informa.",
+        "Si el hecho puede ser delito y el centro asistencial no hizo la denuncia, el director o quien designe el sostenedor denuncia ante Carabineros, PDI o Fiscalía en un plazo no mayor a 24 horas. El colegio no investiga ni reúne pruebas: esa labor es de la Fiscalía. Los objetos ligados a un posible delito se guardan en una bolsa de papel cerrada, sin manipularlos.",
+        "Mientras tanto, se protege al niño: se resguarda su identidad, está siempre acompañado por un adulto responsable y su caso no se expone ante la comunidad. Si la persona señalada es un funcionario, el sostenedor puede apartarlo de sus funciones directas con niños y su identidad también se cuida hasta aclarar los hechos."
+      ],
+      "s": [["der_parvprot"]],
+      "preguntas": [
+        {"n": 1, "et": 3, "q": "Durante el protocolo, un niño se queja de dolor y tiene marcas visibles. ¿Qué se hace?", "o": ["Se le fotografía para tener pruebas", "Se le traslada al centro asistencial más cercano", "Se espera a que la familia lo lleve al médico", "Se le pide que muestre las marcas a sus compañeros"], "c": 1, "e": "Ante señales físicas o dolor, el protocolo indica trasladarlo al centro asistencial más cercano.", "s": [["der_parvprot"]]},
+        {"n": 1, "et": 3, "q": "¿Se necesita la autorización de la familia para trasladar al niño al centro asistencial?", "o": ["Sí, siempre se requiere firma del apoderado", "Sí, salvo que el niño tenga más de 14 años", "No, se avisa a la familia pero no se requiere su autorización", "No, y tampoco se le avisa nunca"], "c": 2, "e": "Quien designe el director avisa a la familia del traslado, sin requerir autorización.", "s": [["der_parvprot"]]},
+        {"n": 1, "et": 3, "q": "Se sospecha que el apoderado podría tener participación en los hechos. ¿Qué indica el protocolo?", "o": ["No se le informa", "Se le cita de inmediato para escuchar su versión", "Se le pide que acompañe al niño al centro asistencial", "Se le muestra el informe del caso"], "c": 0, "e": "Las orientaciones indican no informar al apoderado si se sospecha que pudo participar.", "s": [["der_parvprot"]]},
+        {"n": 1, "et": 3, "q": "La persona señalada como agresora es un funcionario del establecimiento. ¿Qué medida contempla el protocolo?", "o": ["Mantenerlo en su curso para no alertarlo", "Publicar su nombre para advertir a las familias", "Pedirle que converse con el niño para aclarar", "Apartarlo de sus funciones directas con niños, según lo determine el sostenedor"], "c": 3, "e": "El funcionario puede ser apartado de funciones directas con niños y su identidad se resguarda.", "s": [["der_parvprot"]]}
+      ]
+    }
+  ],
+  "preguntas": [
+    {"n": 1, "et": 1, "q": "¿Qué crea la Ley 21.430?", "o": ["Un Sistema de Garantías y Protección Integral de los Derechos de la Niñez y Adolescencia", "Un registro de estudiantes con problemas de conducta", "Un nuevo tipo de establecimiento educacional", "Un tribunal especial dentro de cada colegio"], "c": 0, "e": "Su artículo 1 crea el Sistema de Garantías, formado por políticas, instituciones y normas.", "s": [["l21430", "art. 1"]]},
+    {"n": 1, "et": 1, "q": "Según la Ley 21.430, ¿por qué motivo no se puede excluir a un niño del sistema educacional?", "o": ["Por no tener uniforme completo", "Por ninguna razón, ni siquiera tras un debido proceso", "Por discriminación arbitraria", "Por cambiarse de comuna"], "c": 2, "e": "El artículo 41 dispone que ningún niño puede ser excluido por discriminación arbitraria.", "s": [["l21430", "art. 41"]]},
+    {"n": 1, "et": 2, "q": "Según las orientaciones de Educación Parvularia, ¿qué es una vulneración de derechos?", "o": ["Solo un delito denunciado ante Fiscalía", "Cualquier transgresión a los derechos que reconoce la Convención, sea o no delito", "Una falta leve al reglamento interno", "Un conflicto entre dos estudiantes"], "c": 1, "e": "La vulneración puede ser o no delito, pero siempre es grave.", "s": [["der_parvprot"]]},
+    {"n": 1, "et": 3, "q": "El centro asistencial que atendió al niño no hizo la denuncia. ¿Quién debe hacerla?", "o": ["El profesor jefe, cuando tenga tiempo", "La familia del niño", "Nadie, porque el centro ya estaba informado", "El director o quien designe el sostenedor, en un plazo no mayor a 24 horas"], "c": 3, "e": "Si el centro asistencial no denuncia, lo hace el director o quien designe el sostenedor dentro de 24 horas.", "s": [["der_parvprot"]]},
+    {"n": 1, "et": 3, "q": "¿Qué antecedentes debe incluir el informe del caso según las orientaciones?", "o": ["Identificación, contexto familiar, indicadores y riesgos", "Solo el nombre del presunto agresor", "Una declaración firmada por el niño", "La opinión de los compañeros de curso"], "c": 0, "e": "El informe reúne la mayor cantidad de antecedentes posibles, con cautela.", "s": [["der_parvprot"]]},
+    {"n": 1, "et": 3, "q": "Mientras se activa el protocolo, ¿cuál es una medida de resguardo para el niño?", "o": ["Que vuelva solo a su sala para no llamar la atención", "Que cuente lo ocurrido a su curso para recibir apoyo", "Que esté siempre acompañado por un adulto responsable y su caso no se exponga", "Que espere en portería hasta el final de la jornada"], "c": 2, "e": "Se protege su identidad, se le acompaña y no se expone su caso ante la comunidad.", "s": [["der_parvprot"]]},
+    {"n": 2, "et": 3, "q": "Encuentras un objeto que podría estar ligado a un posible delito contra un niño. ¿Cómo se resguarda?", "o": ["Se lava para entregarlo limpio", "Se guarda en una bolsa de papel cerrada, sin manipularlo", "Se fotografía y se devuelve a su dueño", "Se entrega al apoderado del niño"], "c": 1, "e": "Las orientaciones indican guardarlo en una bolsa cerrada de papel, sin manipularlo.", "s": [["der_parvprot"]]},
+    {"n": 2, "et": 4, "q": "Si la sospecha de vulneración involucra al director, ¿a quién informa el integrante del equipo?", "o": ["Al mismo director, igual que siempre", "Solo a los apoderados del curso", "A nadie hasta tener pruebas", "Directamente a su jefatura o al sostenedor"], "c": 3, "e": "Si el director está involucrado, se informa directamente a la jefatura o al sostenedor.", "s": [["der_parvprot"]]},
+    {"n": 2, "et": 4, "q": "Según la Ley 21.430, ¿qué se requiere para separar a un niño de quien lo tiene legalmente a su cuidado?", "o": ["Una orden judicial", "Una resolución del director del colegio", "Un acuerdo del consejo escolar", "Un informe de la Defensoría de la Niñez"], "c": 0, "e": "El artículo 27 exige orden judicial para esa separación.", "s": [["l21430", "art. 27"]]},
+    {"n": 2, "et": 4, "q": "Según las orientaciones de Educación Parvularia, las señales de negligencia en alimentación, salud o higiene:", "o": ["Se explican siempre por la pobreza de la familia", "No se explican por dificultades económicas", "Solo cuentan si hay lesiones visibles", "Son responsabilidad exclusiva del colegio"], "c": 1, "e": "La negligencia es no dar el cuidado necesario pudiendo hacerlo, y no se explica por dificultades económicas.", "s": [["der_parvprot"]]},
+    {"n": 2, "et": 4, "q": "Un apoderado pide publicar en redes el nombre del niño víctima de un delito «para alertar a las familias». ¿Qué dice la Ley 21.430?", "o": ["Se puede si la familia del niño lo autoriza por escrito", "Se puede si el post se borra en 24 horas", "Está prohibido divulgar información que estigmatice al niño, en especial si es víctima de un delito", "Se puede si se omite el apellido"], "c": 2, "e": "La ley protege la vida privada, honra e imagen y prohíbe divulgar información que lo estigmatice.", "s": [["l21430", "arts. 33 y 34"]]}
+  ]
+}

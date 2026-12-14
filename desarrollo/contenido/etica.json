@@ -1,0 +1,113 @@
+{
+  "fuentes": {
+    "l19628": { "n": "Ley 19.628 sobre protección de la vida privada (datos personales)", "org": "BCN · Ley Chile", "u": "https://www.bcn.cl/leychile/navegar?idNorma=141599" },
+    "d830": { "n": "Decreto 830 de 1990, promulga la Convención sobre los Derechos del Niño", "org": "BCN · Ley Chile", "u": "https://www.bcn.cl/leychile/navegar?idNorma=15824" },
+    "viol_cart10": { "n": "Política Nacional de Convivencia Educativa 2024-2030, Cartilla 10: ¿Cómo prevenir y abordar la violencia en la comunidad educativa?", "org": "Mineduc", "u": "https://culturaeducativa.mineduc.gob.cl/wp-content/uploads/2025/12/Cartilla-10.pdf" },
+    "viol_cart7": { "n": "Política Nacional de Convivencia Educativa 2024-2030, Cartilla 7: Convivencia inclusiva", "org": "Mineduc", "u": "https://culturaeducativa.mineduc.gob.cl/wp-content/uploads/2025/12/Cartilla-7.pdf" }
+  },
+  "fichas": [
+    { "t": "Tus deberes como asistente", "r": "La LGE pide a los asistentes de la educación ejercer su función en forma idónea y responsable, respetar las normas del establecimiento y brindar un trato respetuoso a todos los integrantes de la comunidad.", "s": [["lge", "art. 10 letra d"]] },
+    { "t": "Tus derechos como asistente", "r": "Trabajar en un ambiente tolerante y de respeto mutuo, que se respete tu integridad, no ser objeto de tratos vejatorios o degradantes y recibir un trato respetuoso.", "s": [["lge", "art. 10 letra d"]] },
+    { "t": "Trato digno a estudiantes", "r": "Los estudiantes tienen derecho a que se respete su integridad física y moral y a no ser objeto de tratos vejatorios o degradantes. La disciplina escolar debe ser compatible con la dignidad humana del niño.", "s": [["lge", "art. 10 letra a"], ["d830", "art. 28.2"]] },
+    { "t": "El buen trato es la regla", "r": "La Ley 21.809 dispone que las relaciones de los adultos con niños, niñas y adolescentes se rijan por el buen trato, con atención a los derechos de la Constitución y de la Ley 21.430, garantizando la dignidad de todas las personas.", "s": [["l21809", "art. 16 A LGE"]] },
+    { "t": "Vida libre de violencia", "r": "La Ley 21.430 prohíbe la violencia, los malos tratos físicos o psíquicos y los tratos negligentes hacia niños, niñas y adolescentes. Si quien agrede es un adulto con autoridad, como un asistente, la falta es de especial gravedad.", "s": [["l21430", "art. 36"], ["l21809", "art. 16 B LGE"]] },
+    { "t": "Datos sensibles y secreto", "r": "Son datos sensibles, entre otros, el estado de salud físico o psíquico, el origen racial y las creencias. Solo se tratan si la ley lo autoriza o hay consentimiento. Quien trabaja con datos debe guardar secreto, incluso después de dejar el cargo.", "s": [["l19628", "arts. 2 letra g, 7 y 10"]] },
+    { "t": "Vida privada, honra e imagen", "r": "Niños, niñas y adolescentes tienen derecho a su vida privada, honra, intimidad, propia imagen y protección de sus datos personales. Por eso no se exponen sus problemas ni se difunden sus fotos o antecedentes.", "s": [["l21430", "arts. 33 y 34"], ["d830", "art. 16"]] },
+    { "t": "Medidas proporcionales", "r": "Las medidas disciplinarias deben ser proporcionales, con procedimiento previo, derecho a descargos y reconsideración. Nunca pueden fundarse, directa o indirectamente, en la discapacidad o en necesidades educativas especiales.", "s": [["l21809", "art. 16 E letra i LGE"], ["l21827", "art. 3"]] },
+    { "t": "Límites del rol", "r": "No investigas delitos (lo hace la Fiscalía), no diagnosticas ni haces terapia: el colegio no realiza procesos terapéuticos reparatorios. Acoges, registras, informas y derivas según el reglamento interno.", "s": [["viol_cart10"], ["l21809", "art. 16 E letra f LGE"]] },
+    { "t": "Tu práctica nunca es neutra", "r": "Los adultos son garantes de derechos: sus actitudes y su lenguaje influyen en la inclusión. Evita bromas o comentarios basados en estereotipos sobre origen, género, orientación sexual o discapacidad.", "s": [["viol_cart7"], ["l20609", "art. 2"]] }
+  ],
+  "preguntas": [
+    { "n": 1, "q": "Según la LGE, ¿cuál es un deber de los asistentes de la educación?", "o": ["Aplicar sanciones sin consultar el reglamento", "Ejercer su función en forma idónea y responsable", "Decidir las expulsiones", "Diagnosticar dificultades de aprendizaje"], "c": 1, "e": "El art. 10 letra d de la LGE les pide ejercer su función en forma idónea y responsable.", "s": [["lge", "art. 10 letra d"]] },
+    { "n": 1, "q": "Un inspector deja de pie en el patio, frente a todos, a un estudiante que llegó atrasado «para que aprenda». ¿Qué problema tiene esta medida?", "o": ["Ninguno, es una medida formativa", "Solo que no quedó registrada", "Es un trato vejatorio o degradante, contrario a su dignidad", "Que debió durar más tiempo"], "c": 2, "e": "Los estudiantes tienen derecho a no ser objeto de tratos vejatorios o degradantes, y la disciplina debe respetar su dignidad.", "s": [["lge", "art. 10 letra a"], ["d830", "art. 28.2"]] },
+    { "n": 1, "q": "Según la Ley 21.827, al revisar la mochila de un estudiante, ¿qué está estrictamente prohibido?", "o": ["Pedirle que se desnude", "Hacerlo en un lugar designado", "Dejar un registro escrito", "Que estén presentes dos adultos"], "c": 0, "e": "La ley excluye las vestimentas y prohíbe estrictamente pedir al estudiante que se desnude.", "s": [["l21827", "art. 1, art. 16 J LGE"]] },
+    { "n": 2, "q": "Una revisión excepcional e individual de pertenencias requiere:", "o": ["Solo la autorización verbal del profesor jefe", "Que el estudiante quede solo con el inspector", "La presencia permanente de al menos dos adultos del establecimiento y un registro escrito y firmado", "Aviso previo a la Superintendencia"], "c": 2, "e": "La Ley 21.827 exige al menos dos adultos del establecimiento y un registro con copia al estudiante y su apoderado.", "s": [["l21827", "art. 1, art. 16 J LGE"]] },
+    { "n": 2, "q": "Según la Ley 19.628, el deber de secreto de quien trabaja con datos personales:", "o": ["Termina cuando deja el cargo", "Solo aplica a datos publicados en internet", "Rige solo para funcionarios públicos", "No cesa por haber terminado sus actividades en ese campo"], "c": 3, "e": "El art. 7 dice que esta obligación no cesa por haber terminado las actividades.", "s": [["l19628", "art. 7"]] },
+    { "n": 1, "q": "Un colega te pide el diagnóstico médico de un estudiante para comentarlo en el grupo de WhatsApp de funcionarios. ¿Qué haces?", "o": ["No lo compartes: el estado de salud es un dato sensible y se resguarda", "Lo envías porque son colegas", "Lo compartes sin el nombre del estudiante pero con su foto", "Lo publicas en el diario mural para que todos sepan"], "c": 0, "e": "El estado de salud es un dato sensible y los niños tienen derecho a su vida privada y a la protección de sus datos.", "s": [["l19628", "arts. 2 letra g y 10"], ["l21430", "art. 33"]] },
+    { "n": 2, "q": "Según la Ley 21.809, ¿en qué no se puede fundar nunca una medida disciplinaria?", "o": ["En una falta grave descrita en el reglamento", "En la discapacidad o necesidades educativas especiales del estudiante", "En hechos acreditados con debido proceso", "En la reiteración de una falta"], "c": 1, "e": "El art. 16 E letra i de la LGE prohíbe medidas que se funden, directa o indirectamente, en discapacidad o NEE.", "s": [["l21809", "art. 16 E letra i LGE"]] },
+    { "n": 1, "q": "Un estudiante con angustia frecuente te pide que seas «su psicólogo». ¿Qué corresponde?", "o": ["Hacer sesiones semanales con él en inspectoría", "Decirle que no es tu tema", "Acogerlo con respeto e informar a convivencia o al equipo psicosocial para que lo deriven", "Darle un diagnóstico para tranquilizarlo"], "c": 2, "e": "El inspector acoge y deriva; el colegio no realiza procesos terapéuticos.", "s": [["viol_cart10"]] },
+    { "n": 1, "q": "Según la Convención sobre los Derechos del Niño, la disciplina escolar debe:", "o": ["Ser igual en todo el mundo", "Ser compatible con la dignidad humana del niño", "Decidirla solo la familia", "Aplicarse sin escuchar al niño"], "c": 1, "e": "El art. 28.2 de la Convención lo exige.", "s": [["d830", "art. 28.2"]] }
+  ],
+  "casos": [
+    {
+      "n": 1,
+      "titulo": "El tercer atraso",
+      "intro": "Un estudiante de 8° básico llega atrasado por tercera vez en la semana y te responde de mala forma. Un colega, delante de él, hace una broma sobre su nacionalidad.",
+      "pasos": [
+        {
+          "q": "¿Cómo respondes al atraso y a la mala respuesta?",
+          "o": [
+            { "t": "Mantienes la calma, pones un límite con respeto, registras el atraso y aplicas lo que indica el reglamento.", "p": 2, "f": "Firmeza y respeto no se oponen; la medida debe estar en el reglamento y ser proporcional." },
+            { "t": "Le gritas frente a los demás para que no se repita.", "p": 0, "f": "Humillar a un estudiante es un trato degradante y contrario a la dignidad." },
+            { "t": "Lo dejas pasar sin registrar nada para evitar problemas.", "p": 1, "f": "Evitas el conflicto, pero no cumples tu función ni das seguimiento." }
+          ]
+        },
+        {
+          "q": "¿Qué haces ante la broma de tu colega?",
+          "o": [
+            { "t": "Le pides que no siga, en un tono respetuoso, e informas a la coordinación de convivencia si se repite.", "p": 2, "f": "Las bromas basadas en el origen son discriminatorias; los adultos son garantes de derechos." },
+            { "t": "Te ríes para no incomodar.", "p": 0, "f": "Reírse valida la discriminación frente al estudiante." },
+            { "t": "No dices nada y luego lo comentas solo con el colega.", "p": 1, "f": "Conversarlo está bien, pero el estudiante quedó expuesto sin que un adulto lo protegiera." }
+          ]
+        },
+        {
+          "q": "Más tarde, la apoderada de otro estudiante te pregunta por los atrasos y problemas de este alumno. ¿Qué haces?",
+          "o": [
+            { "t": "Le explicas que no puedes entregar información de otro estudiante y le ofreces hablar de lo que afecte a su hijo.", "p": 2, "f": "Resguardas la vida privada y los datos del estudiante." },
+            { "t": "Le cuentas todo porque es apoderada del curso.", "p": 0, "f": "Revelar antecedentes de un estudiante vulnera su vida privada y honra." },
+            { "t": "Te niegas a hablar con ella sobre cualquier tema.", "p": 1, "f": "Proteges la información, pero ella tiene derecho a ser escuchada sobre su propio hijo." }
+          ]
+        }
+      ],
+      "claves": ["Poner límites sin humillar", "Las medidas salen del reglamento y son proporcionales", "Intervenir ante comentarios discriminatorios", "No entregar información de un estudiante a terceros"],
+      "s": [["lge", "art. 10 letras a, b y d"], ["l20609", "art. 2"], ["viol_cart7"], ["l21430", "arts. 33 y 34"]]
+    },
+    {
+      "n": 2,
+      "titulo": "¿Revisar la mochila?",
+      "intro": "Un profesor sospecha que un estudiante de 2° medio trae algo peligroso y te pide que le revises la mochila de inmediato, en el pasillo, frente a sus compañeros. El reglamento interno incluye la revisión de mochilas.",
+      "pasos": [
+        {
+          "q": "¿Qué haces?",
+          "o": [
+            { "t": "Verificas que eres personal autorizado y capacitado, llevas al estudiante a un lugar designado y aseguras la presencia de dos adultos.", "p": 2, "f": "La revisión excepcional exige personal autorizado, un lugar designado, dos adultos y evitar la exposición pública." },
+            { "t": "Lo llevas a inspectoría y revisas tú solo la mochila.", "p": 1, "f": "Evitas la exposición, pero falta el segundo adulto que exige la ley." },
+            { "t": "Revisas la mochila ahí mismo para no perder tiempo.", "p": 0, "f": "Revisar en público vulnera la dignidad e intimidad del estudiante." }
+          ]
+        },
+        {
+          "q": "El estudiante se niega a mostrar sus cosas. ¿Qué haces?",
+          "o": [
+            { "t": "No lo fuerzas ni lo tocas, e informas a la dirección para seguir el procedimiento del reglamento.", "p": 2, "f": "La ley prohíbe la revisión forzosa y exige no tener contacto físico con el estudiante." },
+            { "t": "Lo retienes hasta que acceda.", "p": 0, "f": "Forzar la revisión está prohibido y no respeta su dignidad." },
+            { "t": "Lo dejas volver a clases sin avisar a nadie.", "p": 1, "f": "No lo fuerzas, pero si hay una sospecha fundada la dirección debe saberlo." }
+          ]
+        },
+        {
+          "q": "Finalmente se hace la revisión y no se encuentra nada. ¿Qué haces?",
+          "o": [
+            { "t": "Levantas un registro escrito y firmado con motivos, adultos presentes, resultado y horario, y se entrega copia al estudiante y su apoderado.", "p": 2, "f": "El registro es obligatorio aunque no se encuentre nada." },
+            { "t": "Como no había nada, no registras.", "p": 1, "f": "El registro se exige siempre: da transparencia y protege a todos." },
+            { "t": "Cuentas en la sala de profesores lo que traía en la mochila.", "p": 0, "f": "Debes resguardar la vida privada y la honra del estudiante." }
+          ]
+        }
+      ],
+      "claves": ["Solo personal autorizado y capacitado, según el reglamento", "Lugar designado, dos adultos y sin exposición pública", "Nunca forzar, tocar ni pedir que se desnude", "Registro escrito y firmado con copia al estudiante y su apoderado"],
+      "s": [["l21827", "art. 1, art. 16 J LGE"], ["l21430", "arts. 33 y 34"]]
+    }
+  ],
+  "vf": [
+    { "a": "El deber de secreto sobre datos personales termina cuando dejas de trabajar en el colegio.", "v": false, "e": "La Ley 19.628 dice que esta obligación no cesa por haber terminado las actividades.", "s": [["l19628", "art. 7"]] },
+    { "a": "La disciplina escolar debe administrarse de forma compatible con la dignidad humana del niño.", "v": true, "e": "Así lo exige el art. 28.2 de la Convención sobre los Derechos del Niño.", "s": [["d830", "art. 28.2"]] },
+    { "a": "Una medida disciplinaria puede fundarse en las necesidades educativas especiales del estudiante si el reglamento lo permite.", "v": false, "e": "La Ley 21.809 lo prohíbe en todos los casos, directa o indirectamente.", "s": [["l21809", "art. 16 E letra i LGE"]] },
+    { "a": "Para revisar bolsillos, la solicitud debe hacerse sin contacto físico con el estudiante.", "v": true, "e": "La Ley 21.827 lo establece expresamente.", "s": [["l21827", "art. 1, art. 16 J LGE"]] },
+    { "a": "Los asistentes de la educación tienen derecho a no ser objeto de tratos vejatorios o degradantes.", "v": true, "e": "Lo reconoce el art. 10 letra d de la LGE.", "s": [["lge", "art. 10 letra d"]] },
+    { "a": "El inspector puede hacer sesiones terapéuticas con una víctima de violencia si tiene buena relación con ella.", "v": false, "e": "El colegio no realiza procesos terapéuticos reparatorios: deriva a los organismos competentes.", "s": [["viol_cart10"]] },
+    { "a": "Según la Ley 20.609, una distinción sin justificación razonable basada en la nacionalidad o la situación socioeconómica puede ser discriminación arbitraria.", "v": true, "e": "Ambos motivos están en la lista del art. 2.", "s": [["l20609", "art. 2"]] },
+    { "a": "Si el estudiante acepta, basta un solo adulto para una revisión excepcional e individual de su mochila.", "v": false, "e": "La ley exige la presencia permanente de al menos dos adultos del establecimiento.", "s": [["l21827", "art. 1, art. 16 J LGE"]] }
+  ],
+  "orden": [
+    { "t": "Ordena los pasos de una revisión excepcional de mochila según la Ley 21.827.", "pasos": ["Verificar que el reglamento interno la permite y que eres personal autorizado y capacitado", "Explicar el motivo fundado y llevar al estudiante a un lugar designado, sin exposición pública", "Asegurar la presencia permanente de al menos dos adultos del establecimiento", "Pedirle que muestre sus pertenencias, sin forzarlo ni tocarlo", "Levantar un registro escrito y firmado y entregar copia al estudiante y su apoderado"], "e": "Primero se confirma la autorización; luego se resguardan la dignidad y la intimidad, y al final todo queda registrado.", "s": [["l21827", "art. 1, art. 16 J LGE"]] },
+    { "t": "Ordena cómo actuar cuando un estudiante te cuenta un problema que supera tu rol.", "pasos": ["Escuchar con respeto y sin juzgar", "Explicarle que no puedes prometer reserva absoluta y que pedirás ayuda", "Registrar en forma objetiva lo que relató", "Informar a la coordinación de convivencia o a quien indique el reglamento", "Compartir la información solo con quienes deben actuar"], "e": "Acoges primero, luego registras y derivas; la información se resguarda para proteger su vida privada.", "s": [["l21809", "arts. 16 A y 16 E letra f LGE"], ["viol_cart10"], ["l21430", "art. 33"]] }
+  ]
+}

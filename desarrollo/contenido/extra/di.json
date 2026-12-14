@@ -1,0 +1,574 @@
+{
+ "fichas": [
+  {
+   "et": 2,
+   "t": "Acceso: cuatro criterios",
+   "r": "El Decreto 83 ordena las adecuaciones de acceso en cuatro criterios: presentación de la información, formas de respuesta, entorno (ubicación, ruido, luz) y organización del tiempo y el horario. Buscan que el estudiante participe de forma autónoma.",
+   "s": [
+    [
+     "d83",
+     "pp. 9 y 10"
+    ]
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Avisos legibles",
+   "r": "La guía de lectura accesible pide letra grande (Arial o Garamond, 12/14), interlineado 1,5, márgenes amplios y texto sin justificar a la derecha. Usa voz activa y evita frases negativas y dobles negaciones.",
+   "s": [
+    [
+     "di_lf",
+     "pp. 11 y 12"
+    ]
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Resultados a la familia",
+   "r": "El Decreto 170 pide comunicar los resultados de la evaluación por escrito y en una entrevista con la familia, explicando el diagnóstico de forma comprensible. Si un apoderado te los pide en portería, lo orientas a pedir esa entrevista.",
+   "s": [
+    [
+     "d170",
+     "art. 9"
+    ]
+   ]
+  },
+  {
+   "et": 4,
+   "t": "Diagnósticos confidenciales",
+   "r": "El Decreto 170 establece que los diagnósticos y expedientes de evaluación son confidenciales, y el sostenedor debe resguardarlos. No se comentan en pasillos, grupos de WhatsApp ni con otros apoderados.",
+   "s": [
+    [
+     "d170",
+     "art. 6"
+    ],
+    [
+     "l21719"
+    ]
+   ]
+  },
+  {
+   "et": 4,
+   "t": "Evaluar sin barreras",
+   "r": "Con el Decreto 83, el estudiante se evalúa con sus adecuaciones y de forma accesible. El PACI está a disposición de la familia y todo estudiante que completa sus años de estudio recibe su certificado, con o sin adecuaciones.",
+   "s": [
+    [
+     "d83",
+     "pp. 2, 3 y 13"
+    ]
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "et": 1,
+   "q": "Según la Ley General de Educación, ¿qué deber tiene el Estado respecto de la educación inclusiva?",
+   "o": [
+    "Crear solo escuelas especiales para estudiantes con NEE",
+    "Propender a una educación inclusiva de calidad y a que los estudiantes con NEE accedan y permanezcan en establecimientos regulares o especiales",
+    "Dejar la decisión en manos de cada sostenedor",
+    "Asegurar la inclusión solo en la educación parvularia"
+   ],
+   "c": 1,
+   "e": "El art. 4 de la LGE fija ese deber, según el interés superior del niño.",
+   "s": [
+    [
+     "lge",
+     "art. 4"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Según el Decreto 83, ¿qué es la temporalización como adecuación de objetivos?",
+   "o": [
+    "Eliminar los objetivos más difíciles",
+    "Reducir la jornada del estudiante",
+    "Agregar objetivos que no están en las Bases Curriculares",
+    "Flexibilizar los tiempos para lograr los aprendizajes, manteniendo su secuencia"
+   ],
+   "c": 3,
+   "e": "La temporalización da más tiempo para lograr los objetivos sin cambiar su orden.",
+   "s": [
+    [
+     "d83",
+     "pp. 10 y 11"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Incorporar un sistema alternativo de comunicación que no está en las Bases Curriculares es, según el Decreto 83, una adecuación de:",
+   "o": [
+    "Enriquecimiento del currículum",
+    "Eliminación",
+    "Presentación de la información",
+    "Graduación del nivel de complejidad"
+   ],
+   "c": 0,
+   "e": "El enriquecimiento agrega objetivos no previstos, como un segundo idioma o sistemas alternativos de comunicación.",
+   "s": [
+    [
+     "d83",
+     "p. 11"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Redactas un aviso para un estudiante con discapacidad intelectual. ¿Cuál sigue las pautas de lectura accesible?",
+   "o": [
+    "«No se olvide de no venir sin delantal el lunes.»",
+    "«El delantal deberá ser traído por el estudiante el lunes.»",
+    "«El lunes trae tu delantal.»",
+    "«Se informa la obligatoriedad del delantal a partir del día lunes.»"
+   ],
+   "c": 2,
+   "e": "La guía pide voz activa y evitar frases negativas y dobles negaciones.",
+   "s": [
+    [
+     "di_lf",
+     "p. 12"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Una apoderada de otro curso te pregunta en la entrada si es verdad que Lucas «es del PIE porque tiene discapacidad intelectual». ¿Qué haces?",
+   "o": [
+    "Le confirmas, porque es información conocida",
+    "No entregas esa información: los diagnósticos son confidenciales",
+    "Le sugieres preguntarle a Lucas",
+    "Le muestras la lista del PIE para que no circulen rumores"
+   ],
+   "c": 1,
+   "e": "El Decreto 170 establece que diagnósticos y expedientes son confidenciales.",
+   "s": [
+    [
+     "d170",
+     "art. 6"
+    ]
+   ]
+  }
+ ],
+ "casos": [
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "Salida temprano por consejo",
+   "intro": "El jueves el curso sale a las 13:00 por consejo de profesores. Ignacio, de 7° básico, tiene discapacidad intelectual y está en el PIE. Llega a portería preguntando por qué se van todos.",
+   "s": [
+    [
+     "di_guia"
+    ],
+    [
+     "di_lf",
+     "pp. 11, 12 y 14"
+    ]
+   ],
+   "pasos": [
+    {
+     "q": "¿Cómo le explicas?",
+     "o": [
+      {
+       "t": "Le hablo directamente, con frases cortas y una idea a la vez, y compruebo que entendió.",
+       "p": 2,
+       "f": "Información clara y sencilla, dirigida a él."
+      },
+      {
+       "t": "Le digo que le pregunte a un compañero.",
+       "p": 0,
+       "f": "Delegar la explicación no asegura que entienda."
+      },
+      {
+       "t": "Le paso la circular oficial para que la lea.",
+       "p": 1,
+       "f": "Le da la información, pero el texto formal puede no serle accesible."
+      }
+     ]
+    },
+    {
+     "q": "Te piden preparar el aviso escrito para que lo lleve a casa. ¿Cómo lo haces?",
+     "o": [
+      {
+       "t": "Copio la circular y la destaco con amarillo.",
+       "p": 1,
+       "f": "Resalta lo importante, pero el texto sigue siendo difícil."
+      },
+      {
+       "t": "Letra grande, frases cortas en voz activa, sin justificar a la derecha y con una imagen de apoyo.",
+       "p": 2,
+       "f": "Son pautas de la guía de lectura accesible."
+      },
+      {
+       "t": "Lo escribo en mayúsculas para que se note.",
+       "p": 0,
+       "f": "La guía no lo recomienda; importan tamaño, interlineado y frases simples."
+      }
+     ]
+    },
+    {
+     "q": "¿Qué haces antes de entregarlo?",
+     "o": [
+      {
+       "t": "Lo entrego tal cual, ya está bien.",
+       "p": 1,
+       "f": "Puede funcionar, pero no sabes si se entiende."
+      },
+      {
+       "t": "Pido al equipo PIE que lo revise y lo pruebo con otro lector.",
+       "p": 2,
+       "f": "La guía pide contrastar el texto con otros destinatarios."
+      },
+      {
+       "t": "Se lo leo una vez y lo guardo en su mochila.",
+       "p": 0,
+       "f": "Sin verificar, el aviso puede no llegar a la familia."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Hablarle directamente y simple.",
+    "Formato de lectura accesible.",
+    "Validar el texto antes de usarlo."
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "titulo": "El informe en el grupo de apoderados",
+   "intro": "Dos apoderadas de 3° básico comentan en la entrada el diagnóstico de discapacidad intelectual de una compañera de sus hijos. Dicen que alguien subió una foto del informe al grupo de WhatsApp del curso.",
+   "s": [
+    [
+     "d170",
+     "art. 6"
+    ],
+    [
+     "l21719"
+    ],
+    [
+     "c482"
+    ]
+   ],
+   "pasos": [
+    {
+     "q": "Te preguntan si el informe es real. ¿Qué respondes?",
+     "o": [
+      {
+       "t": "Les digo que sí, pero que no lo comenten.",
+       "p": 0,
+       "f": "Confirmar ya es entregar un dato confidencial."
+      },
+      {
+       "t": "Les explico que no puedo hablar de diagnósticos de estudiantes y les pido no difundir esa imagen.",
+       "p": 2,
+       "f": "Los diagnósticos son confidenciales y su difusión daña a la niña."
+      },
+      {
+       "t": "Les digo que no sé nada y sigo con lo mío.",
+       "p": 1,
+       "f": "No entregas datos, pero no frenas la difusión."
+      }
+     ]
+    },
+    {
+     "q": "¿Qué haces con lo que supiste de la foto?",
+     "o": [
+      {
+       "t": "Informo de inmediato a la dirección, por escrito, para que active el resguardo de la información.",
+       "p": 2,
+       "f": "El sostenedor debe resguardar la confidencialidad de los expedientes."
+      },
+      {
+       "t": "Le pido a una apoderada que me reenvíe la foto para guardarla como prueba.",
+       "p": 0,
+       "f": "Reenviar el documento lo difunde aún más."
+      },
+      {
+       "t": "Lo comento con el profesor jefe en el recreo.",
+       "p": 1,
+       "f": "Es un aviso, pero debe llegar formalmente a la dirección."
+      }
+     ]
+    },
+    {
+     "q": "La apoderada de la niña llega angustiada. ¿Cómo la atiendes?",
+     "o": [
+      {
+       "t": "Le digo que no es para tanto.",
+       "p": 0,
+       "f": "Minimiza un daño real a la privacidad de su hija."
+      },
+      {
+       "t": "La escucho en privado, le informo que la dirección ya fue avisada y le ofrezco la entrevista correspondiente.",
+       "p": 2,
+       "f": "Acoger, informar el curso de acción y orientar."
+      },
+      {
+       "t": "Le pido que hable con el grupo de WhatsApp.",
+       "p": 1,
+       "f": "Puede ayudar, pero la respuesta institucional es del colegio."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Los diagnósticos son confidenciales.",
+    "No difundir ni reenviar.",
+    "Informar a dirección por escrito.",
+    "Acoger a la familia."
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "titulo": "«Acá no reciben a niños así»",
+   "intro": "Una mamá llega a portería en el período de postulación. Su hija tiene discapacidad intelectual y quiere entrar a 5° básico. Le dijeron por teléfono que «acá no reciben a niños así».",
+   "s": [
+    [
+     "lge",
+     "arts. 4 y 12"
+    ],
+    [
+     "l20845"
+    ],
+    [
+     "l20422"
+    ]
+   ],
+   "pasos": [
+    {
+     "q": "¿Qué le respondes?",
+     "o": [
+      {
+       "t": "Que efectivamente aquí no hay cupos para estudiantes con NEE.",
+       "p": 0,
+       "f": "Negar el acceso por discapacidad es discriminación arbitraria."
+      },
+      {
+       "t": "Que su hija tiene derecho a postular como cualquier estudiante y que la admisión no puede considerar su rendimiento.",
+       "p": 2,
+       "f": "La LGE prohíbe considerar el rendimiento pasado o potencial en la admisión."
+      },
+      {
+       "t": "Que le conviene una escuela especial.",
+       "p": 1,
+       "f": "Puede ser una opción para algunas familias, pero no es lo que se le debe responder."
+      }
+     ]
+    },
+    {
+     "q": "Un colega te dice después: «no tenemos PIE, mejor que vaya a otro colegio». ¿Qué haces?",
+     "o": [
+      {
+       "t": "Le recuerdo que la ley pide incluir y que esas decisiones no se toman en portería.",
+       "p": 2,
+       "f": "La educación especial procede solo si la integración no es posible, según equipos multiprofesionales."
+      },
+      {
+       "t": "Llamo a la mamá para recomendarle otro colegio.",
+       "p": 0,
+       "f": "Desalentar la postulación es una forma de exclusión."
+      },
+      {
+       "t": "No digo nada para evitar un conflicto.",
+       "p": 1,
+       "f": "Evitas el roce, pero se mantiene una práctica contraria a la ley."
+      }
+     ]
+    },
+    {
+     "q": "¿Qué haces con la llamada que recibió la mamá?",
+     "o": [
+      {
+       "t": "Nada, ya está aclarado.",
+       "p": 1,
+       "f": "La aclaraste, pero puede repetirse con otras familias."
+      },
+      {
+       "t": "Le digo a la mamá que reclame donde quiera.",
+       "p": 0,
+       "f": "No la orientas ni informas internamente."
+      },
+      {
+       "t": "Registro lo ocurrido, informo a dirección y oriento a la mamá sobre la Superintendencia si quiere reclamar.",
+       "p": 2,
+       "f": "Registro, aviso interno y orientación."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Derecho a postular sin discriminación.",
+    "La admisión no considera el rendimiento.",
+    "Registrar e informar a dirección."
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "No encuentra su furgón",
+   "intro": "A la salida, Agustina, de 6° básico, tiene discapacidad intelectual. No ve su furgón escolar en el lugar de siempre y empieza a caminar hacia la calle, muy nerviosa.",
+   "s": [
+    [
+     "di_guia"
+    ],
+    [
+     "c482"
+    ]
+   ],
+   "pasos": [
+    {
+     "q": "¿Qué haces primero?",
+     "o": [
+      {
+       "t": "Le grito desde lejos que se detenga.",
+       "p": 1,
+       "f": "La detienes, pero puede asustarse más."
+      },
+      {
+       "t": "Me acerco, la detengo con calma antes de la calle y le digo con frases cortas que la voy a ayudar.",
+       "p": 2,
+       "f": "Primero su seguridad, con un mensaje simple y tranquilo."
+      },
+      {
+       "t": "Le digo que espere sola en la reja.",
+       "p": 0,
+       "f": "Sola y nerviosa sigue expuesta."
+      }
+     ]
+    },
+    {
+     "q": "Ya está contigo en portería. ¿Cómo sigues?",
+     "o": [
+      {
+       "t": "Llamo al transportista y al apoderado, y me quedo con ella explicándole cada paso.",
+       "p": 2,
+       "f": "Resolver la situación sin dejarla sola y anticipándole lo que pasa."
+      },
+      {
+       "t": "La dejo con un compañero de su curso.",
+       "p": 0,
+       "f": "La responsabilidad es de un adulto."
+      },
+      {
+       "t": "La mando a la sala de clases a esperar.",
+       "p": 1,
+       "f": "Está segura, pero sola y sin saber qué ocurre."
+      }
+     ]
+    },
+    {
+     "q": "Al día siguiente, ¿qué haces?",
+     "o": [
+      {
+       "t": "Registro lo ocurrido e informo al profesor jefe y al equipo PIE para reforzar con ella la rutina de salida.",
+       "p": 2,
+       "f": "El equipo puede trabajar la rutina y qué hacer si algo cambia."
+      },
+      {
+       "t": "Le pido que no vuelva a salir sola.",
+       "p": 1,
+       "f": "Es razonable, pero no le enseña qué hacer."
+      },
+      {
+       "t": "Le cuento al curso lo que pasó.",
+       "p": 0,
+       "f": "La expone sin necesidad."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Primero su seguridad.",
+    "Frases cortas y anticipar cada paso.",
+    "Registrar y reforzar la rutina con el PIE."
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "Respuesta oral en la prueba",
+   "intro": "Diego, de 8° básico, tiene discapacidad intelectual. Por su PACI, responde la prueba de Historia en forma oral. Te piden acompañarlo en inspectoría y un docente comenta: «eso es regalarle la nota».",
+   "s": [
+    [
+     "d83",
+     "pp. 9, 10 y 13"
+    ]
+   ],
+   "pasos": [
+    {
+     "q": "¿Qué le respondes al docente?",
+     "o": [
+      {
+       "t": "Que tiene razón, pero hay que cumplir.",
+       "p": 1,
+       "f": "Cumples, pero refuerzas una idea equivocada."
+      },
+      {
+       "t": "Que es una adecuación de acceso en la forma de respuesta y no baja las expectativas de aprendizaje.",
+       "p": 2,
+       "f": "Así lo define el Decreto 83."
+      },
+      {
+       "t": "Que no opine de lo que no sabe.",
+       "p": 0,
+       "f": "No aclara nada y daña la relación."
+      }
+     ]
+    },
+    {
+     "q": "Durante la prueba, ¿cómo lo acompañas?",
+     "o": [
+      {
+       "t": "Le doy pistas cuando se queda en silencio.",
+       "p": 0,
+       "f": "Cambias la evaluación; tu rol es acompañar, no responder."
+      },
+      {
+       "t": "Me voy a atender a otros y vuelvo al final.",
+       "p": 1,
+       "f": "Lo dejas sin el apoyo acordado."
+      },
+      {
+       "t": "Le leo cada pregunta, le doy tiempo para responder y registro sus respuestas tal como las dice.",
+       "p": 2,
+       "f": "Aplicas la adecuación tal como está definida."
+      }
+     ]
+    },
+    {
+     "q": "Al terminar, ¿qué haces?",
+     "o": [
+      {
+       "t": "Le pongo nota según me pareció.",
+       "p": 0,
+       "f": "La calificación la define el docente según el PACI."
+      },
+      {
+       "t": "Entrego el registro al docente para que evalúe según lo definido en el PACI.",
+       "p": 2,
+       "f": "La evaluación se hace según el plan de adecuación."
+      },
+      {
+       "t": "Lo guardo en inspectoría hasta que lo pidan.",
+       "p": 1,
+       "f": "Debe llegar al docente a tiempo."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Responder oralmente es adecuación de acceso.",
+    "No dar pistas.",
+    "Evalúa el docente según el PACI."
+   ]
+  }
+ ]
+}

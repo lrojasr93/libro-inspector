@@ -1,0 +1,662 @@
+{
+  "fuentes": {
+    "aux_cruzroja": {
+      "n": "Guía de Primeros Auxilios Comunitarios 2025 (Cruz Roja Chilena), publicada en la sección Seguridad Escolar de Mineduc",
+      "org": "Mineduc · Cultura Educativa / Cruz Roja Chilena",
+      "u": "https://culturaeducativa.mineduc.gob.cl/wp-content/uploads/2025/05/Guia-de-Primeros-Auxilios-Cruz-Roja-Chilena-ok.pdf"
+    },
+    "aux_chcc_pa": {
+      "n": "Primeros auxilios",
+      "org": "Chile Crece Contigo",
+      "u": "https://www.crececontigo.gob.cl/tema/primeros-auxilios/"
+    },
+    "aux_chcc_urg": {
+      "n": "Cuidados de urgencia",
+      "org": "Chile Crece Contigo",
+      "u": "https://www.crececontigo.gob.cl/tema/cuidados-de-urgencia/"
+    },
+    "aux_saludresp": {
+      "n": "Buen uso de la Red de Salud",
+      "org": "Minsal · Salud Responde",
+      "u": "https://saludresponde.minsal.cl/buen-uso-de-la-red-de-salud/"
+    },
+    "aux_samu131": {
+      "n": "SAMU llama a utilizar responsablemente el 131 (2017)",
+      "org": "Minsal",
+      "u": "https://www.minsal.cl/samu-instala-base-en-alto-hospicio-y-llama-a-utilizar-responsablemente-el-131/"
+    },
+    "aux_samu_rcp": {
+      "n": "SAMU del Servicio de Salud Viña del Mar Quillota realiza talleres de RCP",
+      "org": "Minsal",
+      "u": "https://www.minsal.cl/samu-de-la-red-servicio-de-salud-vina-del-mar-quillota-realiza-talleres-educativos-en-reanimacion-cardio-pulmonar-en-diferentes-comunas/"
+    },
+    "l21156": {
+      "n": "Ley 21.156, obligación de contar con desfibriladores externos automáticos portátiles (2019)",
+      "org": "BCN · Ley Chile",
+      "u": "https://www.bcn.cl/leychile/navegar?idNorma=1131706"
+    }
+  },
+  "fichas": [
+    {
+      "t": "Primero, la escena segura",
+      "r": "Antes de acercarte, mira si hay peligros: cables, fuego, tránsito o derrumbes. Si tú te lesionas, no podrás ayudar. Mantén la calma y pide apoyo a otro adulto.",
+      "s": [
+        [
+          "aux_cruzroja"
+        ],
+        [
+          "aux_chcc_urg"
+        ]
+      ]
+    },
+    {
+      "t": "¿Responde o no responde?",
+      "r": "Muévelo suavemente y pregúntale si está bien. Si no responde, no lo muevas, observa 3 a 5 segundos si su pecho sube y pide que alguien llame al 131.",
+      "s": [
+        [
+          "aux_chcc_urg"
+        ]
+      ]
+    },
+    {
+      "t": "Llamar al 131 SAMU",
+      "r": "Da la ubicación exacta, tu teléfono, cuántos afectados hay, su estado y edad aproximada. No cortes: quien atiende puede guiarte. Bomberos es el 132 y Carabineros el 133.",
+      "s": [
+        [
+          "aux_cruzroja"
+        ],
+        [
+          "aux_samu131"
+        ]
+      ]
+    },
+    {
+      "t": "Heridas y caídas",
+      "r": "Lávate las manos, limpia la herida con agua y cúbrela con gasa o paño limpio. No retires un objeto incrustado ni un coágulo. No apliques cremas ni remedios caseros.",
+      "s": [
+        [
+          "aux_cruzroja"
+        ],
+        [
+          "aux_chcc_pa"
+        ]
+      ]
+    },
+    {
+      "t": "Golpe en la cabeza",
+      "r": "No muevas al estudiante y revisa si está consciente. Si perdió el conocimiento, aunque sea breve, o vomita, necesita urgencia. Si no, aplica frío intermitente y obsérvalo.",
+      "s": [
+        [
+          "aux_chcc_pa"
+        ]
+      ]
+    },
+    {
+      "t": "Hemorragias",
+      "r": "Presiona la herida con gasa o paño limpio. Si se empapa, no lo retires: pon otro encima. En brazo o pierna, eleva la extremidad si no sospechas fractura. Pide ayuda urgente.",
+      "s": [
+        [
+          "aux_chcc_urg"
+        ],
+        [
+          "aux_cruzroja"
+        ]
+      ]
+    },
+    {
+      "t": "Quemaduras",
+      "r": "Enfría con agua a temperatura ambiente 10 a 20 minutos y cubre con apósito limpio. No uses cremas, mantequilla ni hielo, y no rompas ampollas. Si es extensa o en cara, manos o genitales, va a urgencia.",
+      "s": [
+        [
+          "aux_cruzroja"
+        ],
+        [
+          "aux_chcc_pa"
+        ]
+      ]
+    },
+    {
+      "t": "Convulsiones",
+      "r": "Pide el 131, protege la cabeza, retira objetos y ponlo de costado. No abras su boca ni metas nada entre los dientes, y no lo sujetes a la fuerza. Cuenta la duración: suele no pasar de 5 minutos.",
+      "s": [
+        [
+          "aux_cruzroja"
+        ]
+      ]
+    },
+    {
+      "t": "Atragantamiento",
+      "r": "Si tose o emite sonidos, anímalo a toser y pide ayuda. Si no puede respirar, hablar ni toser, se aplican golpes en la espalda y compresiones abdominales, técnica que requiere capacitación. Nunca busques a ciegas en la boca.",
+      "s": [
+        [
+          "aux_cruzroja"
+        ],
+        [
+          "aux_chcc_pa"
+        ]
+      ]
+    },
+    {
+      "t": "RCP y desfibrilador (DEA)",
+      "r": "Si alguien no responde ni respira, llama al 131 y pide el DEA. La RCP la hace quien tiene capacitación certificada. La Ley 21.156 exige DEA en establecimientos de educación básica, media y superior.",
+      "s": [
+        [
+          "aux_cruzroja"
+        ],
+        [
+          "aux_samu_rcp"
+        ],
+        [
+          "l21156"
+        ]
+      ]
+    },
+    {
+      "t": "Sin medicamentos",
+      "r": "En primeros auxilios no se administran medicamentos, ni comida o líquidos a una persona inconsciente. Después se activa el protocolo de accidente escolar y se avisa a la familia.",
+      "s": [
+        [
+          "aux_cruzroja"
+        ],
+        [
+          "ds313",
+          "art. 11"
+        ]
+      ]
+    }
+  ],
+  "preguntas": [
+    {
+      "n": 1,
+      "q": "¿Qué número corresponde al SAMU?",
+      "o": [
+        "133",
+        "131",
+        "132",
+        "149"
+      ],
+      "c": 1,
+      "e": "El 131 es ambulancia (SAMU), el 132 Bomberos y el 133 Carabineros.",
+      "s": [
+        [
+          "aux_cruzroja"
+        ]
+      ]
+    },
+    {
+      "n": 1,
+      "q": "Un estudiante está caído junto a un enchufe dañado. ¿Qué haces primero?",
+      "o": [
+        "Darle agua",
+        "Llevarlo en brazos a la enfermería",
+        "Revisar que la escena sea segura antes de tocarlo",
+        "Llamar al apoderado"
+      ],
+      "c": 2,
+      "e": "Primero se evalúa si la escena es segura; con electricidad, se corta la corriente antes de tocar.",
+      "s": [
+        [
+          "aux_cruzroja"
+        ],
+        [
+          "aux_chcc_pa"
+        ]
+      ]
+    },
+    {
+      "n": 1,
+      "q": "Un estudiante convulsiona en el patio. ¿Qué NO debes hacer?",
+      "o": [
+        "Poner algo blando bajo su cabeza",
+        "Poner un objeto entre sus dientes",
+        "Retirar objetos cercanos",
+        "Contar cuánto dura"
+      ],
+      "c": 1,
+      "e": "La guía indica no abrirle la boca ni poner ningún elemento entre los dientes.",
+      "s": [
+        [
+          "aux_cruzroja"
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "q": "Según la guía de primeros auxilios publicada por Mineduc, una convulsión normalmente no dura más de:",
+      "o": [
+        "30 segundos",
+        "15 minutos",
+        "30 minutos",
+        "5 minutos"
+      ],
+      "c": 3,
+      "e": "Si se prolonga más de eso, requiere traslado inmediato a un centro médico.",
+      "s": [
+        [
+          "aux_cruzroja"
+        ]
+      ]
+    },
+    {
+      "n": 1,
+      "q": "Un estudiante se quema el brazo con agua caliente. ¿Qué corresponde?",
+      "o": [
+        "Enfriar con agua a temperatura ambiente",
+        "Poner pasta dental",
+        "Aplicar hielo directo",
+        "Reventar las ampollas"
+      ],
+      "c": 0,
+      "e": "Se enfría con agua a temperatura ambiente 10 a 20 minutos y se cubre con apósito limpio.",
+      "s": [
+        [
+          "aux_cruzroja"
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "q": "Un estudiante se golpea la cabeza, pierde el conocimiento unos segundos y luego se recupera. ¿Qué corresponde?",
+      "o": [
+        "Que vuelva a clases si dice sentirse bien",
+        "Que lo evalúe un servicio de urgencia aunque se haya recuperado",
+        "Darle un analgésico",
+        "Esperar al final de la jornada"
+      ],
+      "c": 1,
+      "e": "La pérdida de conocimiento, aunque sea breve, requiere urgencia; se pide la ambulancia aunque se recupere.",
+      "s": [
+        [
+          "aux_chcc_pa"
+        ],
+        [
+          "aux_chcc_urg"
+        ],
+        [
+          "aux_saludresp"
+        ]
+      ]
+    },
+    {
+      "n": 1,
+      "q": "Presionas una herida que sangra y el paño se empapa. ¿Qué haces?",
+      "o": [
+        "Lo retiras y pones uno limpio",
+        "Lavas con alcohol",
+        "Pones otro paño encima y mantienes la presión",
+        "Dejas de presionar"
+      ],
+      "c": 2,
+      "e": "No se retira la compresa: se agrega otra encima y se mantiene la presión.",
+      "s": [
+        [
+          "aux_chcc_urg"
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "q": "¿Qué ley obliga a los establecimientos de educación básica y media a contar con desfibrilador (DEA)?",
+      "o": [
+        "Ley 21.156",
+        "Ley 20.845",
+        "Ley 21.430",
+        "Ley 20.594"
+      ],
+      "c": 0,
+      "e": "La Ley 21.156 de 2019 incluye a los establecimientos educacionales entre los lugares obligados.",
+      "s": [
+        [
+          "l21156"
+        ]
+      ]
+    },
+    {
+      "n": 1,
+      "q": "Un estudiante se atora con comida pero tose con fuerza. ¿Qué haces?",
+      "o": [
+        "Le das golpes en la espalda de inmediato",
+        "Le sacas el alimento con los dedos",
+        "Le das agua",
+        "Lo animas a toser y pides ayuda"
+      ],
+      "c": 3,
+      "e": "Si tose o emite sonidos, la obstrucción es parcial: se le anima a toser y se pide ayuda.",
+      "s": [
+        [
+          "aux_cruzroja"
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "q": "Un estudiante con dolor de cabeza pide un analgésico en inspectoría. ¿Qué corresponde?",
+      "o": [
+        "Dárselo si el apoderado lo autoriza por teléfono",
+        "Darle media pastilla",
+        "No darle medicamentos, seguir el protocolo del establecimiento y avisar a la familia",
+        "Pedirle a un compañero que le comparta el suyo"
+      ],
+      "c": 2,
+      "e": "La guía es clara: no se administran medicamentos.",
+      "s": [
+        [
+          "aux_cruzroja"
+        ]
+      ]
+    },
+    {
+      "n": 1,
+      "q": "¿A qué número llamas para pedir a Bomberos?",
+      "o": [
+        "132",
+        "131",
+        "133",
+        "134"
+      ],
+      "c": 0,
+      "e": "Bomberos es el 132.",
+      "s": [
+        [
+          "aux_cruzroja"
+        ]
+      ]
+    }
+  ],
+  "casos": [
+    {
+      "n": 1,
+      "titulo": "Caída en la escalera",
+      "intro": "En el recreo, una estudiante de 7° básico cae en la escalera. Tiene una herida que sangra en la rodilla y le duele mucho la muñeca, que se ve deformada.",
+      "pasos": [
+        {
+          "q": "Llegas al lugar. ¿Qué haces primero?",
+          "o": [
+            {
+              "t": "Revisas que la zona sea segura, mantienes la calma, le preguntas cómo está y pides a otro adulto que te acompañe.",
+              "p": 2,
+              "f": "Escena segura, calma y comprobar si responde son los primeros pasos."
+            },
+            {
+              "t": "Llamas al apoderado antes de revisarla.",
+              "p": 1,
+              "f": "Avisar a la familia es necesario, pero primero se atiende y evalúa a la estudiante."
+            },
+            {
+              "t": "La levantas rápido y la llevas caminando a inspectoría.",
+              "p": 0,
+              "f": "Ante sospecha de fractura se evitan los movimientos y no se intenta acomodar el hueso."
+            }
+          ]
+        },
+        {
+          "q": "La rodilla sangra y la muñeca está deformada. ¿Qué haces?",
+          "o": [
+            {
+              "t": "Presionas la herida con gasa limpia, no mueves la muñeca ni intentas acomodarla, y se pide atención de urgencia.",
+              "p": 2,
+              "f": "Presión directa en la herida y no manipular una posible fractura."
+            },
+            {
+              "t": "Limpias la herida, pero le pides que mueva la muñeca para ver si duele.",
+              "p": 1,
+              "f": "Mover una posible fractura puede agravarla."
+            },
+            {
+              "t": "Le pones crema antibiótica y vendas la muñeca bien apretada.",
+              "p": 0,
+              "f": "No se aplican cremas en heridas y un vendaje apretado puede cortar la circulación."
+            }
+          ]
+        },
+        {
+          "q": "La estudiante será trasladada. ¿Qué falta?",
+          "o": [
+            {
+              "t": "Se avisa a la familia, se completa la Declaración Individual de Accidente Escolar y se registra lo ocurrido según el protocolo.",
+              "p": 2,
+              "f": "El DS 313 obliga al jefe del establecimiento a denunciar el accidente apenas lo conoce, y la declaración permite usar el seguro."
+            },
+            {
+              "t": "Se avisa a la familia, pero no se hace la declaración porque parece leve.",
+              "p": 1,
+              "f": "Sin la declaración, la estudiante puede no recibir la atención gratuita del seguro escolar."
+            },
+            {
+              "t": "Se avisa a la familia por la agenda al día siguiente.",
+              "p": 0,
+              "f": "El aviso y la denuncia deben ser inmediatos."
+            }
+          ]
+        }
+      ],
+      "claves": [
+        "Escena segura y calma antes de actuar.",
+        "Presión directa en heridas que sangran; no manipular una posible fractura.",
+        "Sin cremas ni remedios caseros.",
+        "Avisar a la familia y completar la Declaración Individual de Accidente Escolar."
+      ],
+      "s": [
+        [
+          "aux_cruzroja"
+        ],
+        [
+          "aux_chcc_pa"
+        ],
+        [
+          "ds313",
+          "art. 11"
+        ],
+        [
+          "seguro"
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "titulo": "Desmayo en el gimnasio",
+      "intro": "En educación física, un estudiante de 2° medio se desploma. No responde cuando le hablas. El liceo tiene un DEA en el pasillo.",
+      "pasos": [
+        {
+          "q": "¿Qué haces primero?",
+          "o": [
+            {
+              "t": "Revisas que la escena sea segura, compruebas si responde, observas 3 a 5 segundos si respira y pides que alguien llame al 131 y traiga el DEA.",
+              "p": 2,
+              "f": "Es la secuencia de evaluación inicial, delegando la llamada y el DEA."
+            },
+            {
+              "t": "Lo dejas acostado y vas tú a la oficina a buscar ayuda.",
+              "p": 1,
+              "f": "No se le deja solo salvo que no haya otra forma: pide a otra persona que llame."
+            },
+            {
+              "t": "Lo sientas y le das agua.",
+              "p": 0,
+              "f": "No se dan líquidos a una persona inconsciente."
+            }
+          ]
+        },
+        {
+          "q": "Respira, pero sigue sin responder. ¿Qué haces?",
+          "o": [
+            {
+              "t": "Lo pones de lado en posición de seguridad, sosteniendo cabeza y cuello, y vigilas su respiración sin dejarlo solo.",
+              "p": 2,
+              "f": "Si respira y no responde, se pone de lado y se vigila constantemente."
+            },
+            {
+              "t": "Lo dejas boca arriba y lo vigilas.",
+              "p": 1,
+              "f": "Vigilar es correcto, pero la guía indica ponerlo de lado."
+            },
+            {
+              "t": "Lo dejas solo y vas a la entrada a esperar la ambulancia.",
+              "p": 0,
+              "f": "Hay que vigilarlo de forma constante por si deja de respirar."
+            }
+          ]
+        },
+        {
+          "q": "Deja de respirar. ¿Qué haces?",
+          "o": [
+            {
+              "t": "Informas el cambio al 131 y quien tiene capacitación certificada inicia RCP y usa el DEA hasta que llegue el SAMU.",
+              "p": 2,
+              "f": "Ante un paro se inicia RCP y se usa el desfibrilador; los procedimientos requieren capacitación."
+            },
+            {
+              "t": "Nadie está capacitado, así que solo esperan la ambulancia sin hablar con el 131.",
+              "p": 1,
+              "f": "Mantén la llamada: el profesional regulador del 131 puede guiar las maniobras."
+            },
+            {
+              "t": "Le das un medicamento que encontraste en su mochila.",
+              "p": 0,
+              "f": "En primeros auxilios no se administran medicamentos."
+            }
+          ]
+        }
+      ],
+      "claves": [
+        "Evaluar escena, respuesta y respiración.",
+        "Delegar la llamada al 131 y la búsqueda del DEA.",
+        "Si respira y no responde: posición de seguridad y vigilancia.",
+        "RCP solo con capacitación certificada; nunca administrar medicamentos."
+      ],
+      "s": [
+        [
+          "aux_cruzroja"
+        ],
+        [
+          "aux_chcc_urg"
+        ],
+        [
+          "aux_samu131"
+        ],
+        [
+          "l21156"
+        ]
+      ]
+    }
+  ],
+  "vf": [
+    {
+      "a": "En primeros auxilios no se deben administrar medicamentos.",
+      "v": true,
+      "e": "La guía lo dice expresamente: «No administre medicamentos».",
+      "s": [
+        [
+          "aux_cruzroja"
+        ]
+      ]
+    },
+    {
+      "a": "Si un estudiante inconsciente recupera el conocimiento, ya no es necesario llamar al 131.",
+      "v": false,
+      "e": "Chile Crece Contigo indica pedir la ambulancia aunque recobre el conocimiento.",
+      "s": [
+        [
+          "aux_chcc_urg"
+        ]
+      ]
+    },
+    {
+      "a": "Ante una convulsión hay que sujetar firmemente a la persona para que no se mueva.",
+      "v": false,
+      "e": "No se inmoviliza a la fuerza: se protege la cabeza y se retiran objetos.",
+      "s": [
+        [
+          "aux_cruzroja"
+        ]
+      ]
+    },
+    {
+      "a": "Una quemadura se enfría con agua a temperatura ambiente, sin hielo directo ni cremas.",
+      "v": true,
+      "e": "Se riega con agua 10 a 20 minutos y se cubre con apósito limpio.",
+      "s": [
+        [
+          "aux_cruzroja"
+        ]
+      ]
+    },
+    {
+      "a": "Si hay un objeto incrustado en una herida, conviene sacarlo para limpiar bien.",
+      "v": false,
+      "e": "No se retira: se inmoviliza con un vendaje y se busca atención.",
+      "s": [
+        [
+          "aux_cruzroja"
+        ]
+      ]
+    },
+    {
+      "a": "Al llamar al 131 conviene no cortar, porque el profesional que atiende puede guiar lo que debes hacer.",
+      "v": true,
+      "e": "Minsal recomienda mantener la llamada y seguir sus indicaciones.",
+      "s": [
+        [
+          "aux_samu131"
+        ]
+      ]
+    },
+    {
+      "a": "Carabineros responde al número 132.",
+      "v": false,
+      "e": "Carabineros es el 133; el 132 es Bomberos.",
+      "s": [
+        [
+          "aux_cruzroja"
+        ]
+      ]
+    },
+    {
+      "a": "Si un estudiante atragantado tose con fuerza, se le anima a seguir tosiendo y se pide ayuda.",
+      "v": true,
+      "e": "Si tose o emite sonidos, la obstrucción es parcial.",
+      "s": [
+        [
+          "aux_cruzroja"
+        ]
+      ]
+    }
+  ],
+  "orden": [
+    {
+      "t": "Ordena los pasos ante un estudiante que no responde.",
+      "pasos": [
+        "Revisar que la escena sea segura",
+        "Comprobar si responde, moviéndolo suavemente y hablándole",
+        "Observar 3 a 5 segundos si respira",
+        "Pedir que alguien llame al 131 y traiga el DEA",
+        "Si respira, ponerlo de lado y vigilarlo sin dejarlo solo"
+      ],
+      "e": "Primero tu seguridad, luego conciencia y respiración, después la ayuda y la vigilancia.",
+      "s": [
+        [
+          "aux_cruzroja"
+        ],
+        [
+          "aux_chcc_urg"
+        ]
+      ]
+    },
+    {
+      "t": "Ordena la actuación ante una crisis convulsiva.",
+      "pasos": [
+        "Pedir que alguien llame al 131 y fijarse en la hora de inicio",
+        "Retirar objetos cercanos y proteger la cabeza",
+        "Poner a la persona de costado cuando sea posible",
+        "Alejar a los curiosos y cuidar su dignidad",
+        "Quedarse a su lado hasta que llegue la ayuda"
+      ],
+      "e": "Se activa la ayuda y se cuenta la duración, se evita que se golpee y se le acompaña sin sujetarla.",
+      "s": [
+        [
+          "aux_cruzroja"
+        ]
+      ]
+    }
+  ]
+}

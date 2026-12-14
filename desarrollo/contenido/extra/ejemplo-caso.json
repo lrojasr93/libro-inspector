@@ -1,0 +1,91 @@
+{
+ "id": "c1",
+ "m": "seg",
+ "n": 1,
+ "titulo": "Pelea en el recreo",
+ "intro": "En el recreo largo, dos estudiantes de 8° básico se golpean en el patio. Un círculo de compañeros graba con el celular. Uno de ellos sangra de la nariz.",
+ "pasos": [
+  {
+   "q": "¿Qué haces primero?",
+   "o": [
+    {
+     "t": "Separo a los estudiantes, pido a otro adulto que disperse al grupo y atiendo al que sangra.",
+     "p": 2,
+     "f": "Primero se detiene la agresión y se protege la integridad de todos."
+    },
+    {
+     "t": "Llevo a ambos a inspectoría y llamo a los apoderados para informarles la sanción.",
+     "p": 1,
+     "f": "Primero se atiende al lesionado. La sanción no se decide antes de escuchar a las partes."
+    },
+    {
+     "t": "Tomo fotos de la escena como evidencia.",
+     "p": 0,
+     "f": "La evidencia no es la prioridad mientras sigue la agresión y hay un lesionado."
+    }
+   ]
+  },
+  {
+   "q": "El estudiante sigue sangrando. ¿Cómo procedes?",
+   "o": [
+    {
+     "t": "Aplico el protocolo de accidentes: aviso al apoderado, completo la Declaración Individual de Accidente Escolar y, si es necesario, lo trasladamos a un servicio de salud público.",
+     "p": 2,
+     "f": "Así se activa el seguro escolar."
+    },
+    {
+     "t": "Lo envío caminando a su casa para que lo vea su familia.",
+     "p": 0,
+     "f": "Un estudiante lesionado no se envía solo: lo retira su apoderado o se traslada según protocolo."
+    },
+    {
+     "t": "Lo devuelvo a clases cuando deje de sangrar.",
+     "p": 0,
+     "f": "Sin aviso al apoderado ni registro no se activa el protocolo de accidentes."
+    }
+   ]
+  },
+  {
+   "q": "Controlada la situación, ¿qué sigue?",
+   "o": [
+    {
+     "t": "Registro los hechos, reporto al equipo de convivencia y se escucha a ambos estudiantes antes de aplicar el reglamento.",
+     "p": 2,
+     "f": "Registro, reporte y debido proceso."
+    },
+    {
+     "t": "Suspendo a ambos por 10 días para dar una señal.",
+     "p": 0,
+     "f": "La suspensión tiene un máximo de 5 días hábiles, prorrogable una vez, y requiere debido proceso."
+    },
+    {
+     "t": "Pido a los compañeros que borren los videos y doy el tema por cerrado.",
+     "p": 1,
+     "f": "Frenar la difusión ayuda, pero el caso no se cierra sin registro ni reporte."
+    }
+   ]
+  }
+ ],
+ "claves": [
+  "Primero detener la agresión y proteger.",
+  "Activar protocolo de accidente y seguro escolar.",
+  "Reportar al equipo de convivencia.",
+  "Debido proceso y proporcionalidad."
+ ],
+ "s": [
+  [
+   "ds313"
+  ],
+  [
+   "seguro"
+  ],
+  [
+   "c482"
+  ],
+  [
+   "l21809",
+   "art. 16 E letra f LGE"
+  ]
+ ],
+ "et": 3
+}

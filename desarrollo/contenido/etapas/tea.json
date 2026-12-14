@@ -1,0 +1,396 @@
+{
+ "fuentes": {},
+ "etapas": {
+  "f49": 1,
+  "f65": 1,
+  "f48": 2,
+  "f83": 2,
+  "f52": 2,
+  "f59": 2,
+  "f60": 3,
+  "f64": 3,
+  "f84": 3,
+  "f61": 4,
+  "f62": 4,
+  "f63": 4,
+  "p50": 2,
+  "p55": 2,
+  "p82": 2,
+  "p54": 3,
+  "p56": 3,
+  "p83": 3,
+  "p84": 3,
+  "p58": 4,
+  "p59": 4,
+  "p60": 4,
+  "p85": 4,
+  "c16": 3,
+  "c11": 4,
+  "r21": 2,
+  "r22": 2,
+  "r25": 2,
+  "r28": 2,
+  "r23": 3,
+  "r27": 3,
+  "r29": 3,
+  "r30": 3,
+  "r24": 4,
+  "r26": 4
+ },
+ "lecturas": [
+  {
+   "et": 1,
+   "t": "La Ley TEA llega al colegio",
+   "p": [
+    "En 2023 se publicó en Chile la Ley 21.545, conocida como Ley TEA. Su objetivo es promover la inclusión, la atención integral y la protección de los derechos de las personas con trastorno del espectro autista. La ley describe el autismo como una diferencia o diversidad en el neurodesarrollo típico, que debe contar con un diagnóstico.",
+    "La ley también mira a la escuela. Los establecimientos deben dar acceso sin discriminación arbitraria, velar por comunidades educativas inclusivas y ofrecer espacios libres de violencia. Además, deben formar a su personal y ajustar sus reglamentos internos para abordar las desregulaciones emocionales y conductuales. También deben exhibir carteles que recuerden que las personas con autismo deben ser tratadas con dignidad y respeto en todo momento.",
+    "Para aplicar la ley en las escuelas, la Superintendencia de Educación aprobó una circular con la Resolución Exenta 586, de 27 de diciembre de 2023. Se publicó en el Diario Oficial el 4 de enero de 2024 y se dirige a todos los establecimientos educacionales del país. Busca resguardar la igualdad de trato y excluir la discriminación arbitraria. En 2025, Mineduc publicó lineamientos para elaborar el Plan de Acompañamiento Emocional y Conductual (PAEC) de cada estudiante autista.",
+    "¿Y el/la inspector/a? Está en la puerta, el patio y los pasillos, donde muchas veces aparecen los primeros signos de malestar. Su tarea es tratar con dignidad, conocer los apoyos acordados y compartir lo que observa con el equipo de convivencia o PIE. No diagnostica ni decide apoyos por su cuenta. Minsal recuerda que las personas autistas son un grupo muy diverso: cada una necesita apoyos distintos."
+   ],
+   "s": [
+    [
+     "l21545"
+    ],
+    [
+     "c586"
+    ],
+    [
+     "tea_paec"
+    ],
+    [
+     "tea_ot"
+    ]
+   ],
+   "preguntas": [
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿a quiénes se dirige la circular de la Superintendencia sobre estudiantes con TEA?",
+     "o": [
+      "Solo a los colegios con PIE",
+      "Solo a los colegios municipales",
+      "A todos los establecimientos educacionales del país",
+      "Solo a las escuelas especiales"
+     ],
+     "c": 2,
+     "e": "La circular se dirige a todos los establecimientos educacionales del país.",
+     "s": [
+      [
+       "c586"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿qué deben exhibir los establecimientos?",
+     "o": [
+      "Carteles que recuerdan tratar con dignidad y respeto a las personas con autismo",
+      "La lista de estudiantes con diagnóstico de TEA",
+      "Los PAEC de cada estudiante en el diario mural",
+      "Las sanciones aplicadas por desregulaciones"
+     ],
+     "c": 0,
+     "e": "La Ley 21.545 exige carteles con un mensaje de trato digno y respetuoso.",
+     "s": [
+      [
+       "l21545"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿qué deben ajustar los establecimientos para abordar las desregulaciones emocionales y conductuales?",
+     "o": [
+      "Sus horarios de recreo",
+      "Sus aranceles",
+      "Sus procesos de admisión",
+      "Sus reglamentos internos"
+     ],
+     "c": 3,
+     "e": "La ley pide ajustar los reglamentos para abordar las desregulaciones.",
+     "s": [
+      [
+       "l21545"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿qué NO le corresponde al inspector/a?",
+     "o": [
+      "Tratar con dignidad a los estudiantes",
+      "Diagnosticar o decidir apoyos por su cuenta",
+      "Compartir lo que observa con el equipo de convivencia o PIE",
+      "Conocer los apoyos acordados"
+     ],
+     "c": 1,
+     "e": "El/la inspector/a observa y comparte; no diagnostica ni decide apoyos.",
+     "s": [
+      [
+       "l21545"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "et": 3,
+   "t": "El PAEC paso a paso",
+   "p": [
+    "Cada estudiante autista debe contar con su propio Plan de Acompañamiento Emocional y Conductual, el PAEC. Es un documento oficial del establecimiento y se elabora una vez al año, al inicio del año escolar. Lo trabajan los equipos docente, psicoeducativo, de convivencia, de gestión o del PIE, siempre en colaboración con la familia, que es la primera garante de sus derechos.",
+    "El plan reúne datos clave: la identificación del estudiante, el apoderado de contacto para emergencias y el equipo de apoyo con sus roles. Tiene un eje preventivo, con fortalezas, intereses, gatillantes y lo que le ayuda a calmarse, y un eje reactivo, que describe cómo se manifiesta su malestar y qué espacios de resguardo le sirven. También fija fechas de evaluación y revisión, y debe firmarlo un integrante del equipo de gestión.",
+    "El PAEC no es un papel para guardar. Se informa al personal al inicio del año y, si cambia, se avisa a docentes y asistentes que están en contacto directo con el estudiante. Su información es confidencial: la manejan docentes, asistentes de la educación y la familia. Se sugieren entrevistas de seguimiento mensuales o bimensuales.",
+    "En el día a día, el/la inspector/a aplica lo que el plan le asigna. Si hay una emergencia, contacta al apoderado por la vía más rápida y registra la hora y la persona contactada. Si el apoderado acude desde su trabajo, el colegio le entrega un documento que acredita su asistencia, para presentarlo en la Inspección del Trabajo. El retiro anticipado del estudiante es solo excepcional."
+   ],
+   "s": [
+    [
+     "tea_paec"
+    ],
+    [
+     "c586"
+    ]
+   ],
+   "preguntas": [
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, ¿quién debe firmar el PAEC?",
+     "o": [
+      "El médico tratante",
+      "Un integrante del equipo de gestión",
+      "El/la inspector/a de turno",
+      "El centro de estudiantes"
+     ],
+     "c": 1,
+     "e": "Los lineamientos piden que lo firme un integrante del equipo de gestión.",
+     "s": [
+      [
+       "tea_paec"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, ¿cuándo se informa el PAEC a docentes y asistentes?",
+     "o": [
+      "Solo cuando el estudiante tiene una crisis",
+      "Al final del año escolar",
+      "Nunca, porque es confidencial",
+      "Al inicio del año y cada vez que cambia"
+     ],
+     "c": 3,
+     "e": "Se informa al inicio del año y se avisa de cada cambio a quienes tienen contacto directo.",
+     "s": [
+      [
+       "tea_paec"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, ¿con qué frecuencia se sugieren entrevistas de seguimiento?",
+     "o": [
+      "Mensuales o bimensuales",
+      "Diarias",
+      "Una vez cada dos años",
+      "Solo si la familia lo exige por escrito"
+     ],
+     "c": 0,
+     "e": "Los lineamientos sugieren entrevistas mensuales o bimensuales.",
+     "s": [
+      [
+       "tea_paec"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, ¿qué describe el eje reactivo del PAEC?",
+     "o": [
+      "Las notas del estudiante en cada asignatura",
+      "Las sanciones que se aplicarán si hay una crisis",
+      "Cómo se manifiesta el malestar del estudiante y qué espacios de resguardo le sirven",
+      "Los datos de pago de la mensualidad"
+     ],
+     "c": 2,
+     "e": "El eje reactivo describe el malestar y los espacios de resguardo útiles.",
+     "s": [
+      [
+       "tea_paec"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "et": 1,
+   "q": "¿Qué ley regula en Chile la inclusión, la atención integral y la protección de los derechos de las personas con trastorno del espectro autista?",
+   "o": [
+    "La Ley 21.128 Aula Segura",
+    "La Ley 21.545",
+    "La Ley 20.000",
+    "La Ley 19.464"
+   ],
+   "c": 1,
+   "e": "La Ley 21.545, de 2023, es la Ley TEA.",
+   "s": [
+    [
+     "l21545"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 1,
+   "q": "¿Qué institución aprobó la circular que instruye a los establecimientos sobre la aplicación de la Ley TEA?",
+   "o": [
+    "El Ministerio de Salud",
+    "La Contraloría General de la República",
+    "La Agencia de Calidad de la Educación",
+    "La Superintendencia de Educación"
+   ],
+   "c": 3,
+   "e": "La circular fue aprobada por la Res. Ex. 586 de 2023 de la Superintendencia de Educación.",
+   "s": [
+    [
+     "c586"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 1,
+   "q": "¿Cuál es uno de los propósitos de la circular de la Superintendencia sobre estudiantes con TEA?",
+   "o": [
+    "Resguardar la igualdad de trato y excluir la discriminación arbitraria",
+    "Crear un nuevo tipo de escuela solo para estudiantes autistas",
+    "Fijar el valor de la subvención PIE",
+    "Reemplazar el reglamento interno de cada colegio"
+   ],
+   "c": 0,
+   "e": "El extracto oficial señala que busca resguardar la igualdad de trato y excluir la discriminación arbitraria.",
+   "s": [
+    [
+     "c586"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 1,
+   "q": "Según la Ley 21.545, ¿qué deben hacer los establecimientos con su personal?",
+   "o": [
+    "Exigirle un diagnóstico médico propio",
+    "Reducir su jornada",
+    "Formarlo para atender a estudiantes con TEA",
+    "Prohibirle conversar con las familias"
+   ],
+   "c": 2,
+   "e": "La ley pide a los establecimientos formar a su personal.",
+   "s": [
+    [
+     "l21545"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Según los lineamientos Mineduc para el PAEC, ¿qué es el «burnout» autista?",
+   "o": [
+    "Una crisis breve de gritos y llanto",
+    "Un agotamiento emocional y físico generalizado, originado en la sobrecarga sensorial o emocional",
+    "Un tipo de diagnóstico distinto del autismo",
+    "Una sanción por mala conducta"
+   ],
+   "c": 1,
+   "e": "Los lineamientos lo describen como un agotamiento generalizado que puede derivar de crisis repetidas.",
+   "s": [
+    [
+     "tea_paec"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Según Minsal, las personas autistas necesitan apoyos de distinta intensidad. ¿Cómo se ordenan esos niveles?",
+   "o": [
+    "Del nivel 1 al 3",
+    "Del nivel A al F",
+    "Leve o grave, sin niveles intermedios",
+    "No existen niveles de apoyo"
+   ],
+   "c": 0,
+   "e": "Minsal describe niveles de apoyo del 1 al 3.",
+   "s": [
+    [
+     "tea_ot"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Un estudiante autista se cambia de colegio. Según los lineamientos Mineduc, ¿qué se hace con su PAEC?",
+   "o": [
+    "Se destruye de inmediato",
+    "Se publica en el libro de clases",
+    "Se envía a la Superintendencia",
+    "Se entrega a la familia"
+   ],
+   "c": 3,
+   "e": "Para el traslado entre establecimientos, el PAEC se entrega a la familia.",
+   "s": [
+    [
+     "tea_paec"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Hubo una emergencia con un estudiante con TEA y ya se contactó al apoderado. ¿Cuándo se informa el episodio a la familia?",
+   "o": [
+    "Al final del semestre",
+    "Solo si el estudiante se lesionó",
+    "Al término de la jornada",
+    "Nunca, para no preocuparla"
+   ],
+   "c": 2,
+   "e": "Cada episodio se informa a la familia al término de la jornada.",
+   "s": [
+    [
+     "c586"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Un psicólogo externo que atiende a un estudiante autista pide al colegio una copia de su PAEC. Según los lineamientos Mineduc:",
+   "o": [
+    "Puede acceder solo con autorización previa de la familia",
+    "Se le entrega sin más trámite, porque es profesional de salud",
+    "No puede acceder nunca",
+    "Debe pedirlo a la Superintendencia"
+   ],
+   "c": 0,
+   "e": "La información del PAEC es confidencial; los profesionales de salud tratantes acceden previa autorización de la familia.",
+   "s": [
+    [
+     "tea_paec"
+    ]
+   ]
+  }
+ ]
+}

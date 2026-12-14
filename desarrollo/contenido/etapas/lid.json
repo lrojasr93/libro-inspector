@@ -1,0 +1,66 @@
+{
+  "fuentes": {},
+  "etapas": {
+    "f7": 1, "f206": 1, "f214": 1,
+    "f205": 2, "f208": 2, "f209": 2,
+    "f210": 3, "f211": 3, "f213": 3,
+    "f207": 4, "f212": 4,
+    "p6": 1,
+    "p208": 2, "p209": 2, "p210": 2, "p213": 2,
+    "p211": 3, "p212": 3,
+    "p214": 4, "p215": 4, "p216": 4,
+    "c39": 3, "c40": 4,
+    "r177": 1,
+    "r171": 2, "r173": 2, "r176": 2,
+    "r174": 3, "r175": 3, "r179": 3, "r180": 3,
+    "r172": 4, "r178": 4
+  },
+  "lecturas": [
+    {
+      "et": 1,
+      "t": "Quién es quién en el equipo de inspectoría",
+      "p": [
+        "En un colegio conviven distintos cargos. El inspector general es docente directivo: el Estatuto Docente define esa función como de nivel superior, a cargo de la dirección, administración, supervisión y coordinación de la educación. Los inspectores de patio o paradocentes son asistentes de la educación y se rigen por la Ley 19.464. En la educación municipal, el director designa y remueve al inspector general.",
+        "En la educación pública de los Servicios Locales, la Ley 21.109 clasifica a los asistentes en cuatro categorías: profesional, técnica, administrativa y auxiliar. Esa ley también exige acreditar idoneidad psicológica para trabajar con menores de edad y reconoce el derecho a participar en actividades formativas. También reconoce el derecho a trabajar en un ambiente tolerante y de respeto mutuo.",
+        "Desde la Ley 21.809, el equipo de convivencia educativa es liderado por un/a coordinador/a de convivencia. Debe ser profesional de la educación o del área psicosocial o psicopedagógica, con jornada completa y dedicación exclusiva. Inspectoría trabaja coordinada con ese equipo, pero no lo reemplaza.",
+        "Todo el personal, directivos y asistentes, está protegido y obligado por la Ley 21.643, conocida como Ley Karin, que previene y sanciona el acoso laboral, el acoso sexual y la violencia en el trabajo. Coordinar un equipo de inspectoría significa organizar turnos, asignar roles con subrogantes y cuidar un ambiente de respeto, siempre dentro de lo que define el reglamento interno y la dirección. Así, si alguien falta en un turno, otra persona ya sabe qué hacer."
+      ],
+      "s": [["estatuto"], ["l19464"], ["l21109", "arts. 4, 5 y 13"], ["l21809", "art. 15 LGE"], ["l21643"], ["lid_crit"]],
+      "preguntas": [
+        { "n": 1, "et": 1, "q": "Según la lectura, ¿qué ley rige a los inspectores de patio o paradocentes?", "o": ["La Ley 21.643", "La Ley 19.464", "La Ley 20.529", "La Ley 21.827"], "c": 1, "e": "Los paradocentes son asistentes de la educación regidos por la Ley 19.464.", "s": [["l19464"]] },
+        { "n": 1, "et": 1, "q": "¿Qué formación debe tener el/la coordinador/a de convivencia educativa según la Ley 21.809?", "o": ["Cualquier persona con licencia de enseñanza media", "Un apoderado elegido por el centro de padres", "Un profesional de la educación o del área psicosocial o psicopedagógica", "Un abogado del sostenedor"], "c": 2, "e": "La ley exige un profesional de la educación o del área psicosocial o psicopedagógica.", "s": [["l21809", "art. 15 LGE"]] },
+        { "n": 1, "et": 1, "q": "¿Con qué jornada trabaja el/la coordinador/a de convivencia educativa, según la lectura?", "o": ["Jornada completa con dedicación exclusiva", "Medio tiempo", "Solo cuando hay un caso grave", "Una vez por semana"], "c": 0, "e": "La Ley 21.809 exige jornada completa con dedicación exclusiva, salvo excepciones como colegios pequeños.", "s": [["l21809", "art. 15 LGE"]] },
+        { "n": 1, "et": 1, "q": "Según la lectura, ¿qué conductas previene y sanciona la Ley Karin?", "o": ["Solo los atrasos reiterados", "Las faltas de los estudiantes", "Los reclamos de apoderados", "El acoso laboral, el acoso sexual y la violencia en el trabajo"], "c": 3, "e": "La Ley 21.643 previene y sanciona acoso laboral, acoso sexual y violencia en el trabajo.", "s": [["l21643"]] }
+      ]
+    },
+    {
+      "et": 3,
+      "t": "Cuando llega una denuncia por Ley Karin",
+      "p": [
+        "Si alguien de tu equipo te cuenta que sufre acoso o violencia en el trabajo, tu rol como coordinador/a es escuchar con respeto, no investigar por tu cuenta y orientarlo hacia el canal formal. La denuncia puede presentarse ante el empleador o ante la Inspección del Trabajo, por escrito o en forma verbal.",
+        "Recibida la denuncia, el empleador debe adoptar de inmediato medidas de resguardo, considerando la gravedad de los hechos, la seguridad de quien denuncia y las condiciones de trabajo. Por ejemplo, separar los espacios físicos, redistribuir la jornada o dar atención psicológica temprana.",
+        "Luego el empleador hace una investigación interna o, dentro de tres días, remite los antecedentes a la Inspección del Trabajo. La investigación se lleva en estricta reserva, debe oír a ambas partes y concluir en 30 días. Si la denuncia llega directamente a la Inspección del Trabajo, esta puede pedir al empleador medidas de resguardo en un plazo máximo de dos días hábiles. El informe se envía a la Inspección del Trabajo. Con él, el empleador aplica medidas o sanciones dentro de los 15 días siguientes a su recepción y las informa a quien denunció y a quien fue denunciado.",
+        "Mientras dura el proceso, como coordinador/a cuidas la reserva, organizas los turnos para cumplir las medidas de resguardo y no expones a ninguno de los involucrados frente al equipo ni frente a los estudiantes. Tampoco tomas partido ni sacas conclusiones antes del informe: esa decisión corresponde al empleador según el procedimiento."
+      ],
+      "s": [["l21643", "arts. 211-B bis, 211-C y 211-E del Código del Trabajo"]],
+      "preguntas": [
+        { "n": 1, "et": 3, "q": "Según la lectura, ¿cuál es el rol del coordinador/a al recibir el relato de un colega?", "o": ["Investigar y sancionar de inmediato", "Escuchar con respeto, no investigar por su cuenta y orientar hacia el canal formal", "Contarlo al resto del equipo para prevenir", "Pedir que lo resuelvan entre ellos"], "c": 1, "e": "El coordinador no investiga: escucha y orienta hacia el canal formal de denuncia.", "s": [["l21643"]] },
+        { "n": 1, "et": 3, "q": "¿Qué deben considerar las medidas de resguardo según la lectura?", "o": ["La antigüedad de cada trabajador", "La opinión de los apoderados", "La gravedad de los hechos, la seguridad de quien denuncia y las condiciones de trabajo", "Solo el costo para el colegio"], "c": 2, "e": "La Ley Karin pide considerar la gravedad, la seguridad de la persona denunciante y las condiciones de trabajo.", "s": [["l21643", "art. 211-B bis CT"]] },
+        { "n": 1, "et": 3, "q": "Con el informe de la investigación, ¿a quién informa el empleador las medidas o sanciones?", "o": ["A quien denunció y a quien fue denunciado", "Solo al sindicato", "A todo el colegio en una reunión", "A la Superintendencia de Educación"], "c": 0, "e": "El empleador debe informar las medidas o sanciones a ambas partes dentro del mismo plazo de 15 días.", "s": [["l21643", "art. 211-E CT"]] },
+        { "n": 1, "et": 3, "q": "Mientras dura el proceso, ¿qué no debe hacer el/la coordinador/a según la lectura?", "o": ["Cuidar la reserva", "Organizar turnos según las medidas de resguardo", "Escuchar a su equipo", "Tomar partido o sacar conclusiones antes del informe"], "c": 3, "e": "La decisión corresponde al empleador según el procedimiento; el coordinador no adelanta conclusiones.", "s": [["l21643"]] }
+      ]
+    }
+  ],
+  "preguntas": [
+    { "n": 1, "et": 1, "q": "Según la Ley Karin, ¿qué documento debe elaborar el empleador y poner a disposición de sus trabajadores?", "o": ["Un protocolo de prevención del acoso sexual, laboral y de la violencia en el trabajo", "Un plan de evacuación ante sismos", "Un registro de matrícula", "Un plan de mejoramiento académico"], "c": 0, "e": "La Ley 21.643 obliga al empleador a elaborar y poner a disposición un protocolo de prevención.", "s": [["l21643", "art. 211-A CT"]] },
+    { "n": 1, "et": 1, "q": "Según la Ley 21.809, ¿cuál es el objetivo del equipo de convivencia educativa?", "o": ["Controlar los atrasos de los docentes", "Implementar el Plan de Gestión de Convivencia Educativa", "Aplicar las pruebas Simce", "Administrar la matrícula"], "c": 1, "e": "La ley señala que el equipo de convivencia tiene por objetivo implementar el Plan de Gestión de Convivencia Educativa.", "s": [["l21809", "art. 15 LGE"]] },
+    { "n": 1, "et": 1, "q": "En sus relaciones laborales con los Servicios Locales de Educación Pública, ¿cómo considera la Ley 21.109 a los asistentes de la educación?", "o": ["Como trabajadores a honorarios", "Como voluntarios", "Como funcionarios públicos", "Como contratistas externos"], "c": 2, "e": "La Ley 21.109 dispone que, en esas relaciones laborales, los asistentes serán considerados funcionarios públicos.", "s": [["l21109", "art. 3"]] },
+    { "n": 1, "et": 2, "q": "¿Qué principios deben guiar la investigación de una denuncia por Ley Karin?", "o": ["Publicidad, rapidez y castigo ejemplar", "Antigüedad, jerarquía y lealtad", "Mayoría, votación y consenso", "Confidencialidad, imparcialidad, celeridad y perspectiva de género"], "c": 3, "e": "La Ley 21.643 fija los principios de confidencialidad, imparcialidad, celeridad y perspectiva de género.", "s": [["l21643", "art. 211-B CT"]] },
+    { "n": 1, "et": 3, "q": "Una inspectora de tu equipo quiere denunciar acoso laboral, pero no quiere escribir. ¿Qué indica la Ley Karin?", "o": ["Que sin un escrito no hay denuncia", "Que puede hacerla verbalmente; se levanta un acta firmada y se le entrega copia", "Que debe grabar un video", "Que solo puede denunciar ante Carabineros"], "c": 1, "e": "La denuncia verbal es válida: se levanta un acta firmada y se entrega copia a quien denuncia.", "s": [["l21643", "art. 211-B bis CT"]] },
+    { "n": 1, "et": 3, "q": "Después de un hecho grave en el colegio, ¿qué recomienda Mineduc antes de retomar las actividades normales?", "o": ["Dar un espacio de conversación sobre lo sucedido", "Continuar como si nada hubiera pasado", "Suspender las clases por un mes", "Prohibir hablar del tema"], "c": 0, "e": "Las orientaciones indican no retomar las actividades normales sin antes dar un espacio de conversación.", "s": [["lid_crit", "p. 24"]] },
+    { "n": 1, "et": 3, "q": "Ocurrido un hecho grave, ¿a qué autoridades educacionales deben informar los directivos según Mineduc?", "o": ["Al Consejo Nacional de Educación", "A la Agencia de Calidad", "A la Seremi y al Departamento Provincial de Educación", "Al Ministerio de Hacienda"], "c": 2, "e": "Las orientaciones indican que los directivos informan a la Seremi y al Deprov de Educación.", "s": [["lid_crit", "p. 21"]] },
+    { "n": 1, "et": 3, "q": "Al preparar a tu equipo para un hecho grave, ¿qué tareas recomienda Mineduc dejar asignadas a personas encargadas?", "o": ["Grabar lo ocurrido para redes sociales", "Llamar a cada apoderado por teléfono personal", "Hacer de inmediato una investigación interna", "Comunicarse con policías y servicios de emergencia, activar alarmas y cerrar accesos"], "c": 3, "e": "Las orientaciones prevén encargados de comunicarse con policías y emergencias, activar alarmas y cerrar accesos.", "s": [["lid_crit", "p. 21"]] },
+    { "n": 2, "et": 4, "q": "El empleador envía el informe de una investigación por Ley Karin a la Inspección del Trabajo, que no se pronuncia en 30 días. ¿Qué ocurre?", "o": ["Se consideran válidas las conclusiones del informe", "La investigación se anula", "Debe repetirse la investigación completa", "La denuncia se archiva sin medidas"], "c": 0, "e": "Si la Inspección no se pronuncia en el plazo, la ley da por válidas las conclusiones del informe.", "s": [["l21643", "art. 211-C CT"]] },
+    { "n": 2, "et": 4, "q": "Según la Ley Karin, ¿con qué frecuencia debe el empleador informar los canales que mantiene para recibir denuncias?", "o": ["Solo al contratar", "Una vez cada cuatro años", "Semestralmente", "Solo cuando hay una denuncia"], "c": 2, "e": "La Ley 21.643 exige informar semestralmente los canales de denuncia, incluidas las instancias estatales.", "s": [["l21643", "art. 211-A CT"]] }
+  ]
+}

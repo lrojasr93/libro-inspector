@@ -1,0 +1,382 @@
+{
+  "fuentes": {
+    "seg_pise25": {
+      "n": "Plan Integral de Seguridad Educativa (PISE). Manual para su elaboración, actualización 2025",
+      "org": "Mineduc · Cultura Educativa",
+      "u": "https://culturaeducativa.mineduc.gob.cl/wp-content/uploads/2025/05/Plan-Integral-de-Seguridad-Educativa-PISE-2025-2.pdf"
+    },
+    "seg_senapred_sismo": {
+      "n": "Sismos: recomendaciones antes y durante un sismo",
+      "org": "SENAPRED",
+      "u": "https://www.senapred.cl/sismos/"
+    },
+    "seg_senapred_sim": {
+      "n": "Simulacros",
+      "org": "SENAPRED",
+      "u": "https://senapred.cl/simulacros/"
+    },
+    "seg_listas": {
+      "n": "Listas de verificación: condiciones de infraestructura",
+      "org": "Mineduc · Cultura Educativa",
+      "u": "https://culturaeducativa.mineduc.gob.cl/wp-content/uploads/2021/12/Listas-de-Verificacion.pdf"
+    }
+  },
+  "fichas": [
+    {
+      "t": "PISE 2025: Seguridad Educativa",
+      "r": "En enero de 2025 Mineduc actualizó el manual, que ahora se llama Plan Integral de Seguridad Educativa. Es la herramienta de la comunidad para gestionar riesgos e integra programas preventivos y protocolos de respuesta.",
+      "s": [
+        [
+          "seg_pise25",
+          "Presentación y p. 20"
+        ]
+      ]
+    },
+    {
+      "t": "Metodología AIDEP",
+      "r": "Sirve para diagnosticar riesgos: Análisis histórico, Investigación en terreno, Discusión de prioridades, Elaboración del mapa de riesgos y Planificación del programa y los protocolos de respuesta.",
+      "s": [
+        [
+          "seg_pise25",
+          "pp. 23-30"
+        ]
+      ]
+    },
+    {
+      "t": "Metodología ACCEDER",
+      "r": "Ordena la respuesta a una emergencia: Alerta y alarma, Comunicación e información, Coordinación, Evaluación primaria, Decisiones, Evaluación secundaria y Readecuación del protocolo.",
+      "s": [
+        [
+          "seg_pise25",
+          "pp. 33-37"
+        ]
+      ]
+    },
+    {
+      "t": "Simulación y simulacro",
+      "r": "La simulación es un ejercicio de escritorio, en sala, con situaciones ficticias. El simulacro se hace en terreno y representa todos los pasos reales. El manual propone al menos uno al año por protocolo.",
+      "s": [
+        [
+          "seg_pise25",
+          "pp. 32 y 38"
+        ],
+        [
+          "seg_senapred_sim"
+        ]
+      ]
+    },
+    {
+      "t": "Riesgos en patios y salas",
+      "r": "En la investigación en terreno se recorre el establecimiento buscando, por ejemplo, juegos de patio en mal estado, escaleras sin pasamanos ni goma antideslizante y pisos resbaladizos. Las vías de evacuación deben estar señalizadas y despejadas.",
+      "s": [
+        [
+          "seg_pise25",
+          "pp. 16-17, 27 y 29"
+        ],
+        [
+          "seg_listas"
+        ]
+      ]
+    }
+  ],
+  "preguntas": [
+    {
+      "n": 1,
+      "q": "En la metodología AIDEP del PISE, ¿qué significa la «I»?",
+      "o": [
+        "Inspección de mobiliario",
+        "Investigación en terreno",
+        "Información a las familias",
+        "Intervención de emergencia"
+      ],
+      "c": 1,
+      "e": "La «I» es la investigación en terreno: recorrer el establecimiento para verificar riesgos, vulnerabilidades y capacidades.",
+      "s": [
+        [
+          "seg_pise25",
+          "p. 26"
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "q": "En la metodología ACCEDER, ¿qué etapa revisa y mejora el protocolo después de la emergencia?",
+      "o": [
+        "Alerta y alarma",
+        "Coordinación",
+        "Readecuación del protocolo",
+        "Decisiones"
+      ],
+      "c": 2,
+      "e": "La «R» final es la readecuación: el protocolo se revisa y mejora a partir de lo ocurrido.",
+      "s": [
+        [
+          "seg_pise25",
+          "p. 37"
+        ]
+      ]
+    },
+    {
+      "n": 1,
+      "q": "Según SENAPRED, durante un sismo dentro de un edificio lo adecuado es:",
+      "o": [
+        "Correr hacia la salida mientras se mueve",
+        "Mantener la calma y protegerse en un Lugar de Protección Sísmica, lejos de ventanas",
+        "Usar el ascensor para bajar rápido",
+        "Encender un fósforo para ver mejor"
+      ],
+      "c": 1,
+      "e": "SENAPRED indica mantener la calma, protegerse lejos de ventanas y objetos que caigan, y evacuar por escalera, nunca en ascensor.",
+      "s": [
+        [
+          "seg_senapred_sismo"
+        ]
+      ]
+    },
+    {
+      "n": 1,
+      "q": "Según el manual PISE, ¿cuál es la alarma en caso de sismo?",
+      "o": [
+        "El timbre eléctrico",
+        "Un aviso de dirección por altoparlante",
+        "Un mensaje al celular",
+        "El mismo sismo"
+      ],
+      "c": 3,
+      "e": "El manual señala que en un sismo «la alarma será el mismo evento».",
+      "s": [
+        [
+          "seg_pise25",
+          "p. 34"
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "q": "Según el DS 313, si el establecimiento no denuncia un accidente escolar dentro de las 24 horas, ¿quién puede hacerlo?",
+      "o": [
+        "El propio estudiante accidentado o su representante",
+        "Solo el sostenedor",
+        "Nadie: se pierde el seguro",
+        "Solo Carabineros"
+      ],
+      "c": 0,
+      "e": "El art. 11 permite que lo denuncie el accidentado o quien lo represente, y también cualquier persona que conozca los hechos.",
+      "s": [
+        [
+          "ds313",
+          "art. 11"
+        ]
+      ]
+    }
+  ],
+  "casos": [
+    {
+      "n": 1,
+      "titulo": "Sismo en plena clase",
+      "intro": "Cubres un curso de 5° básico en el segundo piso cuando empieza un sismo fuerte. En el curso hay un estudiante con TEA.",
+      "pasos": [
+        {
+          "q": "El piso se mueve con fuerza. ¿Qué haces primero?",
+          "o": [
+            {
+              "t": "Mantienes la calma y pides que se protejan en el lugar acordado, lejos de ventanas, hasta que pase el movimiento.",
+              "p": 2,
+              "f": "SENAPRED indica mantener la calma y protegerse lejos de ventanas y objetos que puedan caer."
+            },
+            {
+              "t": "Esperas el aviso por altoparlante antes de dar cualquier indicación.",
+              "p": 1,
+              "f": "En un sismo la alarma es el propio evento: no hay que esperar otra señal para protegerse."
+            },
+            {
+              "t": "Pides que salgan corriendo al patio mientras todavía se mueve.",
+              "p": 0,
+              "f": "Correr durante el movimiento expone a caídas y golpes. La evacuación sigue el protocolo del PISE."
+            }
+          ]
+        },
+        {
+          "q": "Termina el movimiento y se indica evacuar. ¿Cómo lo haces?",
+          "o": [
+            {
+              "t": "Guías al curso por la vía de evacuación señalizada, por la escalera, hasta la zona de seguridad, anticipando cada paso al estudiante con TEA.",
+              "p": 2,
+              "f": "Se evacúa por vías señalizadas, sin ascensor, y con información accesible y anticipación para estudiantes con TEA."
+            },
+            {
+              "t": "Salen en orden, pero por un pasillo más corto que no es la vía señalizada.",
+              "p": 1,
+              "f": "Las vías señalizadas son las evaluadas en el PISE. Un atajo puede tener riesgos no revisados."
+            },
+            {
+              "t": "Te quedas en la sala con el curso hasta que llegue algún apoderado.",
+              "p": 0,
+              "f": "Si se activa la evacuación, el curso debe ir a la zona de seguridad según el protocolo."
+            }
+          ]
+        },
+        {
+          "q": "En la zona de seguridad llegan apoderados a retirar a sus hijos de forma desordenada. ¿Qué haces?",
+          "o": [
+            {
+              "t": "Te mantienes con tu curso y orientas a los apoderados hacia la persona encargada del vínculo con familias, según el protocolo.",
+              "p": 2,
+              "f": "El PISE define un rol de vínculo con las familias que informa las decisiones tomadas durante la emergencia."
+            },
+            {
+              "t": "Atiendes tú a los apoderados mientras otro adulto mira tu curso, sin registrar quién se lleva a quién.",
+              "p": 1,
+              "f": "Ayudar está bien, pero el retiro debe ordenarse según el protocolo y con registro."
+            },
+            {
+              "t": "Entregas a cada estudiante al primer adulto que lo pida.",
+              "p": 0,
+              "f": "El manual cita un sismo de 2022 en que los retiros desordenados se debieron a un protocolo mal comunicado."
+            }
+          ]
+        }
+      ],
+      "claves": [
+        "En un sismo, la alarma es el propio movimiento: primero protegerse.",
+        "Evacuar por vías señalizadas, sin ascensor, hasta la zona de seguridad.",
+        "Información accesible y anticipación para estudiantes con discapacidad o TEA.",
+        "El retiro de estudiantes se ordena según el rol de vínculo con familias del PISE."
+      ],
+      "s": [
+        [
+          "seg_pise25",
+          "pp. 20, 25, 34-37"
+        ],
+        [
+          "seg_senapred_sismo"
+        ]
+      ]
+    }
+  ],
+  "vf": [
+    {
+      "a": "Según el manual PISE, en un sismo la alarma es el propio movimiento.",
+      "v": true,
+      "e": "El manual dice que en un sismo «la alarma será el mismo evento».",
+      "s": [
+        [
+          "seg_pise25",
+          "p. 34"
+        ]
+      ]
+    },
+    {
+      "a": "El simulacro es un ejercicio de escritorio que se hace en una sala con situaciones ficticias.",
+      "v": false,
+      "e": "Eso es la simulación. El simulacro se hace en terreno y representa todos los pasos reales.",
+      "s": [
+        [
+          "seg_pise25",
+          "p. 38"
+        ]
+      ]
+    },
+    {
+      "a": "Al evacuar un edificio después de un sismo, conviene usar el ascensor para salir más rápido.",
+      "v": false,
+      "e": "SENAPRED indica evacuar por la escalera de emergencia y no usar ascensores.",
+      "s": [
+        [
+          "seg_senapred_sismo"
+        ]
+      ]
+    },
+    {
+      "a": "El manual PISE recomienda una alarma audible que no dependa de la electricidad, como campanas, silbatos o megáfonos.",
+      "v": true,
+      "e": "Así la alarma funciona aunque se corte la luz.",
+      "s": [
+        [
+          "seg_pise25",
+          "p. 35"
+        ]
+      ]
+    },
+    {
+      "a": "El jefe del establecimiento debe denunciar el accidente escolar tan pronto como sepa que ocurrió.",
+      "v": true,
+      "e": "Lo exige el art. 11 del DS 313. Si no lo hace en 24 horas, puede hacerlo el accidentado o su representante.",
+      "s": [
+        [
+          "ds313",
+          "art. 11"
+        ]
+      ]
+    },
+    {
+      "a": "El PISE no necesita considerar a estudiantes con discapacidad o TEA, porque siguen el mismo protocolo que todos.",
+      "v": false,
+      "e": "El PISE debe identificarlos y contemplar protocolos inclusivos, alarma accesible y anticipación.",
+      "s": [
+        [
+          "seg_pise25",
+          "pp. 17, 20 y 37"
+        ]
+      ]
+    },
+    {
+      "a": "En el ejercicio de incendio del manual PISE, si hay humo se avanza a gatas por las vías de escape señaladas.",
+      "v": true,
+      "e": "El manual lo indica en su ejemplo de simulacro dentro del aula.",
+      "s": [
+        [
+          "seg_pise25",
+          "p. 38"
+        ]
+      ]
+    },
+    {
+      "a": "AIDEP se usa para responder durante la emergencia y ACCEDER para diagnosticar los riesgos.",
+      "v": false,
+      "e": "Es al revés: AIDEP sirve para el diagnóstico y el mapa de riesgos, y ACCEDER para la respuesta.",
+      "s": [
+        [
+          "seg_pise25",
+          "pp. 23 y 33"
+        ]
+      ]
+    }
+  ],
+  "orden": [
+    {
+      "t": "Ordena las etapas de la metodología AIDEP.",
+      "pasos": [
+        "Análisis histórico de emergencias pasadas",
+        "Investigación en terreno",
+        "Discusión de prioridades",
+        "Elaboración del mapa de riesgos",
+        "Planificación del programa y los protocolos de respuesta"
+      ],
+      "e": "Primero se mira lo ocurrido antes y se recorre el lugar. Luego se prioriza, se dibuja el mapa y al final se planifica.",
+      "s": [
+        [
+          "seg_pise25",
+          "pp. 23-30"
+        ]
+      ]
+    },
+    {
+      "t": "Ordena la respuesta ante un posible incendio en la sala, según el ejercicio del manual PISE.",
+      "pasos": [
+        "Atender la alerta, por ejemplo un olor a quemado, y verificar su origen",
+        "Dar la alarma según el protocolo",
+        "Comprobar si la puerta está caliente y buscar una salida alterna si hace falta",
+        "Salir en orden por la vía de escape, a gatas si hay humo",
+        "Llegar a la zona segura establecida"
+      ],
+      "e": "La alerta se verifica y, si se confirma, la alarma activa la respuesta. Luego se sale con seguridad hasta la zona segura.",
+      "s": [
+        [
+          "seg_pise25",
+          "pp. 34 y 38"
+        ]
+      ]
+    }
+  ]
+}

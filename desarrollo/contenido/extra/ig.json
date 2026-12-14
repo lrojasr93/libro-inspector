@@ -1,0 +1,86 @@
+{
+ "fichas": [
+  {"et": 1, "t": "Proyecto educativo y reglamento", "r": "La LGE dice que el propósito compartido de la comunidad se expresa en la adhesión al proyecto educativo del establecimiento, que se articula con el reglamento interno. Las normas que hace cumplir el/la inspector/a responden a ese proyecto.", "s": [["lge", "art. 9"]]},
+  {"et": 3, "t": "Protección desde el primer aviso", "r": "Las medidas de protección se aplican desde que el colegio toma conocimiento de los hechos y durante todo el procedimiento, cuidando la integridad y la continuidad educativa. Por eso el/la inspector/a informa de inmediato, sin esperar a que «se aclare» el caso.", "s": [["conv_ori21809", "p. 8"]]},
+  {"et": 3, "t": "Mapa de redes del territorio", "r": "Mineduc recomienda identificar las instituciones cercanas, como oficinas de la niñez, centros de salud y Carabineros, para activarlas según la necesidad y orientar a la comunidad sobre dónde acudir. Tener ese listado a mano en inspectoría agiliza la derivación.", "s": [["conv_ori21809", "p. 11"]]},
+  {"et": 4, "t": "Parvularia: sin medidas disciplinarias", "r": "La LGE prohíbe aplicar medidas disciplinarias a niños y niñas de educación parvularia. Ante un conflicto en prekínder o kínder se usan medidas pedagógicas, por ejemplo para desarrollar la empatía. Anotar una «sanción» a un párvulo es un error.", "s": [["l21809", "art. 16 E letra i LGE"], ["conv_ori21809", "p. 9"]]},
+  {"et": 4, "t": "Rostro identificable", "r": "El reglamento interno puede prohibir vestimentas o accesorios que impidan la identificación facial, salvo razones de salud, religiosas u otras justificadas. Antes de exigir que se retire algo, el/la inspector/a pregunta el motivo con respeto y en privado.", "s": [["dfl2_98", "art. 6 letra d"]]}
+ ],
+ "preguntas": [
+  {"n": 1, "et": 1, "q": "Según la LGE, ¿en qué se expresa el propósito compartido de la comunidad educativa?", "o": ["En la firma del libro de clases por los docentes", "En el pago oportuno de la matrícula", "En la adhesión al proyecto educativo del establecimiento", "En los acuerdos del centro de padres"], "c": 2, "e": "El art. 9 de la LGE vincula el propósito común con el proyecto educativo, articulado con el reglamento interno.", "s": [["lge", "art. 9"]]},
+  {"n": 1, "et": 2, "q": "Según las orientaciones de Mineduc para la Ley 21.809, ¿desde cuándo se aplican las medidas de protección?", "o": ["Desde que termina la investigación", "Desde que el establecimiento toma conocimiento de los hechos", "Desde que el apoderado firma la citación", "Desde que la Superintendencia lo ordena"], "c": 1, "e": "Se aplican desde que el colegio conoce los hechos y durante todo el procedimiento.", "s": [["conv_ori21809", "p. 8"]]},
+  {"n": 1, "et": 3, "q": "En kínder, un niño empuja a una compañera en la fila y ella llora. La educadora te pregunta qué medida registrar. ¿Qué corresponde?", "o": ["Una anotación negativa en su hoja de vida", "Una suspensión de un día", "Una condicionalidad informada al apoderado", "Una medida pedagógica, porque en parvularia no se aplican medidas disciplinarias"], "c": 3, "e": "La LGE prohíbe medidas disciplinarias en educación parvularia; se usan medidas pedagógicas.", "s": [["l21809", "art. 16 E letra i LGE"], ["conv_ori21809", "p. 9"]]},
+  {"n": 2, "et": 3, "q": "A las 8:00, un estudiante de 2° medio entra con un cuello que le tapa casi toda la cara. El reglamento prohíbe ocultar el rostro. ¿Qué haces primero?", "o": ["Le preguntas en privado el motivo, porque la ley admite excepciones por salud, religión u otras razones justificadas", "Le quitas la prenda en la entrada para identificarlo", "Le impides entrar hasta que llegue su apoderado", "Lo dejas pasar sin decir nada para evitar un conflicto"], "c": 0, "e": "La prohibición de ocultar el rostro admite excepciones justificadas, así que primero se conoce el motivo.", "s": [["dfl2_98", "art. 6 letra d"]]},
+  {"n": 2, "et": 4, "q": "Una familia te pide orientación porque necesita apoyo fuera del colegio para su hija. ¿Qué recomienda Mineduc tener preparado para responder?", "o": ["El teléfono personal de un psicólogo conocido", "Un mapeo de instituciones del territorio para activarlas y orientar a la comunidad", "Una carta de la dirección que la familia debe presentar en cualquier servicio", "Nada: esa orientación no corresponde al colegio"], "c": 1, "e": "Las orientaciones de la Ley 21.809 proponen mapear redes cercanas y orientar a la comunidad sobre dónde acudir.", "s": [["conv_ori21809", "p. 11"]]}
+ ],
+ "casos": [
+  {"n": 1, "et": 3, "titulo": "Una mordida en kínder", "intro": "A las 10:30, en el patio de parvularia, un niño de kínder muerde el brazo de una compañera. La niña llora y tiene la marca de los dientes. La educadora te pide que «lo anotes en la hoja de vida y lo suspendan mañana».",
+   "pasos": [
+    {"q": "¿Qué haces primero?", "o": [
+     {"t": "Llamo al apoderado del niño para que venga a retirarlo como castigo.", "p": 0, "f": "Enviar a un párvulo a la casa como castigo es una medida disciplinaria, prohibida en parvularia."},
+     {"t": "Verifico que la niña reciba atención y que un adulto acompañe y calme al niño.", "p": 2, "f": "Primero se atiende a quien resultó lesionada y se contiene al niño."},
+     {"t": "Le pido al niño que explique delante del grupo por qué mordió.", "p": 1, "f": "Conversar con él sirve, pero no frente al grupo ni antes de atender a la niña."}]},
+    {"q": "La educadora insiste en registrar una suspensión. ¿Qué le respondes?", "o": [
+     {"t": "Que la LGE prohíbe medidas disciplinarias en parvularia, y que corresponde una medida pedagógica, por ejemplo para trabajar la empatía.", "p": 2, "f": "Así se respeta la ley y se aborda la conducta con un enfoque formativo."},
+     {"t": "Que basta con una anotación negativa, que es más leve que la suspensión.", "p": 0, "f": "Una anotación como sanción sigue siendo una medida disciplinaria."},
+     {"t": "Que lo decida ella, porque es su curso.", "p": 1, "f": "Ella lidera el nivel, pero no puede aplicar una medida que la ley prohíbe."}]},
+    {"q": "Controlada la situación, ¿qué sigue?", "o": [
+     {"t": "Pongo en el grupo de WhatsApp del curso que hubo una mordida, para que todos estén atentos.", "p": 0, "f": "Se expone a dos párvulos por un canal informal."},
+     {"t": "No dejo registro porque fue algo de niños.", "p": 0, "f": "Un hecho con lesión se registra y se informa a las familias."},
+     {"t": "Registro los hechos y me aseguro de que ambas familias sean informadas por el conducto del reglamento.", "p": 2, "f": "Registro objetivo y comunicación formal con las familias."}]}
+   ],
+   "claves": ["Primero atender a la niña lesionada y contener al niño.", "En parvularia no hay medidas disciplinarias.", "Se usan medidas pedagógicas.", "Registro de hechos y aviso formal a ambas familias."],
+   "s": [["l21809", "art. 16 E letra i LGE"], ["conv_ori21809", "p. 9"], ["parv_ori_ri"]]},
+  {"n": 1, "et": 3, "titulo": "La bufanda en la entrada", "intro": "Lunes, 7:55, mucho frío. Una estudiante de 3° medio entra con una bufanda que le cubre la cara hasta los ojos. El reglamento interno prohíbe vestimentas que impidan la identificación facial. Hay fila detrás de ella.",
+   "pasos": [
+    {"q": "¿Cómo la abordas?", "o": [
+     {"t": "Le pido que se identifique y, aparte de la fila, le pregunto con respeto el motivo.", "p": 2, "f": "Identificas sin exponerla y das espacio a una posible excepción."},
+     {"t": "Le bajo la bufanda yo mismo para ver quién es.", "p": 0, "f": "No se toca a un estudiante para retirarle prendas."},
+     {"t": "Le digo frente a todos que eso está prohibido.", "p": 1, "f": "La norma existe, pero conviene conversar en privado y conocer el motivo."}]},
+    {"q": "Ella dice que tiene una indicación médica por una enfermedad respiratoria, pero no trae documento. ¿Qué haces?", "o": [
+     {"t": "Le impido entrar hasta que traiga el certificado.", "p": 0, "f": "Negar la entrada afecta su derecho a la educación por un tema que se puede verificar después."},
+     {"t": "La dejo entrar identificada y aviso para que se pida al apoderado acreditar la razón de salud según el reglamento.", "p": 2, "f": "La ley admite excepciones por salud; se verifica por el conducto formal."},
+     {"t": "La dejo pasar y no aviso a nadie.", "p": 1, "f": "Está bien no bloquearla, pero la excepción debe quedar respaldada."}]},
+    {"q": "Al día siguiente, un estudiante de 1° medio llega con pasamontañas «porque es la moda». ¿Qué corresponde?", "o": [
+     {"t": "Lo mismo que con la estudiante: dejarlo pasar sin más.", "p": 0, "f": "La moda no es una razón de salud, religiosa ni otra justificada."},
+     {"t": "Le pido que lo retire para identificarse, explico la norma y registro según el reglamento.", "p": 2, "f": "Sin motivo justificado se aplica la norma del reglamento."},
+     {"t": "Lo envío a su casa a cambiarse.", "p": 0, "f": "Enviarlo a casa no es una medida que puedas decidir tú, y afecta su derecho a clases."}]}
+   ],
+   "claves": ["Preguntar el motivo en privado.", "La ley admite razones de salud, religiosas u otras justificadas.", "No tocar ni retirar prendas por la fuerza.", "Aplicar y registrar según el reglamento."],
+   "s": [["dfl2_98", "art. 6 letra d"], ["c482"]]},
+  {"n": 2, "et": 4, "titulo": "Amenaza antes del fin de semana", "intro": "Viernes, 16:10. Un estudiante de 7° básico te muestra mensajes en que un compañero lo amenaza con «pegarle el lunes». Ambos están en el mismo curso. El coordinador de convivencia ya se retiró.",
+   "pasos": [
+    {"q": "¿Qué haces?", "o": [
+     {"t": "Lo dejo para el lunes, porque ya no hay clases.", "p": 0, "f": "Las medidas de protección se activan desde que el colegio conoce los hechos."},
+     {"t": "Llamo al compañero para que me explique por qué lo amenazó.", "p": 1, "f": "Interrogar al otro estudiante no es tu rol; es parte del procedimiento formal."},
+     {"t": "Lo acojo, registro lo que me cuenta y reporto de inmediato a quien defina el reglamento, aunque sea por el canal de emergencia.", "p": 2, "f": "Deber de reportar y protección desde el primer aviso."}]},
+    {"q": "El lunes te preguntan qué resguardos propondrías. ¿Qué sugieres?", "o": [
+     {"t": "Medidas como supervisión en recreos y cuidado en los traslados, mientras avanza el procedimiento.", "p": 2, "f": "Son resguardos proporcionales que protegen sin excluir a nadie de clases."},
+     {"t": "Suspender al compañero hasta que termine la investigación.", "p": 0, "f": "La suspensión solo procede cuando no es posible resguardar con otra medida, y tiene límite de días."},
+     {"t": "Que el estudiante amenazado se quede en la biblioteca toda la semana.", "p": 1, "f": "Lo protege, pero afecta su continuidad educativa."}]},
+    {"q": "¿Qué cuidas con la familia del estudiante amenazado?", "o": [
+     {"t": "Le doy el nombre del otro estudiante y el teléfono de su apoderado para que lo resuelvan.", "p": 0, "f": "Se exponen datos de otro estudiante y se arriesga una escalada."},
+     {"t": "Que sea informada por el conducto del protocolo y que conozca los resguardos acordados.", "p": 2, "f": "Comunicación formal y transparente sobre la protección de su hijo."},
+     {"t": "No le aviso para no preocuparla.", "p": 0, "f": "La familia tiene derecho a ser informada sobre la convivencia de su hijo."}]}
+   ],
+   "claves": ["Proteger desde que se conoce el hecho.", "Reportar aunque sea fuera de horario.", "La suspensión es el último recurso.", "Informar a la familia por el protocolo."],
+   "s": [["conv_ori21809", "p. 8"], ["l21809", "art. 16 E letras f y j LGE"], ["lge", "art. 10"]]},
+  {"n": 2, "et": 4, "titulo": "Una «mediación» que no corresponde", "intro": "En 1° medio, una estudiante te cuenta en inspectoría que un compañero le tocó el cuerpo sin su consentimiento en la sala de computación. El profesor jefe, que escuchó, propone «sentarlos a conversar para que él pida disculpas».",
+   "pasos": [
+    {"q": "¿Cómo recibes el relato?", "o": [
+     {"t": "Le pregunto si está segura y si no lo malinterpretó.", "p": 0, "f": "Cuestionar el relato revictimiza."},
+     {"t": "La escucho con calma, sin presionar por detalles, y registro con sus palabras lo que dice.", "p": 2, "f": "Acoger y registrar sin investigar."},
+     {"t": "Llamo al compañero para escuchar su versión de inmediato.", "p": 0, "f": "No te corresponde investigar ni confrontar."}]},
+    {"q": "¿Qué respondes a la propuesta del profesor jefe?", "o": [
+     {"t": "Que es buena idea si ella acepta.", "p": 1, "f": "La voluntariedad no basta: hay hechos que no admiten estos mecanismos."},
+     {"t": "Que se haga, pero con el coordinador presente.", "p": 0, "f": "Un tercero no cambia el problema de fondo."},
+     {"t": "Que la gestión colaborativa no se aplica a hechos que pueden ser delito o vulnerar derechos fundamentales.", "p": 2, "f": "La LGE excluye estos mecanismos en esos casos."}]},
+    {"q": "¿Qué sigue?", "o": [
+     {"t": "Reporto de inmediato al equipo directivo o a quien defina el reglamento para activar el protocolo, que incluye la denuncia que corresponda.", "p": 2, "f": "Derivar al canal formal es tu rol."},
+     {"t": "Espero a ver si vuelve a pasar antes de reportar.", "p": 0, "f": "El deber de reportar es inmediato."},
+     {"t": "Le cuento al curso que hubo un problema para que se cuiden.", "p": 0, "f": "Expone a la estudiante y rompe la reserva."}]}
+   ],
+   "claves": ["Escuchar sin cuestionar ni investigar.", "No se media un posible delito.", "Reportar de inmediato.", "Reserva de la identidad de la estudiante."],
+   "s": [["l21809", "art. 16 E letra k LGE"], ["conv_ori21809", "p. 8"]]}
+ ]
+}

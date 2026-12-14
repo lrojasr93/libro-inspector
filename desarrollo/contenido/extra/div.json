@@ -1,0 +1,583 @@
+{
+ "fichas": [
+  {
+   "et": 2,
+   "t": "Distinciones razonables",
+   "r": "La Ley 20.609 considera razonables las distinciones que, aunque se basen en un motivo de la ley, se justifican en el ejercicio legítimo de otro derecho fundamental o en otra causa constitucionalmente legítima. Las demás son arbitrarias.",
+   "s": [
+    [
+     "l20609",
+     "art. 2"
+    ]
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Embarazo y paternidad",
+   "r": "La LGE dice que el embarazo, la maternidad y la paternidad en ningún caso impiden ingresar y permanecer en el colegio. El/la inspector/a acoge, evita comentarios y aplica las facilidades que fija el reglamento interno.",
+   "s": [
+    [
+     "lge",
+     "art. 11"
+    ],
+    [
+     "c482"
+    ]
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Las deudas no son causal",
+   "r": "Según la LGE, durante el año escolar no se puede cancelar la matrícula, suspender ni expulsar a un estudiante por el no pago de compromisos de sus padres. La deuda se trata con el adulto, nunca con el estudiante.",
+   "s": [
+    [
+     "lge",
+     "art. 11"
+    ]
+   ]
+  },
+  {
+   "et": 4,
+   "t": "Llegó sin un adulto",
+   "r": "La Ley 21.325 pide, si un niño o adolescente extranjero llega al país sin acompañante, priorizar su interés superior y ponerlo bajo el cuidado de la autoridad competente. Si lo detectas, no lo interrogas: informas de inmediato a dirección.",
+   "s": [
+    [
+     "l21325",
+     "arts. 4 y 28"
+    ]
+   ]
+  },
+  {
+   "et": 4,
+   "t": "Libertad de conciencia",
+   "r": "La LGE reconoce el derecho de los estudiantes a que se respeten su libertad personal y de conciencia y sus convicciones religiosas. Las burlas por una vestimenta o práctica religiosa se abordan como discriminación, según el reglamento interno.",
+   "s": [
+    [
+     "lge",
+     "art. 10 letra a"
+    ],
+    [
+     "l20609",
+     "art. 2"
+    ]
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "et": 1,
+   "q": "¿Qué principio de la LGE pide eliminar todas las formas de discriminación arbitraria que impidan el aprendizaje?",
+   "o": [
+    "Autonomía",
+    "Integración e inclusión",
+    "Calidad",
+    "Responsabilidad"
+   ],
+   "c": 1,
+   "e": "El art. 3 letra k de la LGE pide eliminar la discriminación arbitraria y posibilitar la integración de estudiantes con NEE.",
+   "s": [
+    [
+     "lge",
+     "art. 3 letra k"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Según la Ley 21.325, ¿qué garantiza el Estado a todo extranjero?",
+   "o": [
+    "Solo la atención de salud de urgencia",
+    "La nacionalidad chilena al año de residencia",
+    "Un subsidio de vivienda",
+    "La igualdad en el ejercicio de los derechos"
+   ],
+   "c": 3,
+   "e": "El art. 13 garantiza la igualdad de derechos y promueve la protección contra la discriminación.",
+   "s": [
+    [
+     "l21325",
+     "art. 13"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Una estudiante de 2° medio te cuenta que está embarazada y pregunta si la van a cambiar de colegio. ¿Qué le respondes?",
+   "o": [
+    "Que el embarazo no impide seguir en el colegio y la acompañas a conversar con su profesor jefe",
+    "Que debe pasar a un colegio vespertino",
+    "Que decide la directiva de apoderados",
+    "Que puede seguir solo hasta el quinto mes"
+   ],
+   "c": 0,
+   "e": "La LGE señala que el embarazo y la maternidad nunca impiden ingresar y permanecer.",
+   "s": [
+    [
+     "lge",
+     "art. 11"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Un colega te pide no dejar entrar a una estudiante porque su familia debe tres mensualidades. ¿Qué corresponde?",
+   "o": [
+    "Dejarla en inspectoría hasta que pague",
+    "Enviarla a casa con una nota",
+    "Dejarla entrar: la deuda de los padres no permite suspenderla ni expulsarla durante el año",
+    "Que entre solo si firma un compromiso"
+   ],
+   "c": 2,
+   "e": "La LGE prohíbe esas medidas por el no pago de compromisos de los padres.",
+   "s": [
+    [
+     "lge",
+     "art. 11"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Si un tribunal acoge la acción de no discriminación de la Ley 20.609, ¿qué puede aplicar a los responsables directos?",
+   "o": [
+    "Una multa de 5 a 50 UTM, a beneficio fiscal",
+    "Pena de cárcel de 5 años",
+    "Solo una amonestación verbal",
+    "El cierre del colegio"
+   ],
+   "c": 0,
+   "e": "El art. 12 fija esa multa; la de 2 a 20 UTM es para la denuncia sin fundamento.",
+   "s": [
+    [
+     "l20609",
+     "art. 12"
+    ]
+   ]
+  }
+ ],
+ "casos": [
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "Mamá a los 16",
+   "intro": "Javiera, de 2° medio, está embarazada de cinco meses. En el pasillo, unas compañeras murmuran cuando pasa. Un apoderado llega a inspectoría a pedir que la saquen del curso «para que no dé mal ejemplo».",
+   "s": [
+    [
+     "lge",
+     "arts. 10 y 11"
+    ],
+    [
+     "c482"
+    ]
+   ],
+   "pasos": [
+    {
+     "q": "¿Qué le respondes al apoderado?",
+     "o": [
+      {
+       "t": "Que lo voy a conversar con dirección.",
+       "p": 1,
+       "f": "Derivar está bien, pero debes aclarar su derecho."
+      },
+      {
+       "t": "Que la ley dice que el embarazo nunca impide permanecer en el colegio y que ella tiene derecho a no ser discriminada.",
+       "p": 2,
+       "f": "La LGE lo establece de forma expresa."
+      },
+      {
+       "t": "Que tiene razón, pero no se puede hacer nada.",
+       "p": 0,
+       "f": "Validas un prejuicio contra la estudiante."
+      }
+     ]
+    },
+    {
+     "q": "¿Qué haces con las murmuraciones?",
+     "o": [
+      {
+       "t": "Las ignoro: son cosas de adolescentes.",
+       "p": 0,
+       "f": "Ignorarlas permite que escalen."
+      },
+      {
+       "t": "Les digo a las compañeras frente a todos que Javiera es igual que ellas.",
+       "p": 1,
+       "f": "Frena el momento, pero vuelve a exponer a Javiera."
+      },
+      {
+       "t": "Intervengo en el momento, con calma, y lo registro para informar al equipo de convivencia.",
+       "p": 2,
+       "f": "Detener, registrar e informar."
+      }
+     ]
+    },
+    {
+     "q": "¿Cómo apoyas a Javiera?",
+     "o": [
+      {
+       "t": "Le pregunto cómo está, la escucho y le recuerdo que puede acudir a inspectoría; informo al profesor jefe para coordinar las facilidades del reglamento.",
+       "p": 2,
+       "f": "Acoger y coordinar los apoyos."
+      },
+      {
+       "t": "Le pregunto quién es el papá.",
+       "p": 0,
+       "f": "Es una pregunta invasiva e innecesaria."
+      },
+      {
+       "t": "Le doy permiso para salir cuando quiera, sin avisar a nadie.",
+       "p": 1,
+       "f": "Buena intención, pero las facilidades se coordinan según el reglamento."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "El embarazo no impide estudiar.",
+    "Detener y registrar las burlas.",
+    "Acoger y coordinar apoyos."
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "titulo": "Llegó solo",
+   "intro": "Un adolescente de 15 años llega a portería y pide matricularse. Cuenta que entró al país hace dos semanas, sin sus padres, y que vive en la pieza de un conocido.",
+   "s": [
+    [
+     "l21325",
+     "arts. 4, 17 y 28"
+    ],
+    [
+     "div_ipe"
+    ],
+    [
+     "c482"
+    ]
+   ],
+   "pasos": [
+    {
+     "q": "¿Cómo lo recibes?",
+     "o": [
+      {
+       "t": "Le digo que vuelva con un adulto.",
+       "p": 0,
+       "f": "Lo dejas sin respuesta y sin protección."
+      },
+      {
+       "t": "Le pido sus papeles para saber si entró legalmente.",
+       "p": 0,
+       "f": "Su derecho a estudiar no depende de su situación migratoria."
+      },
+      {
+       "t": "Lo acojo, le digo que tiene derecho a estudiar y le pido que espere conmigo mientras aviso a dirección.",
+       "p": 2,
+       "f": "Acoger, informar su derecho y avisar."
+      }
+     ]
+    },
+    {
+     "q": "¿Qué informas a dirección?",
+     "o": [
+      {
+       "t": "Solo que quiere matricularse.",
+       "p": 1,
+       "f": "Falta lo más importante: que está sin sus padres."
+      },
+      {
+       "t": "Que podría ser un adolescente extranjero no acompañado, para que active la red de protección.",
+       "p": 2,
+       "f": "La ley pide priorizar su interés superior y el cuidado de la autoridad competente."
+      },
+      {
+       "t": "Que hay que llamar a la PDI para que lo expulsen.",
+       "p": 0,
+       "f": "No corresponde y vulnera su protección."
+      }
+     ]
+    },
+    {
+     "q": "Mientras dirección actúa, ¿qué haces tú?",
+     "o": [
+      {
+       "t": "Le hago preguntas sobre cómo cruzó la frontera.",
+       "p": 0,
+       "f": "No te corresponde investigar."
+      },
+      {
+       "t": "Lo dejo solo en portería mientras atiendo.",
+       "p": 1,
+       "f": "Está en el colegio, pero sin acompañamiento."
+      },
+      {
+       "t": "Registro lo que él contó, sin interrogarlo, y lo acompaño hasta que lo atienda dirección.",
+       "p": 2,
+       "f": "Registrar y acompañar, sin investigar."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Derecho a estudiar sin importar su situación migratoria.",
+    "Avisar a dirección para activar la protección.",
+    "Registrar sin interrogar."
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "titulo": "Sin pagar no entra",
+   "intro": "Es el día de la prueba de Lenguaje de 7° básico. Un funcionario de administración te pide que no dejes entrar a Martina porque su familia debe varias cuotas.",
+   "s": [
+    [
+     "lge",
+     "arts. 10 y 11"
+    ],
+    [
+     "l20609",
+     "art. 2"
+    ]
+   ],
+   "pasos": [
+    {
+     "q": "¿Qué haces?",
+     "o": [
+      {
+       "t": "La dejo en inspectoría hasta que llegue su apoderado.",
+       "p": 0,
+       "f": "Es una forma de suspensión por deuda, que la ley prohíbe."
+      },
+      {
+       "t": "La dejo entrar a clases y explico al funcionario que la deuda no permite excluirla.",
+       "p": 2,
+       "f": "La LGE prohíbe sancionar al estudiante por el no pago de sus padres."
+      },
+      {
+       "t": "La dejo entrar, pero le digo que avise en su casa.",
+       "p": 1,
+       "f": "Entra, pero la involucras en una deuda de los adultos."
+      }
+     ]
+    },
+    {
+     "q": "El funcionario insiste. ¿Cómo sigues?",
+     "o": [
+      {
+       "t": "Cedo para evitar problemas.",
+       "p": 0,
+       "f": "Se aplicaría una medida ilegal contra la estudiante."
+      },
+      {
+       "t": "Le pido que hable directo con Martina.",
+       "p": 0,
+       "f": "La deuda nunca se trata con la estudiante."
+      },
+      {
+       "t": "Informo a dirección por escrito para que la situación se trate con el apoderado.",
+       "p": 2,
+       "f": "El cobro se canaliza con los adultos responsables."
+      }
+     ]
+    },
+    {
+     "q": "Martina escuchó la conversación y llora. ¿Qué haces?",
+     "o": [
+      {
+       "t": "La acojo en privado y le digo que su derecho a estar en clases no depende de eso.",
+       "p": 2,
+       "f": "La protegemos de una carga que no le corresponde."
+      },
+      {
+       "t": "Le digo que no se preocupe y la mando a la sala.",
+       "p": 1,
+       "f": "La calmas, pero no le das un espacio para hablar."
+      },
+      {
+       "t": "Le explico cuánto debe su familia.",
+       "p": 0,
+       "f": "La expone a un tema de adultos."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "La deuda no se cobra al estudiante.",
+    "No se puede excluir por no pago.",
+    "Informar a dirección por escrito."
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "El hiyab de Amira",
+   "intro": "Amira, de 5° básico, usa hiyab por su religión. En el recreo, unos compañeros le tiran el pañuelo y se ríen. Ella se encierra en el baño.",
+   "s": [
+    [
+     "lge",
+     "art. 10 letra a"
+    ],
+    [
+     "l20609",
+     "art. 2"
+    ],
+    [
+     "l21809"
+    ]
+   ],
+   "pasos": [
+    {
+     "q": "¿Qué haces primero?",
+     "o": [
+      {
+       "t": "Detengo la burla, pido a los estudiantes que esperen y busco a Amira con una colega.",
+       "p": 2,
+       "f": "Detener la agresión y acoger a quien la sufrió."
+      },
+      {
+       "t": "Llamo a los apoderados de los compañeros.",
+       "p": 1,
+       "f": "Será necesario, pero primero se detiene y se acoge."
+      },
+      {
+       "t": "Espero que Amira salga del baño sola.",
+       "p": 0,
+       "f": "La dejas sin apoyo."
+      }
+     ]
+    },
+    {
+     "q": "¿Cómo hablas con Amira?",
+     "o": [
+      {
+       "t": "Le sugiero no usar el pañuelo para evitar burlas.",
+       "p": 0,
+       "f": "Le traspasas la culpa y desconoces su libertad de conciencia."
+      },
+      {
+       "t": "Le pregunto qué pasó, valido lo que siente y le digo que su fe se respeta.",
+       "p": 2,
+       "f": "La LGE protege sus convicciones religiosas."
+      },
+      {
+       "t": "Le digo que fue un juego y no lo tome a mal.",
+       "p": 0,
+       "f": "Minimiza una discriminación."
+      }
+     ]
+    },
+    {
+     "q": "¿Qué haces después?",
+     "o": [
+      {
+       "t": "Registro lo ocurrido e informo al coordinador/a de convivencia educativa para aplicar el reglamento y trabajar con el curso.",
+       "p": 2,
+       "f": "Registro, reporte y trabajo formativo."
+      },
+      {
+       "t": "Castigo a todo el curso.",
+       "p": 0,
+       "f": "Una sanción colectiva no distingue responsabilidades."
+      },
+      {
+       "t": "Les pido disculpas a Amira en nombre de sus compañeros.",
+       "p": 1,
+       "f": "El gesto ayuda, pero no reemplaza el procedimiento."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Detener y acoger.",
+    "Su fe se respeta.",
+    "Registrar y reportar a convivencia."
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "titulo": "¿Prueba de admisión?",
+   "intro": "Es período de postulación. Un papá pregunta en portería si su hijo debe rendir una «prueba de diagnóstico» para entrar a 3° básico. Una funcionaria le está entregando una citación para esa prueba.",
+   "s": [
+    [
+     "lge",
+     "art. 12"
+    ],
+    [
+     "l20845"
+    ]
+   ],
+   "pasos": [
+    {
+     "q": "¿Qué le respondes al papá?",
+     "o": [
+      {
+       "t": "Que sí, que todos los postulantes la rinden.",
+       "p": 0,
+       "f": "La admisión no puede considerar el rendimiento."
+      },
+      {
+       "t": "Que la ley prohíbe considerar el rendimiento pasado o potencial en la admisión, y que le confirmaré el proceso con dirección.",
+       "p": 2,
+       "f": "La LGE lo prohíbe en colegios que reciben aportes del Estado."
+      },
+      {
+       "t": "Que no sé y que vuelva mañana.",
+       "p": 1,
+       "f": "Evitas errar, pero no lo orientas."
+      }
+     ]
+    },
+    {
+     "q": "¿Qué haces con la funcionaria?",
+     "o": [
+      {
+       "t": "Le pido en privado que suspenda la entrega y aviso a dirección.",
+       "p": 2,
+       "f": "Detienes una práctica que puede ser ilegal y la informas."
+      },
+      {
+       "t": "La corrijo frente al papá.",
+       "p": 1,
+       "f": "El contenido es correcto, pero la forma la expone."
+      },
+      {
+       "t": "No digo nada, no es mi tema.",
+       "p": 0,
+       "f": "Es una práctica contraria a la ley."
+      }
+     ]
+    },
+    {
+     "q": "Dirección dice que la prueba «es solo para conocer al niño». ¿Qué haces?",
+     "o": [
+      {
+       "t": "Lo acepto y no digo más.",
+       "p": 1,
+       "f": "Respetas la jerarquía, pero no queda registro de tu alerta."
+      },
+      {
+       "t": "Dejo por escrito mi alerta: cualquier prueba asociada a la postulación puede ser selección.",
+       "p": 2,
+       "f": "La alerta formal protege a las familias y al colegio."
+      },
+      {
+       "t": "Le cuento a los apoderados que el colegio selecciona.",
+       "p": 0,
+       "f": "No es tu rol difundirlo; tu rol es alertar por los canales internos."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "La admisión no considera el rendimiento.",
+    "Detener y alertar a dirección.",
+    "Dejar la alerta por escrito."
+   ]
+  }
+ ]
+}

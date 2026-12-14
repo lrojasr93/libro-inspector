@@ -1,0 +1,558 @@
+{
+ "fichas": [
+  {
+   "et": 2,
+   "t": "Desencadenantes que no se ven",
+   "r": "Además del ruido o los cambios, los lineamientos PAEC nombran desencadenantes internos: dolor o cansancio físico, confusión emocional, ansiedad y pensamientos intrusivos. Que no veas una causa externa no significa que no la haya.",
+   "s": [
+    [
+     "tea_paec",
+     "p. 28-29"
+    ]
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Reforzar cada intento de calma",
+   "r": "Durante la desregulación se valida la emoción con frases como «te veo angustiado, estoy acá para acompañarte», se ofrecen herramientas sensoriales o de respiración y se elogia cualquier intento de calma, por pequeño que sea.",
+   "s": [
+    [
+     "tea_paec",
+     "p. 32-34"
+    ]
+   ]
+  },
+  {
+   "et": 3,
+   "t": "¿Cuándo se llama a la familia a apoyar?",
+   "r": "Los lineamientos PAEC indican que la familia puede venir a apoyar la corregulación cuando las medidas del equipo no dan resultado, con acuerdo previo y con conocimiento del estudiante. Decidir si corresponde y en qué momento es un paso del protocolo, no una reacción automática.",
+   "s": [
+    [
+     "tea_paec",
+     "p. 35 y 38"
+    ]
+   ]
+  },
+  {
+   "et": 4,
+   "t": "Interacción física no es contención",
+   "r": "Los lineamientos distinguen la interacción física, parte de la corregulación (un abrazo respetuoso si el estudiante lo necesita, elementos sensoriales), de la contención física, que restringe el movimiento y pertenece al ámbito de salud. La primera va según su perfil; la segunda es excepcional.",
+   "s": [
+    [
+     "tea_paec",
+     "p. 40-41"
+    ]
+   ]
+  },
+  {
+   "et": 4,
+   "t": "Crisis durante una emergencia real",
+   "r": "La contención física solo procede como último recurso ante riesgo inminente para la vida o integridad, o en emergencias reales como un incendio o una catástrofe. Aun así, dura el menor tiempo posible y nunca reemplaza las medidas no invasivas que se pueden intentar antes.",
+   "s": [
+    [
+     "tea_paec",
+     "p. 40"
+    ]
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Según los lineamientos PAEC, ¿cuál de estos desencadenantes puede no verse desde afuera?",
+   "o": [
+    "Un cambio de sala",
+    "El ruido del recreo",
+    "Los pensamientos intrusivos o la ansiedad",
+    "Un horario sin estructura"
+   ],
+   "c": 2,
+   "e": "Los lineamientos incluyen desencadenantes internos como la ansiedad y los pensamientos intrusivos.",
+   "s": [
+    [
+     "tea_paec",
+     "p. 28-29"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Un estudiante desregulado deja de gritar y empieza a respirar más lento. ¿Qué recomiendan los lineamientos PAEC?",
+   "o": [
+    "Elogiar ese intento de calma",
+    "Aprovechar para explicarle lo que hizo mal",
+    "Pedirle que vuelva de inmediato a la sala",
+    "No decir nada hasta el día siguiente"
+   ],
+   "c": 0,
+   "e": "Se elogia cualquier intento de calma, y la conversación formativa viene después.",
+   "s": [
+    [
+     "tea_paec",
+     "p. 32-34"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Según los lineamientos PAEC, ¿cuándo se pide a la familia venir a apoyar la corregulación?",
+   "o": [
+    "Siempre, apenas empieza cualquier crisis",
+    "Nunca: la familia no participa en lo que pasa en el colegio",
+    "Solo si el estudiante rompió algo",
+    "Cuando las medidas del equipo no dan resultado, con acuerdo previo y con conocimiento del estudiante"
+   ],
+   "c": 3,
+   "e": "La concurrencia de la familia se decide según el protocolo y lo acordado.",
+   "s": [
+    [
+     "tea_paec",
+     "p. 35"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Un estudiante que se está calmando le pide un abrazo a la asistente que es su referente. Según los lineamientos PAEC:",
+   "o": [
+    "Está prohibido todo contacto físico con estudiantes",
+    "Un abrazo respetuoso puede ser parte de la corregulación si el estudiante lo necesita",
+    "Equivale a una contención física y requiere autorización escrita",
+    "Solo puede hacerlo la familia"
+   ],
+   "c": 1,
+   "e": "La interacción física respetuosa, según su perfil, se distingue de la contención física.",
+   "s": [
+    [
+     "tea_paec",
+     "p. 40-41"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Una estudiante está en plena crisis cuando suena la alarma de incendio real y se niega a salir. Según los lineamientos PAEC:",
+   "o": [
+    "Se la deja en la sala hasta que se calme",
+    "Se espera a la familia antes de evacuar",
+    "Una emergencia real puede justificar, como último recurso y por el menor tiempo posible, guiarla físicamente para ponerla a salvo",
+    "Se aplica una contención prolongada para evitar que corra"
+   ],
+   "c": 2,
+   "e": "La contención solo procede como último recurso ante riesgo inminente o emergencias reales, y por el menor tiempo posible.",
+   "s": [
+    [
+     "tea_paec",
+     "p. 40"
+    ]
+   ]
+  }
+ ],
+ "casos": [
+  {
+   "n": 2,
+   "et": 4,
+   "titulo": "La familia no alcanza a llegar",
+   "intro": "Son las 17:30 y Diego, de 6° básico, está desregulado en la portería: grita y golpea la reja. Su PAEC dice que se llame a su madre, pero ella avisa que no podrá llegar antes de una hora.",
+   "pasos": [
+    {
+     "q": "¿Qué haces mientras tanto?",
+     "o": [
+      {
+       "t": "Organizo los roles: un adulto a cargo lo acompaña a un espacio tranquilo, otro acompaña a distancia y yo coordino desde afuera.",
+       "p": 2,
+       "f": "El protocolo funciona con un adulto a cargo y otro que acompaña."
+      },
+      {
+       "t": "Lo dejo en la portería y sigo con la salida del resto.",
+       "p": 0,
+       "f": "Un estudiante desregulado no queda sin un adulto a cargo."
+      },
+      {
+       "t": "Le digo que, si no se calma, su mamá se va a enojar.",
+       "p": 0,
+       "f": "Amenazar aumenta la angustia."
+      }
+     ]
+    },
+    {
+     "q": "La madre no llegará pronto. ¿Qué más haces?",
+     "o": [
+      {
+       "t": "Le pido a un compañero que lo lleve a su casa.",
+       "p": 0,
+       "f": "Solo lo retira un adulto autorizado."
+      },
+      {
+       "t": "Llamo a otro adulto de contacto que figure en sus datos y lo registro.",
+       "p": 2,
+       "f": "Buscar otro contacto autorizado y registrar cada llamada es parte del aviso."
+      },
+      {
+       "t": "Espero a la madre sin llamar a nadie más.",
+       "p": 1,
+       "f": "Esperar puede ser necesario, pero conviene intentar otro contacto autorizado."
+      }
+     ]
+    },
+    {
+     "q": "Diego empieza a golpearse la cabeza contra la reja y no responde a nada. ¿Qué corresponde?",
+     "o": [
+      {
+       "t": "Lo contengo entre varios adultos hasta que llegue la madre, sin importar el tiempo.",
+       "p": 0,
+       "f": "La contención es último recurso y por el menor tiempo posible."
+      },
+      {
+       "t": "Sigo esperando, porque ya avisé a la familia.",
+       "p": 0,
+       "f": "Ante riesgo para su integridad hay que actuar."
+      },
+      {
+       "t": "Si hay riesgo inminente para su integridad y no funcionan las medidas no invasivas, se protege su cabeza y se pide el servicio de urgencias, avisando a la familia.",
+       "p": 2,
+       "f": "Ante riesgo inminente se protege y se espera a la familia o a urgencias por el menor tiempo posible."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Nunca queda sin un adulto a cargo.",
+    "Roles claros aunque sea tarde.",
+    "Buscar otro contacto autorizado y registrar.",
+    "Riesgo inminente: proteger y pedir urgencias."
+   ],
+   "s": [
+    [
+     "tea_paec",
+     "p. 34 y 40"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "titulo": "Sillas en el aire",
+   "intro": "En clase de Historia de 1° medio, Martín se desregula: grita, tira su silla y empuja una mesa hacia sus compañeros. Hay 32 estudiantes en la sala y la profesora te llama por radio.",
+   "pasos": [
+    {
+     "q": "Llegas a la sala. ¿Qué haces primero?",
+     "o": [
+      {
+       "t": "Le grito a Martín que se detenga.",
+       "p": 0,
+       "f": "Elevar la voz suele escalar la crisis."
+      },
+      {
+       "t": "Me pongo frente a él y lo sujeto de los brazos.",
+       "p": 0,
+       "f": "La contención no es la primera respuesta y requiere riesgo inminente y medidas previas."
+      },
+      {
+       "t": "Pido a la profesora que saque con calma al resto del curso a otro espacio y retiro los objetos que pueden lanzarse.",
+       "p": 2,
+       "f": "Reducir el público y los objetos peligrosos protege a todos."
+      }
+     ]
+    },
+    {
+     "q": "La sala quedó con dos adultos. ¿Cómo sigues?",
+     "o": [
+      {
+       "t": "Uno se queda a cargo, con voz baja y sin contacto visual directo; el otro acompaña a distancia, y se avisa al adulto de referencia de su PAEC.",
+       "p": 2,
+       "f": "Un adulto a cargo, otro que acompaña y pocas personas cerca."
+      },
+      {
+       "t": "Ambos le explican por qué lo que hizo estuvo mal.",
+       "p": 0,
+       "f": "No se insiste en conversaciones formativas en plena crisis."
+      },
+      {
+       "t": "Le preguntamos insistentemente qué pasó.",
+       "p": 1,
+       "f": "Interesarse está bien, pero el diálogo es muy difícil en ese momento."
+      }
+     ]
+    },
+    {
+     "q": "Martín se calmó. ¿Qué haces después?",
+     "o": [
+      {
+       "t": "Lo dejo volver a la sala y no comento nada.",
+       "p": 0,
+       "f": "Sin registro ni seguimiento no se aprende del episodio."
+      },
+      {
+       "t": "Registro lo ocurrido, se informa a la familia según el protocolo y se evalúan las respuestas usadas; el curso también recibe acompañamiento.",
+       "p": 2,
+       "f": "Registro, evaluación y acompañamiento a todos cierran el protocolo."
+      },
+      {
+       "t": "Anuncio la sanción al curso para que vean que hubo consecuencias.",
+       "p": 1,
+       "f": "Las medidas se definen después, con debido proceso y sin exponerlo."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Sacar al curso y retirar objetos.",
+    "Un adulto a cargo y otro que acompaña.",
+    "Nada de discursos en plena crisis.",
+    "Registrar, evaluar y acompañar a todos."
+   ],
+   "s": [
+    [
+     "tea_paec",
+     "p. 32-34 y 38-39"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "Encerrada en el baño",
+   "intro": "Después de su disertación, Florencia, de 7° básico, se encierra en un baño y no responde. Una compañera te avisa que la escuchó llorar y que tiene un PAEC.",
+   "pasos": [
+    {
+     "q": "¿Cómo te acercas?",
+     "o": [
+      {
+       "t": "Golpeo fuerte la puerta y le pido que salga de inmediato.",
+       "p": 0,
+       "f": "La presión aumenta el malestar."
+      },
+      {
+       "t": "Me acerco con voz calmada, le digo que estoy afuera para acompañarla y aviso a su adulto de referencia.",
+       "p": 2,
+       "f": "Presencia tranquila y aviso al referente."
+      },
+      {
+       "t": "Me voy y vuelvo en una hora.",
+       "p": 0,
+       "f": "Un estudiante con señales de crisis no se deja sin supervisión."
+      }
+     ]
+    },
+    {
+     "q": "Florencia responde con un hilo de voz: «déjenme sola un rato». ¿Qué haces?",
+     "o": [
+      {
+       "t": "Llamo a varios adultos para que la convenzan.",
+       "p": 0,
+       "f": "Más personas aumentan la sobrecarga."
+      },
+      {
+       "t": "Le digo que está bien, que no saldrá hasta que se calme, y me voy.",
+       "p": 1,
+       "f": "Respetar su espacio es correcto, pero un adulto sigue cerca."
+      },
+      {
+       "t": "Respeto su espacio, me quedo cerca en silencio y estoy atento a su seguridad hasta que llegue su referente.",
+       "p": 2,
+       "f": "Se le da espacio sin dejarla sola."
+      }
+     ]
+    },
+    {
+     "q": "Florencia sale y se va con su referente. ¿Qué sigue?",
+     "o": [
+      {
+       "t": "Registro lo ocurrido y aviso al equipo de su PAEC para que se revise cómo apoyarla en las disertaciones.",
+       "p": 2,
+       "f": "El registro permite ajustar los apoyos."
+      },
+      {
+       "t": "Le pido a la profesora que la haga disertar de nuevo mañana.",
+       "p": 0,
+       "f": "Los ajustes se definen con el equipo y la familia."
+      },
+      {
+       "t": "Le cuento al curso que Florencia es autista para que la entiendan.",
+       "p": 0,
+       "f": "Esa información es confidencial."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Una crisis también puede ser silenciosa.",
+    "Presencia calmada y aviso al referente.",
+    "Dar espacio sin dejarla sola.",
+    "Registrar y ajustar apoyos."
+   ],
+   "s": [
+    [
+     "tea_paec",
+     "p. 24, 32-34"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "titulo": "La madre que llega retando",
+   "intro": "Bruno, de 4° básico, está en el espacio de calma con su asistente de referencia tras una desregulación. Su madre llega sin aviso, entra gritándole que «la va a escuchar en la casa» y quiere sacarlo de inmediato.",
+   "pasos": [
+    {
+     "q": "¿Qué haces?",
+     "o": [
+      {
+       "t": "La recibo afuera con calma, le explico que Bruno se está regulando y que su presencia ahora puede alterarlo más.",
+       "p": 2,
+       "f": "La concurrencia de la familia se decide según el momento y lo acordado."
+      },
+      {
+       "t": "Le abro la puerta para que se lo lleve.",
+       "p": 0,
+       "f": "Bruno aún no está en calma y el retiro es excepcional."
+      },
+      {
+       "t": "Le respondo con el mismo tono para que se calme.",
+       "p": 0,
+       "f": "Elevar el tono escala el conflicto."
+      }
+     ]
+    },
+    {
+     "q": "La madre insiste en entrar. ¿Cómo sigues?",
+     "o": [
+      {
+       "t": "La dejo pasar y que le hable como quiera.",
+       "p": 0,
+       "f": "Retar en plena crisis no se hace."
+      },
+      {
+       "t": "Le explico qué está ocurriendo y que, cuando Bruno esté tranquilo, ella podrá acompañarlo con voz calmada, como acordamos en el PAEC.",
+       "p": 2,
+       "f": "Se le da un rol acorde al plan."
+      },
+      {
+       "t": "Le digo que vuelva mañana.",
+       "p": 1,
+       "f": "Proteger el espacio está bien, pero ella tiene derecho a estar informada y acompañarlo."
+      }
+     ]
+    },
+    {
+     "q": "Bruno ya está tranquilo. ¿Qué haces?",
+     "o": [
+      {
+       "t": "Le entrego a Bruno con una anotación.",
+       "p": 0,
+       "f": "No se sanciona una conducta de origen en su condición."
+      },
+      {
+       "t": "Los dejo irse sin más.",
+       "p": 1,
+       "f": "Puede irse, pero el episodio se registra y se revisa con la familia."
+      },
+      {
+       "t": "Les pido que se queden un momento, converso con ellos y registro lo ocurrido; se cita a una reunión para revisar el PAEC con la familia.",
+       "p": 2,
+       "f": "Registro y revisión del plan con la familia."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "La familia concurre en el momento adecuado.",
+    "Proteger el espacio de calma.",
+    "Nada de retos en plena crisis.",
+    "Revisar el PAEC con la familia."
+   ],
+   "s": [
+    [
+     "tea_paec",
+     "p. 32-35"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 4,
+   "titulo": "Tres crisis después del recreo",
+   "intro": "En un mes, Elena, de 5° básico, tuvo tres desregulaciones, siempre al volver del recreo largo. El equipo del PAEC cita a una reunión de evaluación y te pide asistir.",
+   "pasos": [
+    {
+     "q": "¿Qué llevas a la reunión?",
+     "o": [
+      {
+       "t": "Mi opinión de que Elena es mañosa.",
+       "p": 0,
+       "f": "Calificar la conducta no ayuda a entenderla."
+      },
+      {
+       "t": "Una propuesta de sanción por reiteración.",
+       "p": 0,
+       "f": "No se sanciona una conducta originada en su condición."
+      },
+      {
+       "t": "Los registros de cada episodio, con horas, lugar, lo que pasó antes y lo que funcionó.",
+       "p": 2,
+       "f": "El registro es el insumo para evaluar las respuestas."
+      }
+     ]
+    },
+    {
+     "q": "En los registros se ve que el recreo y la transición a la sala son el momento crítico. ¿Qué propones?",
+     "o": [
+      {
+       "t": "Que se diseñe con ella un protocolo de transición del recreo a la sala, con anticipación visual y una pausa breve antes de entrar.",
+       "p": 2,
+       "f": "Los lineamientos piden protocolos de transición y pausas."
+      },
+      {
+       "t": "Que Elena no salga a recreo.",
+       "p": 1,
+       "f": "Reduce un estímulo, pero le quita juego y vínculos; conviene un ajuste menos restrictivo."
+      },
+      {
+       "t": "Que el profesor la espere en la puerta para retarla si llega alterada.",
+       "p": 0,
+       "f": "Anticipar sanciones no previene."
+      }
+     ]
+    },
+    {
+     "q": "Se acuerda el ajuste. ¿Qué haces tú?",
+     "o": [
+      {
+       "t": "Lo dejo al equipo PIE.",
+       "p": 0,
+       "f": "Los adultos que trabajan con ella deben aplicar el plan."
+      },
+      {
+       "t": "Aplico lo que me toca en los recreos y sigo registrando, para evaluar si el cambio funciona.",
+       "p": 2,
+       "f": "Seguimiento y registro permiten evaluar."
+      },
+      {
+       "t": "Lo comento solo con mi colega de turno.",
+       "p": 1,
+       "f": "Coordinar está bien, pero el plan se informa formalmente a quienes trabajan con ella."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "El registro sirve para aprender.",
+    "Buscar el momento crítico.",
+    "Protocolos de transición y pausas.",
+    "Seguimiento después del ajuste."
+   ],
+   "s": [
+    [
+     "tea_paec",
+     "p. 30-31 y 38-39"
+    ]
+   ]
+  }
+ ]
+}

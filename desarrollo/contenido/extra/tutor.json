@@ -1,0 +1,597 @@
+{
+ "fichas": [
+  {
+   "et": 1,
+   "t": "El interés superior pesa primero",
+   "r": "En el fallo de Copiapó, la Corte recordó que el interés superior del niño es una consideración primordial al sopesar intereses, y la Ley 20.422 manda proteger en forma primordial el de niños con discapacidad. Por eso, permitir o negar un tutor se decide pensando primero en el estudiante.",
+   "s": [
+    [
+     "copiapo",
+     "cons. 14"
+    ],
+    [
+     "l20422",
+     "art. 10"
+    ]
+   ]
+  },
+  {
+   "et": 2,
+   "t": "Cómo se acredita la idoneidad",
+   "r": "Según el dictamen citado en el fallo de Copiapó: idoneidad psicológica certificada por el Servicio de Salud, idoneidad moral con certificado de antecedentes, no figurar en el registro de inhabilitados de la Ley 20.594 y título técnico de nivel medio o superior.",
+   "s": [
+    [
+     "copiapo",
+     "cons. 7"
+    ],
+    [
+     "l20594"
+    ]
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Consulta de inhabilidades",
+   "r": "El Registro Civil ofrece una consulta gratuita en línea para saber si una persona está habilitada para trabajar con menores de edad. Antes de que un tutor nuevo entre a la sala, confirma con dirección que esa verificación se hizo y quedó registrada.",
+   "s": [
+    [
+     "etica_inhab"
+    ],
+    [
+     "l20594"
+    ]
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Si el tutor falta",
+   "r": "El tutor sombra se suma a los apoyos del colegio, no los reemplaza. Si un día no viene, el estudiante asiste igual y se aplican su PAEC y los apoyos PIE. Pedir que se quede en casa sería condicionar su educación a un apoyo que paga la familia.",
+   "s": [
+    [
+     "l21545",
+     "art. 18"
+    ],
+    [
+     "copiapo",
+     "cons. 9"
+    ]
+   ]
+  },
+  {
+   "et": 4,
+   "t": "Argumentos que la Corte no aceptó",
+   "r": "En Copiapó el colegio dijo que la tutora asumía un rol de cuidadora, que «invisibilizaba» a la niña y que faltaban lineamientos y monitoreo. La Corte vio opiniones sin sustento suficiente y una decisión sin razones. Lo que corresponde es fijar acuerdos y supervisar, no negar sin fundamento.",
+   "s": [
+    [
+     "copiapo",
+     "cons. 8 a 11"
+    ]
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "et": 1,
+   "q": "Según el fallo de Copiapó, al decidir sobre un tutor sombra el interés superior del niño debe ser:",
+   "o": [
+    "Un criterio secundario, después del orden de la sala",
+    "Una consideración primordial al sopesar los distintos intereses",
+    "Un asunto que solo decide la familia",
+    "Un tema que solo aplica en tribunales de familia"
+   ],
+   "c": 1,
+   "e": "La Corte lo trató como consideración primordial, citando además la Ley 20.422.",
+   "s": [
+    [
+     "copiapo",
+     "cons. 14"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Según los requisitos citados en el fallo de Copiapó, ¿cómo se acredita la idoneidad psicológica del tutor sombra?",
+   "o": [
+    "Con una carta de recomendación de la familia",
+    "Con una entrevista con el/la inspector/a",
+    "Con un certificado del Servicio de Salud",
+    "Con su título técnico"
+   ],
+   "c": 2,
+   "e": "El dictamen citado pide idoneidad psicológica certificada por el Servicio de Salud; el título acredita la idoneidad técnica.",
+   "s": [
+    [
+     "copiapo",
+     "cons. 7"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Dirección te pide comprobar que un tutor nuevo no esté inhabilitado para trabajar con menores. ¿Dónde se consulta?",
+   "o": [
+    "En la consulta gratuita de inhabilidades del Registro Civil",
+    "En la Superintendencia de Educación, con costo",
+    "En Carabineros, con una carta del colegio",
+    "No se puede consultar: basta su declaración"
+   ],
+   "c": 0,
+   "e": "El Registro Civil ofrece la consulta en línea y gratuita.",
+   "s": [
+    [
+     "etica_inhab"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "La tutora de Amanda avisa que hoy no podrá ir y la apoderada pregunta si igual la manda al colegio. ¿Qué respondes?",
+   "o": [
+    "Que mejor se quede en casa hasta que vuelva la tutora",
+    "Que venga, pero que se quedará en inspectoría toda la jornada",
+    "Que venga solo si la apoderada se queda con ella",
+    "Que venga: asiste igual y el colegio aplica los apoyos de su PAEC y del PIE"
+   ],
+   "c": 3,
+   "e": "El tutor se suma a los apoyos del colegio y no es condición para asistir.",
+   "s": [
+    [
+     "l21545",
+     "art. 18"
+    ],
+    [
+     "copiapo",
+     "cons. 9"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "En Copiapó el colegio dijo que la tutora asumía un «rol de cuidadora» e invisibilizaba a la niña. ¿Cómo lo vio la Corte?",
+   "o": [
+    "Como una opinión sin sustento suficiente",
+    "Como prueba de que el tutor sombra está prohibido",
+    "Como razón suficiente para negar a la tutora",
+    "Como un tema que debía resolver la Seremi"
+   ],
+   "c": 0,
+   "e": "La Corte consideró que eran opiniones sin respaldo y que la decisión carecía de razones.",
+   "s": [
+    [
+     "copiapo",
+     "cons. 10 y 11"
+    ]
+   ]
+  }
+ ],
+ "casos": [
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "El tutor en la salida pedagógica",
+   "intro": "El 5° básico irá de visita a una planta de reciclaje. La familia de Felipe pide que su tutor sombra lo acompañe. El acuerdo escrito con dirección solo habla de la sala de clases.",
+   "pasos": [
+    {
+     "q": "¿Qué haces con la solicitud?",
+     "o": [
+      {
+       "t": "La canalizo a dirección para que evalúe ampliar por escrito el acuerdo a la salida, antes del día del viaje.",
+       "p": 2,
+       "f": "Quien autoriza y fija los espacios es dirección, por escrito."
+      },
+      {
+       "t": "Le digo al tutor que suba al bus, porque ya conoce a Felipe.",
+       "p": 1,
+       "f": "Su apoyo puede ser útil, pero los espacios se definen por escrito con dirección."
+      },
+      {
+       "t": "Le respondo que no, porque la salida no es en el colegio.",
+       "p": 0,
+       "f": "No corresponde negar por tu cuenta: se decide con dirección y con razones."
+      }
+     ]
+    },
+    {
+     "q": "Dirección lo autoriza. En la visita, ¿quién responde por el grupo, incluido Felipe?",
+     "o": [
+      {
+       "t": "El tutor, que se hace cargo de Felipe todo el día.",
+       "p": 0,
+       "f": "El tutor apoya, pero el cuidado sigue siendo responsabilidad del colegio."
+      },
+      {
+       "t": "Los adultos del colegio a cargo de la salida; el tutor apoya a Felipe según lo acordado.",
+       "p": 2,
+       "f": "El colegio mantiene la responsabilidad por todos sus estudiantes."
+      },
+      {
+       "t": "Cada adulto cuida a quien quiera.",
+       "p": 0,
+       "f": "La salida necesita roles claros."
+      }
+     ]
+    },
+    {
+     "q": "A mitad de la visita, el tutor dice que se lleva a Felipe a su casa porque está cansado. ¿Qué haces?",
+     "o": [
+      {
+       "t": "Lo dejo ir, total es quien lo conoce mejor.",
+       "p": 0,
+       "f": "El retiro lo hace el apoderado o la persona autorizada según el reglamento."
+      },
+      {
+       "t": "Le digo a Felipe que aguante hasta el final.",
+       "p": 1,
+       "f": "Seguir con el grupo puede ser posible, pero conviene ofrecerle una pausa y avisar a la familia."
+      },
+      {
+       "t": "Le pido que espere y llamo al apoderado, para que el retiro se haga según el reglamento, mientras ofrecemos a Felipe una pausa tranquila.",
+       "p": 2,
+       "f": "Se cuida al estudiante y se respeta quién puede retirarlo."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Los espacios del tutor se definen por escrito.",
+    "El colegio sigue a cargo del grupo.",
+    "El retiro lo hace quien autoriza el reglamento.",
+    "Ofrecer pausas ante el cansancio."
+   ],
+   "s": [
+    [
+     "copiapo",
+     "cons. 7"
+    ],
+    [
+     "tea_paec",
+     "p. 30-31"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "titulo": "Roce entre tutora y profesora",
+   "intro": "En 7° básico, la tutora sombra de Antonia corrige en voz alta a la profesora de Matemática frente al curso: «así no le sirve a Antonia». Al recreo, la profesora llega a inspectoría y exige que la tutora no vuelva a entrar.",
+   "pasos": [
+    {
+     "q": "¿Qué haces con el reclamo de la profesora?",
+     "o": [
+      {
+       "t": "Le aviso a la tutora que desde mañana no puede entrar.",
+       "p": 0,
+       "f": "No te corresponde revocar una autorización, y negarla exige razones."
+      },
+      {
+       "t": "Le digo a la profesora que la tutora tiene derecho a decir lo que quiera.",
+       "p": 0,
+       "f": "El problema de convivencia debe abordarse, no desestimarse."
+      },
+      {
+       "t": "Escucho a la profesora, registro lo ocurrido y lo informo a dirección, que es quien fijó los acuerdos.",
+       "p": 2,
+       "f": "Los acuerdos los fija dirección; tu rol es registrar y canalizar."
+      }
+     ]
+    },
+    {
+     "q": "La tutora te dice que la profesora no aplica los ajustes de Antonia. ¿Qué respondes?",
+     "o": [
+      {
+       "t": "Que plantee esa preocupación por la vía acordada al equipo PIE o del PAEC, y no frente al curso.",
+       "p": 2,
+       "f": "Las diferencias se canalizan al equipo, cuidando a la estudiante y al curso."
+      },
+      {
+       "t": "Que tiene razón y que hablaré con la profesora para que cambie.",
+       "p": 1,
+       "f": "Su preocupación es válida, pero los ajustes los revisa el equipo con la familia."
+      },
+      {
+       "t": "Que ella no es nadie para opinar.",
+       "p": 0,
+       "f": "Su observación puede aportar al plan; se canaliza con respeto."
+      }
+     ]
+    },
+    {
+     "q": "Dirección cita a una reunión. ¿Qué es lo más útil?",
+     "o": [
+      {
+       "t": "Pedir que se prohíba la tutora para evitar más roces.",
+       "p": 0,
+       "f": "Negar sin fundamento puede ser arbitrario, como dijo la Corte de Copiapó."
+      },
+      {
+       "t": "Aportar el registro objetivo de lo ocurrido y sugerir que se precisen por escrito las funciones y la forma de comunicarse.",
+       "p": 2,
+       "f": "La solución es ordenar los acuerdos, no negar sin razones."
+      },
+      {
+       "t": "No ir, porque es un tema pedagógico.",
+       "p": 1,
+       "f": "Lo pedagógico lo lidera el equipo, pero tu registro de los hechos ayuda."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Registrar y canalizar a dirección.",
+    "Las diferencias técnicas van al equipo, no al curso.",
+    "No negar al tutor sin fundamento.",
+    "Precisar funciones por escrito."
+   ],
+   "s": [
+    [
+     "copiapo",
+     "cons. 7 a 11"
+    ],
+    [
+     "tea_paec",
+     "p. 23"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "titulo": "«No quiero que me siga»",
+   "intro": "Tomás, de 1° medio, tiene tutor sombra desde 4° básico. En el recreo te busca y te dice, avergonzado, que no quiere que el tutor lo siga en los recreos porque sus compañeros se ríen.",
+   "pasos": [
+    {
+     "q": "¿Cómo respondes en ese momento?",
+     "o": [
+      {
+       "t": "Le digo que es lo que decidió su familia y que no hay nada que hacer.",
+       "p": 0,
+       "f": "Su opinión importa y debe ser escuchada."
+      },
+      {
+       "t": "Lo escucho con calma, le agradezco que confíe en ti y le digo que llevarás su inquietud a quienes pueden revisarla.",
+       "p": 2,
+       "f": "Escuchar su opinión es parte de su autonomía progresiva."
+      },
+      {
+       "t": "Le pido al tutor que se aleje desde ahora en los recreos.",
+       "p": 1,
+       "f": "Atiende su deseo, pero cambiar los acuerdos no te corresponde."
+      }
+     ]
+    },
+    {
+     "q": "¿A quién llevas la inquietud?",
+     "o": [
+      {
+       "t": "A sus compañeros, para que dejen de reírse.",
+       "p": 1,
+       "f": "Las burlas deben abordarse, pero la inquietud sobre el tutor va al equipo."
+      },
+      {
+       "t": "A nadie: es un tema familiar.",
+       "p": 0,
+       "f": "Lo que dice puede cambiar su plan; se informa."
+      },
+      {
+       "t": "A dirección y al equipo del PAEC, para que lo conversen con la familia y con Tomás.",
+       "p": 2,
+       "f": "Los acuerdos se revisan con dirección, el equipo y la familia."
+      }
+     ]
+    },
+    {
+     "q": "También dijo que se ríen de él. ¿Qué haces con eso?",
+     "o": [
+      {
+       "t": "Registro lo que contó y lo informo al equipo de convivencia para evaluar si hay acoso.",
+       "p": 2,
+       "f": "Las burlas se reportan para activar el protocolo que corresponda."
+      },
+      {
+       "t": "Le digo que no les haga caso.",
+       "p": 0,
+       "f": "Las burlas son un riesgo para su bienestar y deben abordarse."
+      },
+      {
+       "t": "Observo los recreos unos días antes de informar.",
+       "p": 1,
+       "f": "Observar ayuda, pero el relato ya debe reportarse."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Escuchar la opinión del estudiante.",
+    "Los acuerdos se revisan con dirección, equipo y familia.",
+    "Acompañar busca más autonomía.",
+    "Reportar las burlas."
+   ],
+   "s": [
+    [
+     "l21430"
+    ],
+    [
+     "d83"
+    ],
+    [
+     "copiapo",
+     "cons. 7"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "Sismo con tutor en la sala",
+   "intro": "A las 11:20 se siente un sismo fuerte y suena la alarma de evacuación. En 3° básico está Isidora con su tutor sombra. El tutor quiere sacarla por la puerta lateral directo a su auto.",
+   "pasos": [
+    {
+     "q": "¿Qué le indicas al tutor?",
+     "o": [
+      {
+       "t": "Que la acompañe junto a su curso hacia la zona de seguridad, según el plan del colegio.",
+       "p": 2,
+       "f": "El PISE define rutas y zonas; el tutor apoya dentro de ese plan."
+      },
+      {
+       "t": "Que haga lo que estime más seguro para ella.",
+       "p": 0,
+       "f": "En una emergencia todos siguen el plan de evacuación del colegio."
+      },
+      {
+       "t": "Que la deje con la profesora y se vaya él.",
+       "p": 1,
+       "f": "La profesora sigue a cargo, pero el apoyo del tutor puede ayudar a Isidora a evacuar con calma."
+      }
+     ]
+    },
+    {
+     "q": "En la zona de seguridad, Isidora llora y se tapa los oídos por la alarma. ¿Qué haces?",
+     "o": [
+      {
+       "t": "La llevo a la sala para que esté más tranquila.",
+       "p": 0,
+       "f": "Después de un sismo no se vuelve a las salas sin autorización."
+      },
+      {
+       "t": "Le pido al tutor que la mantenga a su lado, en un lugar algo más apartado del ruido dentro de la zona, y que use sus apoyos de calma.",
+       "p": 2,
+       "f": "Se cuida su seguridad y se reducen estímulos sin salir de la zona."
+      },
+      {
+       "t": "Le digo que deje de llorar porque asusta a los demás.",
+       "p": 0,
+       "f": "Reprimir su reacción aumenta la angustia."
+      }
+     ]
+    },
+    {
+     "q": "El tutor insiste en llevársela a casa. ¿Qué haces?",
+     "o": [
+      {
+       "t": "Lo autorizo porque es un adulto conocido.",
+       "p": 0,
+       "f": "Solo retiran los adultos autorizados según el registro del colegio."
+      },
+      {
+       "t": "Le pido que firme un papel y se la lleve.",
+       "p": 1,
+       "f": "Registrar es bueno, pero primero hay que confirmar que esté autorizado."
+      },
+      {
+       "t": "Le explico que la entrega se hace al apoderado o a quien esté autorizado, según el plan, y aviso a la familia.",
+       "p": 2,
+       "f": "La entrega ordenada de estudiantes es parte del plan de emergencia."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "El tutor sigue el plan de evacuación.",
+    "Reducir estímulos sin salir de la zona.",
+    "Solo retiran adultos autorizados.",
+    "Avisar a la familia."
+   ],
+   "s": [
+    [
+     "seg_pise25"
+    ],
+    [
+     "tea_paec",
+     "p. 30-33"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "Caída en el recreo",
+   "intro": "Durante el recreo, Gaspar, de 2° básico, se cae del juego y se golpea la rodilla. Su tutor sombra lo levanta y te dice: «yo me encargo, llamo a la mamá y lo llevo a la clínica».",
+   "pasos": [
+    {
+     "q": "¿Qué respondes?",
+     "o": [
+      {
+       "t": "Le digo que sí, que lo lleve a la clínica.",
+       "p": 0,
+       "f": "El colegio debe activar su protocolo y el seguro escolar."
+      },
+      {
+       "t": "Le pido que lo lleve a enfermería y no hago nada más.",
+       "p": 1,
+       "f": "Llevarlo a enfermería ayuda, pero el accidente lo gestiona el colegio."
+      },
+      {
+       "t": "Le agradezco y le digo que el colegio activa su protocolo de accidentes: yo atiendo a Gaspar y aviso a la familia.",
+       "p": 2,
+       "f": "El cuidado de los estudiantes sigue siendo responsabilidad del colegio."
+      }
+     ]
+    },
+    {
+     "q": "La herida necesita atención. ¿Qué haces?",
+     "o": [
+      {
+       "t": "Completo la Declaración Individual de Accidente Escolar y, si hay que trasladarlo, se hace a un servicio de salud público.",
+       "p": 2,
+       "f": "Así se activa el seguro escolar."
+      },
+      {
+       "t": "Lo dejo descansar en inspectoría hasta la salida.",
+       "p": 0,
+       "f": "Si requiere atención, no se espera al final de la jornada."
+      },
+      {
+       "t": "Le pido al tutor que pague la consulta en la clínica.",
+       "p": 0,
+       "f": "El seguro escolar cubre la atención en la red pública."
+      }
+     ]
+    },
+    {
+     "q": "¿Cómo cierras?",
+     "o": [
+      {
+       "t": "No registro nada porque estaba el tutor a cargo.",
+       "p": 0,
+       "f": "Todo accidente se registra; el tutor no reemplaza al colegio."
+      },
+      {
+       "t": "Registro el accidente con la hora y los adultos presentes, incluido el tutor, e informo según el protocolo.",
+       "p": 2,
+       "f": "El registro respalda lo ocurrido y lo actuado."
+      },
+      {
+       "t": "Le pido al tutor que escriba un informe para la familia.",
+       "p": 1,
+       "f": "Su relato puede ayudar, pero el registro es del colegio."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "El colegio sigue a cargo del cuidado.",
+    "Activar protocolo de accidentes.",
+    "Seguro escolar en la red pública.",
+    "Registrar lo ocurrido."
+   ],
+   "s": [
+    [
+     "ds313"
+    ],
+    [
+     "seguro"
+    ],
+    [
+     "copiapo",
+     "cons. 7"
+    ]
+   ]
+  }
+ ]
+}

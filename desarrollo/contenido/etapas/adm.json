@@ -1,0 +1,67 @@
+{
+  "fuentes": {},
+  "etapas": {
+    "f185": 1, "f186": 1,
+    "f187": 2, "f190": 2, "f191": 2,
+    "f189": 3, "f193": 3, "f194": 3,
+    "f188": 4, "f192": 4,
+    "p188": 1, "p195": 1,
+    "p190": 2, "p192": 2, "p193": 2, "p194": 2,
+    "p189": 3,
+    "p191": 4, "p196": 4, "p197": 4,
+    "c35": 3, "c36": 4,
+    "r155": 1,
+    "r154": 2, "r156": 2,
+    "r152": 3, "r157": 3, "r159": 3, "r160": 3,
+    "r151": 4, "r153": 4, "r158": 4
+  },
+  "lecturas": [
+    {
+      "et": 1,
+      "t": "Registros escolares y datos personales",
+      "p": [
+        "Todo colegio con reconocimiento oficial debe llevar registros de información: matrícula, libro de clases, control de asistencia y salidas de estudiantes, entre otros. La Superintendencia de Educación los regula mediante la Circular aprobada por la Resolución Exenta 30 de 2021, que reemplazó las reglas antiguas sobre esos registros. Un buen registro permite fiscalizar, sostiene el debido proceso y ayuda a proteger a los estudiantes.",
+        "El libro de clases puede ser de papel o digital. El digital es opcional, pero Mineduc lo recomienda porque reduce la carga administrativa y facilita la fiscalización. Para fiscalizar, el colegio debe escoger un solo formato. El libro digital tiene los mismos contenidos mínimos que el de papel, y su software debe registrar todas las acciones, incluidas las modificaciones y eliminaciones.",
+        "Los registros están llenos de datos personales. La Ley 19.628 obliga a quienes trabajan con ellos a guardar secreto y a usarlos solo para los fines con que se recolectaron. Algunos datos, como los de salud, son sensibles y se manejan con máxima reserva.",
+        "Desde el 1 de diciembre de 2026 rige la Ley 21.719, que crea la Agencia de Protección de Datos Personales. Exige tratar los datos de niños, niñas y adolescentes atendiendo a su interés superior y a su autonomía progresiva, y pide a los establecimientos educacionales velar por el uso lícito y la protección de esa información. Para el/la inspector/a, la regla práctica es simple: registra lo necesario, guárdalo bien y compártelo solo por los canales formales."
+      ],
+      "s": [["adm_rex30"], ["adm_ede"], ["l19628"], ["l21719", "art. 16 quáter"]],
+      "preguntas": [
+        { "n": 1, "et": 1, "q": "Según la lectura, ¿qué resolución aprobó la Circular sobre registros de información?", "o": ["La Res. Ex. 432 de 2023", "La Res. Ex. 30 de 2021", "La Circular 482 de 2018", "El Decreto 67 de 2018"], "c": 1, "e": "La Circular de registros de información fue aprobada por la Res. Ex. 30 de 2021 de la Superintendencia.", "s": [["adm_rex30"]] },
+        { "n": 1, "et": 1, "q": "¿Por qué Mineduc recomienda el libro de clases digital, según la lectura?", "o": ["Porque reduce la carga administrativa y facilita la fiscalización", "Porque elimina la obligación de tomar asistencia", "Porque permite borrar anotaciones sin dejar huella", "Porque lo exige la Ley 21.719"], "c": 0, "e": "Mineduc lo recomienda para reducir la carga administrativa y facilitar la fiscalización.", "s": [["adm_ede"]] },
+        { "n": 1, "et": 1, "q": "¿Qué institución crea la Ley 21.719?", "o": ["La Superintendencia de Educación", "El Consejo Nacional de Educación", "La Defensoría de la Niñez", "La Agencia de Protección de Datos Personales"], "c": 3, "e": "La Ley 21.719 regula el tratamiento de datos personales y crea la Agencia de Protección de Datos Personales.", "s": [["l21719"]] },
+        { "n": 1, "et": 1, "q": "¿Cuál es la regla práctica para el/la inspector/a que propone la lectura?", "o": ["Guardar copia de todo en su celular personal", "Compartir los datos con quien los pida con amabilidad", "Registrar lo necesario, guardarlo bien y compartirlo solo por los canales formales", "No registrar nada para evitar problemas"], "c": 2, "e": "La lectura resume el cuidado de datos en registrar lo necesario, guardarlo bien y usar solo canales formales.", "s": [["l21719"]] }
+      ]
+    },
+    {
+      "et": 3,
+      "t": "Cuando alguien pide datos de un estudiante",
+      "p": [
+        "Un apoderado, un docente o alguien externo puede pedirte información de un estudiante: notas, anotaciones, asistencia o un dato de salud. Antes de responder, recuerda que quienes trabajan con datos personales deben guardar secreto sobre ellos y usarlos solo para los fines con que se recolectaron.",
+        "Primer paso: identifica quién pide y qué pide. Con un apoderado se habla solo de su propio hijo o hija; la información de otros estudiantes es reservada. Segundo paso: no entregues datos por canales informales, como mensajes de WhatsApp o fotos de una hoja del libro. Tercer paso: si la solicitud no te corresponde resolverla, derívala por el conducto formal al equipo directivo, que responde a nombre del establecimiento.",
+        "Desde el 1 de diciembre de 2026, la Ley 21.719 reconoce a cada titular los derechos de acceso, rectificación, supresión, oposición, portabilidad y bloqueo de sus datos. El responsable de los datos debe pronunciarse a más tardar dentro de 30 días corridos, plazo que se puede prorrogar una sola vez por otros 30. Por eso conviene derivar rápido y dejar constancia de la fecha en que llegó la solicitud.",
+        "Último paso: deja constancia. Anota quién pidió, qué pidió, la fecha y a quién derivaste. Si te presionan, mantén la calma y explica con respeto que la información de los estudiantes se maneja con reserva por ley. Así proteges al estudiante, al colegio y a ti mismo. Ante la duda, consulta siempre al equipo directivo antes de entregar cualquier dato."
+      ],
+      "s": [["l19628"], ["l21719", "arts. 4 y 11"], ["adm_crit"]],
+      "preguntas": [
+        { "n": 1, "et": 3, "q": "Según la lectura, cuando un apoderado pide información, ¿de qué estudiante puedes hablarle?", "o": ["De cualquier compañero del curso", "Solo de su propio hijo o hija", "De los estudiantes con anotaciones graves", "De quien él nombre por escrito"], "c": 1, "e": "La información de otros estudiantes es reservada; con un apoderado se habla solo de su hijo o hija.", "s": [["l19628"]] },
+        { "n": 1, "et": 3, "q": "¿Qué dice la lectura sobre enviar por WhatsApp una foto de una hoja del libro?", "o": ["Que es válido si el apoderado lo pide por escrito", "Que es válido si se tapa el nombre del docente", "Que solo lo puede hacer el profesor jefe", "Que no se entregan datos por canales informales"], "c": 3, "e": "Los datos se entregan solo por canales formales, nunca por mensajes o fotos informales.", "s": [["l19628"]] },
+        { "n": 1, "et": 3, "q": "Según la Ley 21.719, ¿en qué plazo debe pronunciarse el responsable ante una solicitud del titular?", "o": ["A más tardar en 30 días corridos, prorrogables una vez por otros 30", "En 48 horas, sin prórroga", "En un año escolar", "Cuando el director tenga tiempo"], "c": 0, "e": "La ley fija 30 días corridos, prorrogables por una sola vez hasta por 30 días más.", "s": [["l21719", "art. 11"]] },
+        { "n": 1, "et": 3, "q": "Según la lectura, ¿qué debes anotar al recibir una solicitud de datos?", "o": ["Solo el nombre del estudiante", "Tu opinión sobre el apoderado", "Quién pidió, qué pidió, la fecha y a quién derivaste", "Nada, para no dejar rastro"], "c": 2, "e": "Dejar constancia de quién, qué, cuándo y a quién se derivó permite cumplir plazos y responder bien.", "s": [["adm_crit"]] }
+      ]
+    }
+  ],
+  "preguntas": [
+    { "n": 1, "et": 1, "q": "¿Qué establecimientos deben llevar los registros que regula la Circular aprobada por la Res. Ex. 30 de 2021?", "o": ["Solo los colegios municipales", "Solo los colegios que usan libro digital", "Los establecimientos con reconocimiento oficial", "Solo los liceos técnico-profesionales"], "c": 2, "e": "La Circular regula los registros que deben mantener los establecimientos con reconocimiento oficial.", "s": [["adm_rex30"]] },
+    { "n": 1, "et": 1, "q": "La Ley 19.628, que rige el manejo de datos personales, es la ley sobre protección de:", "o": ["La vida privada", "La propiedad intelectual", "El consumidor", "Los recursos públicos"], "c": 0, "e": "La Ley 19.628 es la ley sobre protección de la vida privada, que regula los datos personales.", "s": [["l19628"]] },
+    { "n": 1, "et": 2, "q": "Según la Ley 21.719, ¿cuál de estos es un dato personal sensible?", "o": ["El curso en que está el estudiante", "La identidad de género", "El nombre del colegio", "El horario de clases"], "c": 1, "e": "La Ley 21.719 incluye entre los datos sensibles la vida sexual, la orientación sexual y la identidad de género, además de la salud y los datos biométricos.", "s": [["l21719", "art. 2 letra g"]] },
+    { "n": 1, "et": 2, "q": "Además de asistencia, evaluaciones y anotaciones de convivencia, ¿qué otro contenido mínimo debe tener el libro de clases según Mineduc?", "o": ["Las fotos de cada estudiante", "Los sueldos del personal", "Las opiniones de los apoderados", "La atención de profesionales en aula común y PIE"], "c": 3, "e": "Mineduc incluye entre los contenidos mínimos el registro de atención de profesionales en aula común y PIE.", "s": [["adm_ede"]] },
+    { "n": 1, "et": 3, "q": "Un docente nuevo no puede firmar el libro de clases digital. ¿Qué necesita para obtener su código de verificación?", "o": ["Clave Única y registrarse en el sitio de trámites de Mineduc", "Una firma escaneada", "Una autorización notarial", "La contraseña de otro docente"], "c": 0, "e": "La firma se reemplaza por un verificador de identidad que exige Clave Única y registro en el sitio de trámites de Mineduc.", "s": [["adm_ede"]] },
+    { "n": 1, "et": 3, "q": "Participas en una revisión excepcional de pertenencias. Según la Ley 21.827, ¿qué debe incluir el acta?", "o": ["Solo la firma del estudiante", "Una foto del estudiante", "Identificación del estudiante y los adultos, motivos, elementos hallados y horas de inicio y término", "La opinión de los compañeros"], "c": 2, "e": "El acta escrita y firmada identifica a los participantes, los motivos, lo hallado y las horas, y se entrega copia al estudiante y su apoderado.", "s": [["l21827", "art. 16 J LGE"]] },
+    { "n": 1, "et": 3, "q": "Recibes una denuncia por el canal confidencial del colegio. ¿Qué cuidas al registrarla y derivarla?", "o": ["Publicar el nombre del denunciante para dar transparencia", "La reserva de identidad, para evitar la revictimización", "Pedir que la repita frente al curso", "Comentarla con los apoderados del curso"], "c": 1, "e": "El canal confidencial existe para recibir denuncias con reserva de identidad y evitar la revictimización.", "s": [["l21809", "art. 16 E letra e LGE"]] },
+    { "n": 1, "et": 3, "q": "Después de un evento crítico en el colegio, ¿qué recomienda Mineduc hacer con los antecedentes?", "o": ["Borrarlos para no afectar la imagen del colegio", "Guardarlos solo en la memoria del equipo", "Enviarlos a los medios de comunicación", "Documentarlos todos para readecuar el protocolo"], "c": 3, "e": "Mineduc recomienda documentar todos los antecedentes del evento para ajustar el protocolo.", "s": [["adm_crit", "p. 27"]] },
+    { "n": 2, "et": 3, "q": "Pierdes un pendrive con fichas de salud de estudiantes. ¿Qué haces primero?", "o": ["Avisas de inmediato al equipo directivo, porque el responsable debe evaluar el reporte a la Agencia de Protección de Datos", "No dices nada si nadie lo nota", "Avisas solo a los apoderados que conoces", "Publicas un aviso en las redes del colegio con los nombres"], "c": 0, "e": "La Ley 21.719 obliga al responsable a reportar sin dilaciones indebidas ciertas vulneraciones de seguridad, por eso hay que avisar de inmediato.", "s": [["l21719", "art. 14 sexies"]] },
+    { "n": 2, "et": 4, "q": "Ante una vulneración de seguridad de datos, ¿cuándo exige la Ley 21.719 comunicarla también a los titulares afectados?", "o": ["Nunca, basta con avisar a la Agencia", "Solo si lo pide un tribunal", "Cuando afecta datos sensibles, datos de menores de 14 años o datos económicos", "Solo si los datos estaban en papel"], "c": 2, "e": "La ley exige comunicar también a los titulares cuando se afectan datos sensibles, de menores de 14 años o económicos.", "s": [["l21719", "art. 14 sexies"]] },
+    { "n": 2, "et": 4, "q": "Un estudiante egresa y deja el colegio. Según la Ley 21.719, ¿qué pasa con el deber de secreto del establecimiento sobre sus datos personales?", "o": ["Termina el día en que el estudiante egresa", "Dura solo seis meses", "Se extingue si los datos eran de estudiantes", "Subsiste aun después de terminada la relación"], "c": 3, "e": "El deber de secreto subsiste aun después de concluida la relación con el titular.", "s": [["l21719", "art. 14 bis"]] }
+  ]
+}

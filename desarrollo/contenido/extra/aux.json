@@ -1,0 +1,586 @@
+{
+ "fichas": [
+  {
+   "et": 2,
+   "t": "SAPU, SAR o urgencia hospitalaria",
+   "r": "SAPU: urgencias leves o moderadas, como fiebre, vómitos o heridas menores. SAR: urgencias no vitales más complejas, como esguinces o sospecha de fractura. Urgencia hospitalaria: casos graves o vitales, las 24 horas.",
+   "s": [
+    [
+     "aux_saludresp"
+    ]
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Sangrado de nariz",
+   "r": "Sienta al estudiante, inclina su cabeza hacia adelante y presiona la nariz unos 5 minutos. Si no se detiene o la nariz parece fracturada, necesita urgencia. Si le pasa seguido, se sugiere a la familia consultar en su centro de salud.",
+   "s": [
+    [
+     "aux_chcc_pa"
+    ]
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Fatiga o desmayo",
+   "r": "Recuéstalo con los pies ligeramente elevados, pide ayuda y busca un lugar ventilado. Si no responde, llama al 131. Aunque se recupere, avisa a la familia y deja registro.",
+   "s": [
+    [
+     "aux_cruzroja",
+     "p. 43"
+    ]
+   ]
+  },
+  {
+   "et": 4,
+   "t": "Sospecha de intoxicación",
+   "r": "Si tragó algo tóxico, no provoques el vómito, guarda el envase o una muestra y consigue atención de urgencia. Si lo inhaló, sácalo a un ambiente limpio. Revisa si respira y si responde.",
+   "s": [
+    [
+     "aux_chcc_pa"
+    ],
+    [
+     "aux_cruzroja",
+     "p. 27"
+    ]
+   ]
+  },
+  {
+   "et": 4,
+   "t": "Mordeduras",
+   "r": "Lava la zona con agua y cúbrela. Si la piel se rompió, el estudiante debe ser visto en un centro de salud, porque puede necesitar vacunas. Si el animal es identificable, avisa para que lo observen.",
+   "s": [
+    [
+     "aux_cruzroja",
+     "p. 29"
+    ],
+    [
+     "aux_chcc_pa"
+    ]
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Según Salud Responde, ¿qué tipo de casos atiende el SAPU?",
+   "o": [
+    "Solo infartos y accidentes graves",
+    "Urgencias leves o moderadas, como fiebre, vómitos o heridas menores",
+    "Solo controles médicos con hora",
+    "Solo casos derivados por el colegio"
+   ],
+   "c": 1,
+   "e": "El SAPU atiende urgencias leves o moderadas en horario extendido.",
+   "s": [
+    [
+     "aux_saludresp"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Un estudiante se torció el tobillo y se sospecha fractura, pero está consciente y estable. Según Salud Responde, ¿qué servicio corresponde?",
+   "o": [
+    "El SAR",
+    "La farmacia más cercana",
+    "Solo el médico de familia, otro día",
+    "Esperar a fin de mes al control del CESFAM"
+   ],
+   "c": 0,
+   "e": "El SAR atiende urgencias no vitales más complejas, como esguinces o sospecha de fractura.",
+   "s": [
+    [
+     "aux_saludresp"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "A un estudiante de 4° básico le sangra la nariz después de estornudar. ¿Qué haces?",
+   "o": [
+    "Lo acuestas boca arriba",
+    "Le inclinas la cabeza hacia atrás",
+    "Lo sientas, inclinas su cabeza hacia adelante y presionas la nariz unos 5 minutos",
+    "Le pones un algodón muy adentro de la nariz"
+   ],
+   "c": 2,
+   "e": "Chile Crece Contigo indica sentar, inclinar hacia adelante y presionar unos 5 minutos.",
+   "s": [
+    [
+     "aux_chcc_pa"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Un estudiante se golpeó fuerte la cabeza en el recreo y volvió a clases. Una hora después, ¿qué señal indica llevarlo a urgencia de inmediato?",
+   "o": [
+    "Tiene hambre",
+    "Está muy somnoliento o sus pupilas se ven desiguales",
+    "Pide ir al baño",
+    "Le duele un poco al tocar el chichón"
+   ],
+   "c": 1,
+   "e": "Somnolencia excesiva, vómitos, debilidad, convulsiones o pupilas desiguales son señales de alarma tras un golpe en la cabeza.",
+   "s": [
+    [
+     "aux_chcc_pa"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Un perro entra al patio y muerde a un estudiante en la pierna. La piel está rota. ¿Qué corresponde?",
+   "o": [
+    "Ponerle crema antibiótica y devolverlo a clases",
+    "Esperar a ver si se infecta",
+    "Pedirle que no le cuente a nadie para no asustar",
+    "Lavar con agua, cubrir, avisar a la familia y derivar a un centro de salud por posibles vacunas"
+   ],
+   "c": 3,
+   "e": "Una mordedura que rompe la piel debe evaluarse en un centro de salud.",
+   "s": [
+    [
+     "aux_cruzroja",
+     "p. 29"
+    ],
+    [
+     "aux_chcc_pa"
+    ]
+   ]
+  }
+ ],
+ "casos": [
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "Un trago de la botella equivocada",
+   "intro": "En el recreo, un estudiante de 2° básico bebe de una botella sin etiqueta que quedó en el carro de aseo. Llega a inspectoría tosiendo y dice que «sabía feo».",
+   "pasos": [
+    {
+     "q": "¿Qué haces primero?",
+     "o": [
+      {
+       "t": "Le doy leche para que se le pase.",
+       "p": 0,
+       "f": "No se da comida ni bebida sin indicación profesional."
+      },
+      {
+       "t": "Le meto los dedos en la boca para que vomite.",
+       "p": 0,
+       "f": "No se provoca el vómito."
+      },
+      {
+       "t": "Lo dejo acompañado por un adulto, reviso si responde y respira bien, y pido que traigan la botella.",
+       "p": 2,
+       "f": "Se observa su estado y se guarda el envase para informar al personal de salud."
+      }
+     ]
+    },
+    {
+     "q": "Está consciente, pero le arde la garganta. ¿Cómo sigues?",
+     "o": [
+      {
+       "t": "Gestiono atención de urgencia: llamo al 131 o lo trasladan según protocolo, con la botella, y aviso a la familia.",
+       "p": 2,
+       "f": "Ante una posible intoxicación se consigue atención de urgencia y se lleva el envase."
+      },
+      {
+       "t": "Espero media hora a ver si se le pasa.",
+       "p": 0,
+       "f": "Una posible intoxicación no se observa sin ayuda profesional."
+      },
+      {
+       "t": "Llamo a la familia para que decida si lo lleva.",
+       "p": 1,
+       "f": "Avisar es necesario, pero no reemplaza conseguir atención de urgencia."
+      }
+     ]
+    },
+    {
+     "q": "El estudiante ya está siendo atendido. ¿Qué falta?",
+     "o": [
+      {
+       "t": "Nada, el tema lo ve salud.",
+       "p": 0,
+       "f": "El colegio aún debe activar el protocolo y corregir el riesgo."
+      },
+      {
+       "t": "Activo el protocolo de accidente escolar y aviso que el carro con productos sin etiqueta quedó al alcance de los estudiantes.",
+       "p": 2,
+       "f": "Se activa el seguro y se corrige el riesgo para que no se repita."
+      },
+      {
+       "t": "Anoto al estudiante por tomar algo que no era suyo.",
+       "p": 0,
+       "f": "No corresponde sancionar a un niño accidentado."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "No provocar el vómito ni dar líquidos.",
+    "Guardar el envase.",
+    "Atención de urgencia y aviso a la familia.",
+    "Protocolo de accidente y corrección del riesgo."
+   ],
+   "s": [
+    [
+     "aux_chcc_pa"
+    ],
+    [
+     "aux_cruzroja",
+     "p. 26 y 27"
+    ],
+    [
+     "ds313",
+     "art. 11"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "Un pelotazo en la cara",
+   "intro": "En educación física, un estudiante de 6° básico recibe un pelotazo en la cara. Le sangra la nariz y está asustado.",
+   "pasos": [
+    {
+     "q": "¿Qué haces primero?",
+     "o": [
+      {
+       "t": "Le inclino la cabeza hacia atrás para que no gotee.",
+       "p": 0,
+       "f": "Inclinar hacia atrás no es lo indicado: la cabeza va hacia adelante."
+      },
+      {
+       "t": "Lo siento, le inclino la cabeza hacia adelante y presiono la nariz unos 5 minutos, con guantes.",
+       "p": 2,
+       "f": "Es el manejo que indica Chile Crece Contigo."
+      },
+      {
+       "t": "Lo mando solo al baño a lavarse.",
+       "p": 0,
+       "f": "Un estudiante lesionado no queda solo."
+      }
+     ]
+    },
+    {
+     "q": "Pasaron 10 minutos, sigue sangrando y la nariz se ve desviada. ¿Qué haces?",
+     "o": [
+      {
+       "t": "Sigo presionando hasta el final de la clase.",
+       "p": 1,
+       "f": "Presionar ayuda, pero si no para o parece fractura necesita urgencia."
+      },
+      {
+       "t": "Lo devuelvo a clases con un papel en la nariz.",
+       "p": 0,
+       "f": "Con sospecha de fractura y sangrado que no para, va a urgencia."
+      },
+      {
+       "t": "Informo a dirección para gestionar la atención de urgencia, aviso a la familia y se completa la declaración de accidente escolar.",
+       "p": 2,
+       "f": "Si no se detiene o la nariz parece fracturada, va a urgencia con el seguro escolar."
+      }
+     ]
+    },
+    {
+     "q": "La familia tardará una hora en llegar. ¿Qué haces?",
+     "o": [
+      {
+       "t": "Lo acompaña un adulto del colegio en el traslado según el protocolo, y la familia se reúne con él en el centro de salud.",
+       "p": 2,
+       "f": "El estudiante lesionado no viaja solo ni espera sin atención."
+      },
+      {
+       "t": "Le pido que tome locomoción y vaya solo al SAR.",
+       "p": 0,
+       "f": "Un estudiante lesionado nunca se envía solo."
+      },
+      {
+       "t": "Esperamos en inspectoría a que llegue la familia, aunque siga sangrando.",
+       "p": 1,
+       "f": "Esperar retrasa una atención que ya se ve necesaria."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Sentado, cabeza adelante, presionar unos 5 minutos.",
+    "Si no para o parece fracturada: urgencia.",
+    "Declaración de accidente escolar.",
+    "Nunca enviarlo solo."
+   ],
+   "s": [
+    [
+     "aux_chcc_pa"
+    ],
+    [
+     "ds313",
+     "art. 11"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "Mareo en el acto cívico",
+   "intro": "Es un lunes caluroso y el acto es en el patio, al sol. Una estudiante de 1° medio se pone pálida y se desvanece, pero responde cuando le hablas.",
+   "pasos": [
+    {
+     "q": "¿Qué haces primero?",
+     "o": [
+      {
+       "t": "La siento en una silla en el mismo lugar.",
+       "p": 1,
+       "f": "Ayuda, pero lo indicado es recostarla con los pies elevados en un lugar fresco."
+      },
+      {
+       "t": "La llevo a la sombra, la recuesto con los pies ligeramente elevados y pido que alguien se quede conmigo.",
+       "p": 2,
+       "f": "Así lo indica la guía ante fatiga o desmayo."
+      },
+      {
+       "t": "Le pido que se ponga de pie y respire hondo.",
+       "p": 0,
+       "f": "Ponerla de pie puede hacer que se desvanezca de nuevo."
+      }
+     ]
+    },
+    {
+     "q": "Se recupera y quiere volver a la fila. ¿Qué haces?",
+     "o": [
+      {
+       "t": "La dejo volver para no interrumpir el acto.",
+       "p": 0,
+       "f": "Debe seguir en observación."
+      },
+      {
+       "t": "La mando sola a su sala.",
+       "p": 0,
+       "f": "No se deja sola a una estudiante que se desvaneció."
+      },
+      {
+       "t": "La llevo a inspectoría con un adulto, la observo y aviso a la familia. Si vuelve a perder la respuesta, llamo al 131.",
+       "p": 2,
+       "f": "Se observa, se avisa y se activa la ayuda si empeora."
+      }
+     ]
+    },
+    {
+     "q": "Otros estudiantes también se ven acalorados. ¿Qué propones?",
+     "o": [
+      {
+       "t": "Que el acto continúe igual: es solo una vez a la semana.",
+       "p": 0,
+       "f": "Repetir el riesgo expone a más estudiantes."
+      },
+      {
+       "t": "Que se acorte el acto o se haga en un lugar con sombra, se permita tomar agua y se registre lo ocurrido.",
+       "p": 2,
+       "f": "Con calor se necesita más líquido, y el registro permite corregir el riesgo."
+      },
+      {
+       "t": "Que cada uno pida permiso si se siente mal.",
+       "p": 1,
+       "f": "Ayuda, pero no reduce la exposición de todos al sol."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Recostar con pies elevados en un lugar ventilado.",
+    "Observar, no dejar sola y avisar a la familia.",
+    "Si no responde: 131.",
+    "Prevenir la exposición al calor."
+   ],
+   "s": [
+    [
+     "aux_cruzroja",
+     "p. 43"
+    ],
+    [
+     "aux_chcc_pa"
+    ],
+    [
+     "aux_saludresp"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "titulo": "Corriente en el taller",
+   "intro": "En el taller de tecnología, un estudiante de 8° básico toca un alargador dañado y cae al suelo junto al cable. El piso está mojado por un vaso volcado.",
+   "pasos": [
+    {
+     "q": "¿Qué haces primero?",
+     "o": [
+      {
+       "t": "Lo tomo de los brazos y lo alejo del cable.",
+       "p": 0,
+       "f": "Si no se ha cortado la corriente, tocarlo directamente es peligroso."
+      },
+      {
+       "t": "Corto la corriente desde el interruptor o tablero y reviso que no pisaré agua antes de acercarme.",
+       "p": 2,
+       "f": "Primero la escena segura: cortar la corriente y verificar que la superficie no esté mojada."
+      },
+      {
+       "t": "Le tiro agua para despertarlo.",
+       "p": 0,
+       "f": "El agua aumenta el riesgo eléctrico."
+      }
+     ]
+    },
+    {
+     "q": "Ya sin corriente, el estudiante responde pero tiene una quemadura en la mano. ¿Qué haces?",
+     "o": [
+      {
+       "t": "Le pongo hielo y una crema.",
+       "p": 0,
+       "f": "No se usan cremas ni hielo en quemaduras."
+      },
+      {
+       "t": "Lo envío a la sala a descansar.",
+       "p": 0,
+       "f": "Una quemadura eléctrica requiere evaluación urgente."
+      },
+      {
+       "t": "Pido que llamen al 131 o gestionen urgencia, lo mantengo acompañado y abrigado, y aviso a dirección y a la familia.",
+       "p": 2,
+       "f": "Una quemadura eléctrica se atiende en un servicio de urgencia."
+      }
+     ]
+    },
+    {
+     "q": "Llega la atención de salud. ¿Qué falta?",
+     "o": [
+      {
+       "t": "Activar el protocolo de accidente escolar, retirar el alargador de uso e informar el riesgo para su revisión.",
+       "p": 2,
+       "f": "Se activa el seguro y se corrige el riesgo eléctrico."
+      },
+      {
+       "t": "Guardar el alargador por si alguien lo necesita.",
+       "p": 0,
+       "f": "Un alargador dañado no se vuelve a usar."
+      },
+      {
+       "t": "Pedir al docente que no lo informe para evitar problemas.",
+       "p": 0,
+       "f": "Ocultar el accidente impide activar el seguro y corregir el riesgo."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Cortar la corriente antes de tocar.",
+    "No acercarse con piso mojado.",
+    "Quemadura eléctrica: urgencia.",
+    "Protocolo de accidente y corrección del riesgo."
+   ],
+   "s": [
+    [
+     "aux_chcc_pa"
+    ],
+    [
+     "seg_listas",
+     "sección 2"
+    ],
+    [
+     "ds313",
+     "art. 11"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "titulo": "El golpe que parecía menor",
+   "intro": "En el recreo, un estudiante de 3° básico se golpea la cabeza contra un arco. Llora un rato y vuelve a clases. Una hora después, la profesora avisa que está muy somnoliento y vomitó.",
+   "pasos": [
+    {
+     "q": "¿Qué haces?",
+     "o": [
+      {
+       "t": "Lo dejo dormir en inspectoría hasta la salida.",
+       "p": 0,
+       "f": "La somnolencia y el vómito tras un golpe son señales de alarma."
+      },
+      {
+       "t": "Llamo al 131 o gestiono la atención de urgencia, y aviso a dirección y a la familia.",
+       "p": 2,
+       "f": "Todo niño con golpe fuerte en la cabeza y señales de alarma va a urgencia."
+      },
+      {
+       "t": "Llamo a la familia para que lo lleve cuando pueda.",
+       "p": 1,
+       "f": "Avisar es necesario, pero con señales de alarma la atención no puede esperar."
+      }
+     ]
+    },
+    {
+     "q": "Mientras llega la ayuda, ¿qué haces?",
+     "o": [
+      {
+       "t": "Lo dejo solo un momento para buscar su ficha.",
+       "p": 0,
+       "f": "No se deja solo a un estudiante con señales de alarma."
+      },
+      {
+       "t": "Le doy un analgésico para el dolor de cabeza.",
+       "p": 0,
+       "f": "En primeros auxilios no se dan medicamentos."
+      },
+      {
+       "t": "Me quedo a su lado, no lo muevo innecesariamente, observo si responde y si vuelve a vomitar, y no le doy comida.",
+       "p": 2,
+       "f": "Se observa y se informa al personal de salud."
+      }
+     ]
+    },
+    {
+     "q": "El caso se resolvió. ¿Qué mejora propones?",
+     "o": [
+      {
+       "t": "Ninguna, fue mala suerte.",
+       "p": 0,
+       "f": "El caso muestra una falla en el aviso inicial."
+      },
+      {
+       "t": "Que todo golpe en la cabeza se registre, se avise a la familia y se observe al estudiante, aunque parezca leve.",
+       "p": 2,
+       "f": "Así se detectan a tiempo las señales de alarma."
+      },
+      {
+       "t": "Prohibir jugar a la pelota en el recreo.",
+       "p": 1,
+       "f": "Puede reducir riesgos, pero no resuelve el seguimiento de los golpes."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Somnolencia, vómitos o pupilas desiguales: urgencia.",
+    "No dejarlo solo ni darle medicamentos.",
+    "Avisar a la familia.",
+    "Registrar y observar todo golpe en la cabeza."
+   ],
+   "s": [
+    [
+     "aux_chcc_pa"
+    ],
+    [
+     "aux_saludresp"
+    ]
+   ]
+  }
+ ]
+}

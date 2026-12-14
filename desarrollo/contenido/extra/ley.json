@@ -1,0 +1,103 @@
+{
+ "fichas": [
+  {"et": 2, "t": "Lo que no impide estudiar", "r": "Según la LGE, el embarazo, la maternidad y la paternidad no impiden ingresar ni permanecer en el colegio, que debe dar facilidades. El cambio de estado civil de los padres tampoco. Y el no pago de compromisos no sirve para sancionar al estudiante ni retener sus documentos.", "s": [["lge", "art. 11"]]},
+  {"et": 2, "t": "Qué afecta gravemente la convivencia", "r": "La Ley de Subvenciones considera así los actos que causan daño a la integridad física o psíquica de la comunidad, como agresiones sexuales, agresiones físicas con lesiones, porte de armas o artefactos incendiarios, y actos contra la infraestructura esencial del colegio.", "s": [["dfl2_98", "art. 6 letra d"], ["l21128"]]},
+  {"et": 3, "t": "Antes de expulsar, advertir", "r": "Antes de iniciar una expulsión o cancelación, el director debe advertir a los padres o apoderados y aplicar las medidas formativas y de apoyo del reglamento. No se exige esa advertencia si la conducta atenta directamente contra la integridad física o psicológica de alguien.", "s": [["dfl2_98", "art. 6 letra d"]]},
+  {"et": 4, "t": "Comisión, director y reconsideración", "r": "La expulsión requiere un informe previo de una comisión: profesor jefe, coordinador/a de convivencia y un integrante del equipo técnico-pedagógico. Decide solo el director, fundando si se aparta del informe. La reconsideración se pide en 15 días, con consulta escrita al Consejo de Profesores.", "s": [["dfl2_98", "art. 6 letra d"], ["l21809", "art. 2"]]},
+  {"et": 4, "t": "Repitencia y matrícula", "r": "La LGE dice que el rendimiento no impide renovar la matrícula. Un estudiante puede repetir curso en el mismo colegio al menos una vez en básica y una vez en media, sin que por eso se le cancele o no renueve la matrícula.", "s": [["lge", "art. 11"]]}
+ ],
+ "preguntas": [
+  {"n": 1, "et": 2, "q": "Una estudiante de 2° medio cuenta que está embarazada y teme que la «saquen del liceo». Según la LGE, ¿qué corresponde?", "o": ["Cambiarla a jornada vespertina", "Darle matrícula condicional", "Pedirle que congele el año", "Que siga en el liceo, que debe darle facilidades académicas y administrativas"], "c": 3, "e": "El art. 11 de la LGE asegura su ingreso y permanencia, con facilidades del establecimiento.", "s": [["lge", "art. 11"]]},
+  {"n": 1, "et": 2, "q": "¿Cuál de estos hechos menciona la Ley de Subvenciones como acto que afecta gravemente la convivencia escolar?", "o": ["Llegar atrasado tres veces en un mes", "Portar armas o artefactos incendiarios", "Usar el celular en clases", "No traer el uniforme"], "c": 1, "e": "La ley nombra, entre otros, agresiones con lesiones, agresiones sexuales, porte de armas o artefactos incendiarios.", "s": [["dfl2_98", "art. 6 letra d"]]},
+  {"n": 1, "et": 3, "q": "Un apoderado debe mensualidades y pide el certificado de notas de su hijo para cambiarlo de colegio. Le dicen que «primero pague». ¿Qué indica la LGE?", "o": ["Que no se puede retener la documentación académica por el no pago", "Que el colegio puede retenerlo hasta fin de año", "Que basta con que firme un pagaré", "Que solo el sostenedor puede decidir"], "c": 0, "e": "El art. 11 prohíbe usar el no pago para sancionar o retener documentos del estudiante.", "s": [["lge", "art. 11"]]},
+  {"n": 2, "et": 3, "q": "Un estudiante es notificado de una medida disciplinaria tras un procedimiento por un acto que afecta gravemente la convivencia (Aula Segura). ¿En qué plazo puede pedir reconsideración?", "o": ["Treinta días hábiles", "Un día", "Cinco días desde la notificación", "No hay reconsideración"], "c": 2, "e": "La Ley de Subvenciones, modificada por Aula Segura, da cinco días desde la notificación.", "s": [["dfl2_98", "art. 6 letra d"], ["l21128"]]},
+  {"n": 2, "et": 4, "q": "La comisión recomendó una medida distinta de la expulsión, pero el director decide expulsar. ¿Qué exige la ley?", "o": ["Que el Consejo Escolar vote la medida", "Nada: el informe no lo obliga a fundar", "Que la Superintendencia lo apruebe antes", "Que fundamente detalladamente su decisión"], "c": 3, "e": "Solo el director decide, pero si se aparta del informe debe fundarlo en detalle.", "s": [["dfl2_98", "art. 6 letra d"], ["l21809", "art. 2"]]}
+ ],
+ "casos": [
+  {"n": 1, "et": 3, "titulo": "La deuda y el informe de notas", "intro": "Marzo, colegio particular subvencionado con financiamiento compartido. Una apoderada de 6° básico debe varias cuotas. Desde administración te piden que no entregues el informe de notas a su hijo y que «no lo dejes salir a la salida pedagógica» del jueves.",
+   "pasos": [
+    {"q": "¿Qué haces con el informe de notas?", "o": [
+     {"t": "Lo entrego igual, sin comentar nada.", "p": 1, "f": "Cumples la ley, pero conviene aclarar el criterio con administración."},
+     {"t": "Lo guardo hasta que la apoderada pague.", "p": 0, "f": "La LGE prohíbe retener documentos por el no pago."},
+     {"t": "Explico a administración que la LGE no permite retener documentación académica por el no pago, y lo entrego.", "p": 2, "f": "Aplicas la ley y la explicas."}]},
+    {"q": "¿Y la salida pedagógica?", "o": [
+     {"t": "Lo dejo en el colegio el jueves, como pidió administración.", "p": 0, "f": "Excluirlo por la deuda es sancionarlo por el no pago."},
+     {"t": "Señalo que el no pago no puede usarse para sancionar al estudiante durante el año, y lo informo a la dirección.", "p": 2, "f": "El niño no paga las consecuencias de la deuda."},
+     {"t": "Le pregunto al niño si su mamá va a pagar.", "p": 0, "f": "Involucrar al estudiante en la deuda lo expone y lo presiona."}]},
+    {"q": "La apoderada llega molesta a inspectoría. ¿Cómo la orientas?", "o": [
+     {"t": "La escucho y la oriento al conducto formal para su deuda; si siente vulnerados sus derechos, le indico que puede reclamar ante la Superintendencia.", "p": 2, "f": "Orientación clara, sin tomar decisiones que no te corresponden."},
+     {"t": "Le digo que no es tema de inspectoría.", "p": 1, "f": "No resuelves la deuda, pero sí puedes orientarla."},
+     {"t": "Le comento qué otros apoderados también deben.", "p": 0, "f": "Revelas datos de otras familias."}]}
+   ],
+   "claves": ["No se retienen documentos por deudas.", "El no pago no sanciona al estudiante.", "Orientar al conducto formal.", "Reclamo posible ante la Superintendencia."],
+   "s": [["lge", "art. 11"]]},
+  {"n": 1, "et": 3, "titulo": "Controles prenatales", "intro": "Una estudiante de 3° medio con cinco meses de embarazo debe salir una mañana al mes a control. Un profesor comenta en inspectoría que «sería mejor que se cambie a un vespertino».",
+   "pasos": [
+    {"q": "¿Qué respondes al comentario?", "o": [
+     {"t": "Que es su decisión y que tú no opinas.", "p": 1, "f": "Evitas la discusión, pero dejas pasar una idea contraria a la ley."},
+     {"t": "Que el embarazo no impide permanecer en el liceo y que la ley obliga a dar facilidades.", "p": 2, "f": "Aplicas el art. 11 de la LGE."},
+     {"t": "Que tiene razón, para que la estudiante no pierda clases.", "p": 0, "f": "Sugerir que se vaya es contrario a su derecho a permanecer."}]},
+    {"q": "El día del control, su madre llega a retirarla a las 9:00. ¿Cómo procedes?", "o": [
+     {"t": "Hago el retiro según el reglamento: verifico identidad y registro hora y motivo.", "p": 2, "f": "Es un retiro normal con registro."},
+     {"t": "Le pido el carnet de control prenatal para fotocopiarlo y archivarlo.", "p": 0, "f": "No se piden datos de salud más allá de lo necesario."},
+     {"t": "Comento con la madre lo que dijo el profesor.", "p": 0, "f": "No corresponde y genera conflicto innecesario."}]},
+    {"q": "¿Qué más haces?", "o": [
+     {"t": "Nada: el retiro está registrado.", "p": 1, "f": "El registro está, pero el caso necesita apoyo institucional."},
+     {"t": "Aviso al curso que la compañera saldrá seguido.", "p": 0, "f": "Expones una situación personal."},
+     {"t": "Informo al equipo que corresponda para que se acuerden las facilidades académicas y administrativas.", "p": 2, "f": "Las facilidades las organiza el colegio por el conducto formal."}]}
+   ],
+   "claves": ["El embarazo no impide permanecer.", "El colegio debe dar facilidades.", "Retiro con registro según reglamento.", "Reserva de su situación."],
+   "s": [["lge", "art. 11"], ["c482"]]},
+  {"n": 2, "et": 4, "titulo": "Agresión con lesiones en 4° medio", "intro": "Un estudiante de 4° medio golpeó a un compañero en el camarín y le fracturó la nariz. Al día siguiente, el apoderado del agredido llega a inspectoría exigiendo que «lo expulsen hoy mismo».",
+   "pasos": [
+    {"q": "¿Cómo explicas el tipo de hecho?", "o": [
+     {"t": "Que es una falta leve si fue la primera vez.", "p": 0, "f": "Una agresión física con lesiones es un acto que afecta gravemente la convivencia."},
+     {"t": "Que la ley considera las agresiones físicas con lesiones como actos que afectan gravemente la convivencia.", "p": 2, "f": "Así lo define la Ley de Subvenciones."},
+     {"t": "Que hay que esperar el informe médico para saber si fue grave.", "p": 1, "f": "El informe sirve, pero la ley ya considera grave una agresión con lesiones."}]},
+    {"q": "Insiste en que expulsen hoy. ¿Qué le explicas?", "o": [
+     {"t": "Que lo expulsarás tú mismo por la gravedad.", "p": 0, "f": "Solo el director puede decidir una expulsión."},
+     {"t": "Que se aplicará apenas el apoderado agresor firme.", "p": 0, "f": "No depende de una firma, sino de un procedimiento justo."},
+     {"t": "Que toda medida sigue un procedimiento previo, racional y justo, con descargos, informe de una comisión y decisión del director.", "p": 2, "f": "Así se protege el debido proceso de ambos estudiantes."}]},
+    {"q": "Semanas después se expulsa al agresor. Su apoderada pregunta cómo reclamar. ¿Qué le dices?", "o": [
+     {"t": "Que puede pedir reconsideración al director dentro del plazo que fija la ley y que se le informó en la notificación.", "p": 2, "f": "La reconsideración es parte del debido proceso."},
+     {"t": "Que ya no hay nada que hacer.", "p": 0, "f": "Siempre existe la reconsideración."},
+     {"t": "Que hable con el profesor jefe para que cambie la decisión.", "p": 1, "f": "Es un actor, pero el conducto es la reconsideración ante el director."}]}
+   ],
+   "claves": ["Agresión con lesiones afecta gravemente la convivencia.", "Debido proceso incluso en lo grave.", "Comisión informa, director decide.", "Reconsideración ante el director."],
+   "s": [["dfl2_98", "art. 6 letra d"], ["l21128"], ["l21809", "art. 16 E letra i LGE"]]},
+  {"n": 2, "et": 4, "titulo": "Repetir y renovar matrícula", "intro": "Diciembre. La abuela y apoderada de un estudiante de 3° básico llega llorando: su nieto repitió y en secretaría le dijeron que «no hay matrícula para repitentes». Es la primera vez que repite.",
+   "pasos": [
+    {"q": "¿Qué haces primero?", "o": [
+     {"t": "La recibo en un lugar tranquilo y escucho lo que le dijeron.", "p": 2, "f": "Acoger primero permite entender la situación."},
+     {"t": "Le digo que busque otro colegio, por si acaso.", "p": 0, "f": "Empujar a la familia a irse no corresponde."},
+     {"t": "La mando de vuelta a secretaría.", "p": 1, "f": "Es un conducto, pero ya le dieron una información errada."}]},
+    {"q": "¿Qué información es correcta?", "o": [
+     {"t": "Que el colegio decide libremente si renueva la matrícula.", "p": 0, "f": "La LGE limita esa decisión."},
+     {"t": "Que el rendimiento no impide renovar la matrícula y que puede repetir al menos una vez en básica en el mismo colegio.", "p": 2, "f": "Así lo dice el art. 11 de la LGE."},
+     {"t": "Que solo puede quedarse si mejora sus notas en marzo.", "p": 0, "f": "No existe esa condición en la ley."}]},
+    {"q": "¿Cómo cierras?", "o": [
+     {"t": "Le prometo que su nieto queda matriculado.", "p": 1, "f": "Tienes razón en la ley, pero la matrícula la formaliza el colegio."},
+     {"t": "Informo a la dirección lo que le dijeron, registro la atención y le indico que, si no se resuelve, puede reclamar ante la Superintendencia.", "p": 2, "f": "Derivas, registras y orientas."},
+     {"t": "No registro nada para no perjudicar a secretaría.", "p": 0, "f": "El registro protege a la familia y al colegio."}]}
+   ],
+   "claves": ["El rendimiento no impide renovar matrícula.", "Al menos una repitencia en básica y otra en media.", "Informar a dirección.", "Orientar sobre la Superintendencia."],
+   "s": [["lge", "art. 11"]]},
+  {"n": 2, "et": 3, "titulo": "«Un colegio especial le haría mejor»", "intro": "Un profesor te pide que llames a la madre de un estudiante de 5° básico con dificultades de aprendizaje para sugerirle que lo cambie a «un colegio especial, porque aquí le va mal».",
+   "pasos": [
+    {"q": "¿Qué haces con el encargo?", "o": [
+     {"t": "Lo hago, pero con mucho tacto.", "p": 0, "f": "Igual es una presión para que la familia se vaya."},
+     {"t": "No hago la llamada y explico que la ley prohíbe presionar a las familias para que cambien de colegio por esas dificultades.", "p": 2, "f": "La Ley de Subvenciones prohíbe esa presión, directa o indirecta."},
+     {"t": "Le digo al profesor que la llame él.", "p": 0, "f": "La presión sigue siendo ilegal, la haga quien la haga."}]},
+    {"q": "Días después, la madre te pregunta si pueden cancelarle la matrícula por sus notas. ¿Qué respondes?", "o": [
+     {"t": "Que depende del consejo de profesores.", "p": 0, "f": "No hay consejo que pueda decidir eso."},
+     {"t": "Que no lo sabes.", "p": 1, "f": "Es honesto, pero la respuesta legal es clara."},
+     {"t": "Que la ley prohíbe expulsar o cancelar la matrícula por rendimiento o necesidades educativas especiales.", "p": 2, "f": "Respuesta correcta y tranquilizadora."}]},
+    {"q": "¿Qué más corresponde?", "o": [
+     {"t": "Informo a la dirección lo ocurrido con el encargo del profesor y registro la atención a la madre.", "p": 2, "f": "Un posible incumplimiento se reporta por el canal formal."},
+     {"t": "Lo comento en la sala de profesores.", "p": 0, "f": "No es un canal formal y expone a las personas."},
+     {"t": "No hago nada más.", "p": 0, "f": "Dejar pasar una presión ilegal puede repetirse."}]}
+   ],
+   "claves": ["Prohibido presionar a la familia para que se cambie.", "No se expulsa por rendimiento ni NEE.", "Reportar a dirección.", "Registrar la atención."],
+   "s": [["dfl2_98", "art. 6 letra d"], ["l20845"]]}
+ ]
+}

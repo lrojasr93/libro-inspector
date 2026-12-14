@@ -1,0 +1,66 @@
+{
+  "fuentes": {},
+  "etapas": {
+    "f6": 1, "f23": 1,
+    "f17": 2, "f127": 2, "f128": 2, "f129": 2, "f131": 2, "f133": 2,
+    "f132": 3, "f135": 3,
+    "f130": 4, "f134": 4,
+    "p4": 1, "p141": 1,
+    "p14": 2, "p133": 2, "p134": 2, "p135": 2, "p138": 2,
+    "p137": 3, "p140": 3,
+    "p18": 4, "p136": 4, "p139": 4,
+    "c3": 3, "c26": 4,
+    "r91": 2, "r92": 2, "r97": 2,
+    "r94": 3, "r99": 3, "r100": 3,
+    "r93": 4, "r95": 4, "r96": 4, "r98": 4
+  },
+  "lecturas": [
+    {
+      "et": 1,
+      "t": "Por qué se previene la violencia en la escuela",
+      "p": [
+        "La Política Nacional de Convivencia Educativa 2024-2030 entiende la violencia como un fenómeno relacional, cultural y de muchas causas, que implica el uso ilegítimo de la fuerza y el poder y causa daño físico o psicológico. Como la violencia se aprende, también se puede enseñar a convivir de manera pacífica. Esa idea explica por qué la escuela no solo reacciona ante las agresiones: también las previene.",
+        "La Ley 21.809 refuerza este enfoque. Exige que el reglamento interno prohíba y prevenga toda forma de acoso, violencia y discriminación hacia cualquier integrante de la comunidad, y que el personal reporte los hechos que conozca. La Ley 21.430, por su parte, reconoce el derecho de niños, niñas y adolescentes a una vida libre de violencia.",
+        "La Cartilla 10 del Mineduc propone acciones generales, pensadas para toda la comunidad, y acciones focalizadas para quienes lo necesitan. Entre las generales están conocer el contexto con un autodiagnóstico participativo, construir normas con la comunidad, un acuerdo de no uso de la violencia que se actualiza al inicio de cada año y el monitoreo permanente de conflictos e incidentes. Las focalizadas son planes de acompañamiento para estudiantes, cursos o familias, «evitando poner etiquetas». También destaca factores protectores, como una convivencia basada en el cuidado colectivo y la inclusión, y las artes y la actividad física.",
+        "Para el inspector o inspectora, prevenir es parte del trabajo diario. Estás en recreos, pasillos y entradas, donde muchas veces aparecen las primeras señales. Modelar el buen trato, no normalizar las burlas y avisar a tiempo al equipo de convivencia son formas concretas de prevenir."
+      ],
+      "s": [["viol_cart10"], ["l21809", "art. 16 E letras a y f"], ["l21430", "art. 36"]],
+      "preguntas": [
+        {"n": 1, "et": 1, "q": "Según la lectura, ¿por qué la escuela puede enseñar a convivir de manera pacífica?", "o": ["Porque la violencia es innata y no cambia", "Porque la violencia se aprende y, por lo tanto, también se puede aprender a convivir sin ella", "Porque la ley prohíbe todos los conflictos", "Porque solo los especialistas pueden enseñar convivencia"], "c": 1, "e": "La Política entiende la violencia como algo aprendido, por eso también se puede enseñar la convivencia pacífica.", "s": [["viol_cart10"]]},
+        {"n": 1, "et": 1, "q": "¿Qué cuidado pide la Cartilla 10 en las acciones focalizadas de acompañamiento?", "o": ["Evitar poner etiquetas", "Informar los nombres a todo el curso", "Aplicarlas solo a quien fue sancionado", "Reemplazarlas por derivaciones médicas"], "c": 0, "e": "Las acciones focalizadas se hacen «evitando poner etiquetas».", "s": [["viol_cart10"]]},
+        {"n": 1, "et": 1, "q": "¿Cuál de estos es un factor protector frente a la violencia según la Cartilla 10?", "o": ["Aumentar las sanciones para dar el ejemplo", "Separar a los cursos por rendimiento", "Las artes y la actividad física", "Reducir los recreos"], "c": 2, "e": "La cartilla define las artes y la actividad física como factores protectores.", "s": [["viol_cart10"]]},
+        {"n": 1, "et": 1, "q": "¿Cuándo se actualiza el acuerdo de no uso de la violencia que propone la Cartilla 10?", "o": ["Solo cuando ocurre una pelea grave", "Cada cuatro años", "Cuando lo pide la Superintendencia", "Al inicio de cada año"], "c": 3, "e": "El acuerdo de no uso de la violencia se actualiza al inicio de cada año.", "s": [["viol_cart10"]]}
+      ]
+    },
+    {
+      "et": 3,
+      "t": "Paso a paso ante un hecho de violencia entre estudiantes",
+      "p": [
+        "Cuando ocurre un hecho de violencia, la Cartilla 10 del Mineduc propone una secuencia de pasos. Primero, intervenir de inmediato: si hay una pelea en curso, la detienes de forma directa, según tus posibilidades, sin actuar solo ni en forma precipitada, y das aviso a los responsables del protocolo. Después se identifica a todos los involucrados: quienes fueron agredidos, quienes agredieron y quienes presenciaron el hecho.",
+        "Luego se recopila información. Se conversa con cada persona por separado, en un ambiente tranquilo, sin juntar a las partes. Se validan las emociones y, si alguien está muy alterado, se espera a que se calme antes de conversar. Lo conversado se deja por escrito y ese registro se verifica con las personas involucradas.",
+        "Con la víctima, el foco es contener, proteger y explicarle qué va a pasar. Con quien agredió, el foco es acompañar: tratar de comprender sus razones, sin descalificarlo ni amenazarlo, y aplicar las medidas que indica el reglamento interno. Las familias de ambas partes se informan por separado, sin ocultar ni minimizar lo ocurrido; primero se habla solo con las personas adultas.",
+        "Por último, si hubo daño, se piden acciones de reparación y se consideran medidas preventivas en el Plan de Gestión de Convivencia. El equipo de convivencia hace seguimiento y evalúa si las medidas funcionaron. Tu tarea como inspector o inspectora se concentra en los primeros pasos: detener, proteger, registrar y avisar. Las decisiones sobre medidas las toma quien define el reglamento."
+      ],
+      "s": [["viol_cart10"]],
+      "preguntas": [
+        {"n": 1, "et": 3, "q": "Al recopilar información después de una agresión, ¿cómo se conversa con los involucrados?", "o": ["Todos juntos, para contrastar versiones", "Por separado, en un ambiente tranquilo y sin juntar a las partes", "Frente al curso, para que haya testigos", "Solo por escrito, sin conversar"], "c": 1, "e": "La Cartilla 10 pide conversaciones individuales y tranquilas, sin juntar a las partes.", "s": [["viol_cart10"]]},
+        {"n": 1, "et": 3, "q": "¿Qué se hace con el registro escrito de lo conversado?", "o": ["Se publica en el diario mural", "Se guarda sin mostrarlo a nadie", "Se verifica con las personas involucradas", "Se envía a todos los apoderados del curso"], "c": 2, "e": "El registro se verifica con las personas involucradas.", "s": [["viol_cart10"]]},
+        {"n": 1, "et": 3, "q": "Según la lectura, ¿cómo se trata a quien agredió?", "o": ["Se le acompaña tratando de comprender sus razones, sin descalificarlo ni amenazarlo", "Se le expone ante el curso para que no lo repita", "Se le amenaza con la expulsión inmediata", "No se conversa con él, solo con su familia"], "c": 0, "e": "La Cartilla 10 pide acompañar formativamente también a quien agrede y aplicar el reglamento.", "s": [["viol_cart10"]]},
+        {"n": 1, "et": 3, "q": "Un estudiante está muy alterado tras la pelea y no logra hablar. ¿Qué indica la secuencia?", "o": ["Exigirle que cuente todo de inmediato", "Dejarlo solo en la sala", "Llamar a sus compañeros para que hablen por él", "Validar sus emociones y esperar a que se calme antes de conversar"], "c": 3, "e": "Si hay alteración emocional, se espera antes de conversar.", "s": [["viol_cart10"]]}
+      ]
+    }
+  ],
+  "preguntas": [
+    {"n": 1, "et": 1, "q": "¿Qué exige la Ley 21.809 que haga el reglamento interno frente a la violencia?", "o": ["Que prohíba y prevenga toda forma de acoso, violencia y discriminación hacia cualquier integrante de la comunidad", "Que regule solo la violencia entre estudiantes", "Que traspase los casos a Carabineros", "Que establezca multas para los apoderados"], "c": 0, "e": "El artículo 16 E letra a pide prohibir y prevenir toda forma de acoso, violencia y discriminación.", "s": [["l21809", "art. 16 E letra a"]]},
+    {"n": 1, "et": 1, "q": "Según la Ley 21.430, ¿qué deben tener los establecimientos educacionales para proteger a niños y niñas de la violencia?", "o": ["Cámaras en todas las salas", "Protocolos para prevenir y sancionar el acoso y la violencia sexual, y mecanismos frente al bullying", "Un guardia de seguridad por curso", "Un tribunal escolar interno"], "c": 1, "e": "El artículo 36 exige esos protocolos y mecanismos.", "s": [["l21430", "art. 36"]]},
+    {"n": 1, "et": 3, "q": "Notas que un estudiante cambió de ánimo, falta más y aparecen sus útiles dañados. ¿Qué sugiere la Cartilla 10?", "o": ["Esperar a que él lo cuente espontáneamente", "Preguntarle delante del curso qué le pasa", "Conversar en privado con él y coordinar con el profesor jefe o el equipo de convivencia", "Llamar a sus compañeros a la inspectoría para interrogarlos"], "c": 2, "e": "Ante señales de posible acoso se conversa en privado y se coordina con el profesor jefe o convivencia.", "s": [["viol_cart10"]]},
+    {"n": 1, "et": 3, "q": "Al informar a las familias sobre un hecho de violencia, ¿con quién se conversa primero?", "o": ["Con el estudiante y su apoderado juntos", "Con todo el curso", "Con la familia de la otra parte", "Solo con las personas adultas"], "c": 3, "e": "La Cartilla 10 indica hablar primero solo con las personas adultas.", "s": [["viol_cart10"]]},
+    {"n": 1, "et": 3, "q": "Una estudiante teme represalias si denuncia el acoso que sufre. ¿Qué debe ofrecer el reglamento interno según la Ley 21.809?", "o": ["Un canal seguro y confidencial para denunciar con reserva de identidad", "Un buzón abierto en el diario mural", "Solo la denuncia presencial ante el director", "Una reunión con quien la acosa"], "c": 0, "e": "El artículo 16 E letra e exige un canal seguro y confidencial con reserva de identidad.", "s": [["l21809", "art. 16 E letra e"]]},
+    {"n": 2, "et": 3, "q": "Una estudiante te revela una situación de violencia sexual. Según la Cartilla 10, ¿cómo se deja registro?", "o": ["Se graba su relato con el celular", "Se registra por escrito un informe que la víctima valide", "Se le pide que escriba y firme una declaración detallada", "No se registra nada para no revictimizar"], "c": 1, "e": "Se escucha sin hacer preguntas para establecer hechos y se registra un informe que la víctima valide.", "s": [["viol_cart10"]]},
+    {"n": 2, "et": 3, "q": "¿En qué tres etapas organiza el Mineduc la gestión de situaciones críticas?", "o": ["Denuncia, investigación y sanción", "Detección, expulsión y reubicación", "Prevención y preparación, manejo inmediato, y asistencia y apoyo posterior", "Registro, archivo y cierre"], "c": 2, "e": "La Cartilla 10 nombra esas tres etapas para las situaciones críticas.", "s": [["viol_cart10"]]},
+    {"n": 2, "et": 4, "q": "Un adulto comenta que las burlas diarias a un estudiante «son bromas, a él le gusta». Según la Cartilla 10:", "o": ["Tiene razón si el estudiante se ríe", "Solo es acoso si hay golpes", "Corresponde esperar a que el estudiante reclame", "No se justifica ninguna manifestación de acoso ni se normalizan las burlas reiteradas"], "c": 3, "e": "La cartilla pide no justificar el acoso con frases como «le gusta» y no tolerar burlas reiteradas.", "s": [["viol_cart10"]]},
+    {"n": 2, "et": 4, "q": "¿Cuál de estas situaciones menciona la Cartilla 10 como una forma de ciberacoso?", "o": ["Excluir a alguien de los chats o redes del grupo", "Enviar una tarea por correo", "Silenciar notificaciones en la noche", "Usar el celular en clases sin permiso"], "c": 0, "e": "Entre las formas de ciberacoso están la exclusión de chats o redes, la funa y la suplantación de identidad.", "s": [["viol_cart10"]]},
+    {"n": 2, "et": 4, "q": "Si el reglamento suspende el ingreso de un apoderado que agredió a un funcionario (Ley 21.827), ¿qué se debe garantizar?", "o": ["Que el apoderado pueda seguir asistiendo a reuniones", "El derecho a la educación de su pupilo", "Que el estudiante sea cambiado de curso", "Que el funcionario no presente acciones legales"], "c": 1, "e": "La medida se aplica por un período fijado, garantizando el derecho a la educación del pupilo y sin perjuicio de acciones legales.", "s": [["l21827", "art. 7"]]},
+    {"n": 2, "et": 4, "q": "Según la Cartilla 10, ¿qué caracteriza a la violencia de género?", "o": ["Solo puede afectar a mujeres adultas", "Es siempre una pelea entre dos estudiantes del mismo género", "Se dirige a una persona por su género y afecta en forma desproporcionada a mujeres, niñas y población LGBTIQA+", "No se considera violencia escolar"], "c": 2, "e": "Cualquier persona puede ser blanco, pero afecta en forma desproporcionada a mujeres, niñas y población LGBTIQA+.", "s": [["viol_cart10"]]}
+  ]
+}

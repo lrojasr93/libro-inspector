@@ -1,0 +1,94 @@
+{
+  "fuentes": {
+    "di_guia": { "n": "Guía de apoyo técnico-pedagógico: NEE asociadas a retraso del desarrollo y discapacidad intelectual (Educación Parvularia, 2007)", "org": "Mineduc · Educación Especial", "u": "https://especial.mineduc.cl/wp-content/uploads/sites/31/2016/08/GuiaIntelectual.pdf" },
+    "di_mesa": { "n": "Aportes a la comprensión de los cambios en la denominación del TEL y de la discapacidad intelectual en DSM-5 y CIE-11 (2024)", "org": "Mineduc · Unidad de Educación Especial", "u": "https://especial.mineduc.cl/wp-content/uploads/sites/31/2024/12/TRABAJO-MESA-TECNICA-ASISTENTES-DE-LA-EDUCACION-MINEDUC.pdf" },
+    "d83": { "n": "Decreto 83 de 2015: criterios y orientaciones de adecuación curricular (diversificación de la enseñanza, DUA)", "org": "Mineduc · Educación Especial", "u": "https://especial.mineduc.cl/wp-content/uploads/sites/31/2016/08/Decreto-83-2015.pdf" },
+    "di_lf": { "n": "Guía de orientaciones para su implementación: Lectura Accesible y Clubes de Lectura", "org": "Mineduc · Unidad de Educación Especial", "u": "https://especial.mineduc.cl/wp-content/uploads/sites/31/2016/09/Guia_Lectura_Accesible-2016-1.pdf" },
+    "fis_senadis": { "n": "Medidas de accesibilidad e inclusión para personas con discapacidad", "org": "SENADIS", "u": "https://www.senadis.gob.cl/descarga/i/3408/documento" },
+    "fis_lenguaje": { "n": "Recomendaciones para el uso del lenguaje en discapacidad", "org": "SENADIS", "u": "https://www.senadis.gob.cl/resources/upload/documento/0357e697e6fbfb0c72ce70019afd43fb.pdf" }
+  },
+  "fichas": [
+    { "t": "Qué es la discapacidad intelectual", "r": "Son limitaciones significativas en el funcionamiento intelectual y en la conducta adaptativa, que aparecen antes de los 18 años. Para el Decreto 170 deben darse los tres requisitos juntos.", "s": [["d170", "arts. 54 y 57"]] },
+    { "t": "Conducta adaptativa: tres áreas", "r": "Conceptual: lenguaje, lectura, escritura y dinero. Social: relaciones, responsabilidad y normas. Práctica: comer, asearse, vestirse y desplazarse. Asistentes y docentes pueden aportar lo que observan en sala y recreos.", "s": [["di_mesa"]] },
+    { "t": "Depende de los apoyos", "r": "La discapacidad es un estado de funcionamiento que surge de la interacción del estudiante con su entorno. Puede variar según los apoyos que reciba, que pueden ser intermitentes, limitados, extensos o generalizados.", "s": [["di_mesa"], ["di_guia"]] },
+    { "t": "Instrucciones claras", "r": "Da una orden a la vez y asegúrate de que la entendió. Usa frases cortas y claras. Refuerza lo que dices con apoyo visual, como imágenes o gestos.", "s": [["di_guia"]] },
+    { "t": "Lectura fácil", "r": "Frases cortas, una idea por frase y palabras de uso frecuente. Evita conceptos abstractos y metáforas. Acompaña con imágenes y usa letra grande. Antes de publicar, prueba el texto con otros lectores.", "s": [["di_lf"]] },
+    { "t": "Autonomía sin sobreprotección", "r": "Fomenta la autonomía con el apoyo estrictamente necesario. Divide las tareas complejas en pasos pequeños. La sobreprotección, la compasión y el rechazo son barreras de actitud.", "s": [["di_guia"]] },
+    { "t": "DUA: tres principios", "r": "El Diseño Universal para el Aprendizaje del Decreto 83 pide ofrecer múltiples medios de representación, de expresión y de participación, para que todos aprendan.", "s": [["d83"]] },
+    { "t": "Participar en todo", "r": "Los estudiantes con discapacidad intelectual deben sumarse a paseos, salidas pedagógicas y actividades dentro y fuera del colegio. La escuela es un espacio de participación para todos y todas.", "s": [["di_guia"]] }
+  ],
+  "preguntas": [
+    { "n": 1, "q": "¿Cuál es una buena forma de dar instrucciones a un estudiante con discapacidad intelectual?", "o": ["Varias órdenes seguidas, para ahorrar tiempo", "Una orden a la vez, con frases cortas, comprobando que entendió", "Hablarle más fuerte que al resto", "Pedir siempre a un compañero que se las explique"], "c": 1, "e": "La guía Mineduc recomienda una orden cada vez, con frases cortas, asegurando la comprensión.", "s": [["di_guia"]] },
+    { "n": 1, "q": "¿Cuál de estas es una pauta de lectura fácil?", "o": ["Usar metáforas para que el texto sea atractivo", "Escribir frases largas con varias ideas", "Una idea por frase y palabras de uso frecuente", "Usar letra pequeña para que quepa todo"], "c": 2, "e": "La lectura fácil usa frases cortas, una idea por frase y vocabulario sencillo.", "s": [["di_lf"]] },
+    { "n": 1, "q": "Una estudiante de 15 años con discapacidad intelectual llega a inspectoría con su acompañante. ¿Cómo la atiendes?", "o": ["Le hablas con diminutivos, como a una niña pequeña", "Hablas solo con su acompañante", "Respondes tú por ella para no demorar", "Le hablas directamente, con información sencilla, trato acorde a su edad y tiempo para responder"], "c": 3, "e": "Senadis recomienda información sencilla y lenta, dar tiempo y no tratar a la persona como si fuera un niño.", "s": [["fis_senadis"]] },
+    { "n": 1, "q": "¿Qué actitud advierte la guía Mineduc como una barrera para estos estudiantes?", "o": ["La sobreprotección y la compasión", "Dar más tiempo para las actividades", "Dividir las tareas en pasos pequeños", "Usar apoyos visuales"], "c": 0, "e": "La guía nombra la sobreprotección, la compasión y el rechazo como barreras actitudinales.", "s": [["di_guia"]] },
+    { "n": 2, "q": "El área práctica de la conducta adaptativa incluye:", "o": ["Lectura, escritura y conceptos de dinero", "Relaciones interpersonales y normas de cortesía", "Razonamiento matemático abstracto", "Comer, asearse, vestirse y desplazarse"], "c": 3, "e": "El área práctica abarca las actividades de la vida diaria; lo conceptual y lo social son otras áreas.", "s": [["di_mesa"]] },
+    { "n": 2, "q": "Según el Decreto 83, ¿qué es una adecuación curricular de acceso?", "o": ["Eliminar asignaturas al estudiante", "Medidas que reducen o eliminan barreras a la participación, sin bajar las expectativas de aprendizaje", "Bajar la nota mínima de aprobación", "Cambiar al estudiante a una escuela especial"], "c": 1, "e": "Las adecuaciones de acceso cambian cómo se presenta, responde o se organiza, no lo que se espera aprender.", "s": [["d83"]] },
+    { "n": 2, "q": "¿Cuáles son los tres principios del Diseño Universal para el Aprendizaje (DUA)?", "o": ["Múltiples medios de representación, de expresión y de participación", "Evaluación, calificación y promoción", "Diagnóstico, tratamiento y alta", "Disciplina, orden y respeto"], "c": 0, "e": "El Decreto 83 describe esos tres principios del DUA.", "s": [["d83"]] },
+    { "n": 2, "q": "¿Quiénes definen las adecuaciones curriculares que se registran en el PACI de un estudiante?", "o": ["El/la inspector/a general", "Solo el apoderado", "Los profesionales del establecimiento, como el docente de asignatura y el profesor especialista, junto con la familia y con participación del estudiante", "El Ministerio de Educación por oficio"], "c": 2, "e": "El Decreto 83 indica que las definen los profesionales con la familia, procurando la participación del estudiante.", "s": [["d83"]] }
+  ],
+  "casos": [
+    {
+      "n": 1,
+      "titulo": "Cambio de sala inesperado",
+      "intro": "Tomás, de 8° básico, tiene discapacidad intelectual y está en el PIE. Hoy su curso tiene clase en el laboratorio y no en su sala. Lo encuentras solo en el pasillo, confundido.",
+      "pasos": [
+        { "q": "¿Qué haces primero?", "o": [
+          { "t": "Le das todas las indicaciones para llegar: dos pasillos, la escalera, la segunda puerta a la derecha.", "p": 1, "f": "Varias órdenes seguidas le cuestan; mejor una a la vez." },
+          { "t": "Te acercas, lo saludas por su nombre y le dices con frase corta: «Hoy la clase es en el laboratorio. Vamos juntos».", "p": 2, "f": "Bien: mensaje corto, claro y con acompañamiento." },
+          { "t": "Lo retas por estar fuera de la sala en horario de clases.", "p": 0, "f": "No había entendido el cambio; retarlo no lo ayuda." }
+        ] },
+        { "q": "Llegan al laboratorio. ¿Qué haces?", "o": [
+          { "t": "Le pides que entre y busque su puesto, y lo apoyas solo si lo necesita.", "p": 2, "f": "Correcto: apoyo estrictamente necesario para fomentar su autonomía." },
+          { "t": "Lo dejas en la puerta sin ver si sabe dónde sentarse.", "p": 1, "f": "Faltó comprobar que entendió qué hacer." },
+          { "t": "Lo llevas de la mano y le ordenas tú todos sus materiales.", "p": 0, "f": "Es sobreprotección: le quita oportunidades de aprender a hacerlo solo." }
+        ] },
+        { "q": "¿Qué haces después?", "o": [
+          { "t": "No lo informas: fue algo menor.", "p": 0, "f": "El equipo necesita esa información para prevenir que se repita." },
+          { "t": "Lo comentas solo con un compañero de turno.", "p": 1, "f": "Compartir está bien, pero debe llegar a quienes planifican sus apoyos." },
+          { "t": "Informas al profesor jefe y al equipo PIE para que anticipen los cambios de sala con apoyo visual, como un horario con imágenes.", "p": 2, "f": "Bien: trabajo en equipo y apoyo visual para anticipar." }
+        ] }
+      ],
+      "claves": ["Una instrucción a la vez, corta y clara", "Apoyo estrictamente necesario", "Evitar la sobreprotección", "Informar al equipo PIE para anticipar cambios"],
+      "s": [["di_guia"], ["pie"]]
+    },
+    {
+      "n": 2,
+      "titulo": "No la dejan jugar",
+      "intro": "En el recreo, un grupo de 6° básico no deja jugar a Valentina, que tiene discapacidad intelectual. Se ríen de cómo habla y le dicen que «no entiende las reglas». Ocurre por tercera vez esta semana.",
+      "pasos": [
+        { "q": "¿Qué haces primero?", "o": [
+          { "t": "Le dices a Valentina que juegue en otro lado.", "p": 1, "f": "La alejas del problema, pero no detienes las burlas." },
+          { "t": "Intervienes de inmediato, detienes las burlas con calma y te aseguras de que Valentina esté bien.", "p": 2, "f": "Correcto: proteger y detener la conducta es lo primero." },
+          { "t": "Lo dejas pasar: son cosas de niños.", "p": 0, "f": "El aislamiento y las burlas reiteradas pueden ser acoso escolar." }
+        ] },
+        { "q": "¿Cómo sigues con el grupo?", "o": [
+          { "t": "Conversas con el grupo sobre el respeto y propones un juego con reglas simples donde todos participen.", "p": 2, "f": "Bien: promueve la participación real de Valentina." },
+          { "t": "Obligas al grupo a incluirla, sin conversar.", "p": 1, "f": "La inclusión forzada sin reflexión suele no durar." },
+          { "t": "Le pides a Valentina que pase los recreos contigo en inspectoría para protegerla.", "p": 0, "f": "Es sobreprotección y la deja aún más excluida." }
+        ] },
+        { "q": "¿Qué haces después?", "o": [
+          { "t": "Avisas solo al apoderado de Valentina.", "p": 1, "f": "La familia debe saberlo, pero el colegio también debe actuar." },
+          { "t": "Explicas el diagnóstico de Valentina al grupo para que «la entiendan».", "p": 0, "f": "Su información es privada; no se expone para justificarla." },
+          { "t": "Registras los hechos y los informas al coordinador/a de convivencia educativa y al equipo PIE para acordar acciones.", "p": 2, "f": "Correcto: hechos reiterados se gestionan según el reglamento y con el equipo." }
+        ] }
+      ],
+      "claves": ["Detener las burlas y proteger a la estudiante", "El aislamiento reiterado puede ser acoso escolar", "Promover la participación, no la sobreprotección", "Registrar e informar a convivencia y al PIE"],
+      "s": [["lge", "art. 16 B"], ["di_guia"], ["l21809"], ["pie"]]
+    }
+  ],
+  "vf": [
+    { "a": "Para el Decreto 170, la discapacidad intelectual se inicia antes de los 18 años.", "v": true, "e": "La edad de aparición anterior a los 18 años es uno de los tres requisitos.", "s": [["d170", "art. 57"]] },
+    { "a": "La conducta adaptativa se mide por lo que la persona podría hacer en teoría, no por lo que hace habitualmente.", "v": false, "e": "La guía Mineduc señala que se define por la ejecución habitual y no por la capacidad.", "s": [["di_guia"]] },
+    { "a": "El DSM-5 y la CIE-11 dejaron de usar el término «retraso mental».", "v": true, "e": "Ambos sistemas abandonaron ese concepto.", "s": [["di_mesa"]] },
+    { "a": "La discapacidad intelectual es un estado fijo que no cambia aunque el estudiante reciba apoyos.", "v": false, "e": "Es un estado de funcionamiento que puede variar según los apoyos.", "s": [["di_mesa"]] },
+    { "a": "Las adecuaciones curriculares de acceso disminuyen las expectativas de aprendizaje del estudiante.", "v": false, "e": "Facilitan el progreso sin disminuir las expectativas de aprendizaje.", "s": [["d83"]] },
+    { "a": "En lectura fácil se recomienda una sola idea por frase.", "v": true, "e": "Es una de las pautas básicas de redacción.", "s": [["di_lf"]] },
+    { "a": "Hacerle todo al estudiante para que no se frustre es la mejor forma de apoyar su autonomía.", "v": false, "e": "Se recomienda el apoyo estrictamente necesario y evitar la sobreprotección.", "s": [["di_guia"]] },
+    { "a": "El PACI organiza las adecuaciones curriculares de un estudiante y puede acompañarlo durante su trayectoria escolar.", "v": true, "e": "El Decreto 83 lo considera un documento oficial con ese propósito.", "s": [["d83"]] }
+  ],
+  "orden": [
+    { "t": "Ordena los pasos para enseñar una rutina nueva, como guardar sus materiales, a un estudiante con discapacidad intelectual.", "pasos": ["Captar su atención y nombrar la tarea con una frase corta", "Mostrar el primer paso con apoyo visual", "Pedirle que lo haga él o ella", "Reconocer el logro y pasar al siguiente paso pequeño", "Reducir la ayuda hasta que lo haga solo"], "e": "Las tareas complejas se aprenden en pasos pequeños, con apoyo visual y solo la ayuda necesaria.", "s": [["di_guia"]] },
+    { "t": "Ordena los pasos para escribir un aviso en lectura fácil.", "pasos": ["Definir el mensaje principal", "Escribir frases cortas, con una idea por frase", "Cambiar palabras difíciles por palabras de uso frecuente", "Agregar imágenes de apoyo y usar letra grande", "Probar el texto con otros lectores antes de publicarlo"], "e": "Primero se define qué decir, luego cómo decirlo de forma sencilla y, al final, se comprueba que se entiende.", "s": [["di_lf"]] }
+  ]
+}

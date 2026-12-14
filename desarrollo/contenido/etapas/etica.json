@@ -1,0 +1,477 @@
+{
+ "fuentes": {
+  "etica_inhab": {
+   "n": "Consulta de inhabilidades para trabajar con menores de edad (Registro Civil e Identificación)",
+   "org": "ChileAtiende",
+   "u": "https://www.chileatiende.gob.cl/fichas/74465/1/pdf"
+  }
+ },
+ "etapas": {
+  "f4": 1,
+  "f227": 1,
+  "f228": 1,
+  "f224": 2,
+  "f225": 2,
+  "f226": 2,
+  "f230": 2,
+  "f231": 3,
+  "f232": 3,
+  "f229": 4,
+  "f233": 4,
+  "p5": 1,
+  "p235": 1,
+  "p227": 2,
+  "p228": 2,
+  "p230": 3,
+  "p232": 3,
+  "p234": 3,
+  "p229": 4,
+  "p231": 4,
+  "p233": 4,
+  "c43": 3,
+  "c44": 4,
+  "r192": 1,
+  "r195": 2,
+  "r197": 2,
+  "r194": 3,
+  "r196": 3,
+  "r199": 3,
+  "r200": 3,
+  "r191": 4,
+  "r193": 4,
+  "r198": 4
+ },
+ "lecturas": [
+  {
+   "et": 1,
+   "t": "Un adulto garante: la ética del inspector",
+   "p": [
+    "Trabajar en un colegio no es un empleo cualquiera: implica cuidar a niños, niñas y adolescentes. Por eso la ley fija reglas para quienes trabajan con ellos. La Ley General de Educación pide a los asistentes de la educación ejercer su función en forma idónea y responsable y dar un trato respetuoso a toda la comunidad. La Ley 21.809 agrega que las relaciones entre adultos y estudiantes se rigen por el buen trato.",
+    "La Ley 21.430 prohíbe todo maltrato físico o psíquico y todo trato degradante hacia niños, niñas y adolescentes, y señala que el maltrato corporal relevante y el trato degradante pueden ser delitos. Además, la Ley 20.594 crea inhabilidades para trabajar con menores de edad para personas condenadas por delitos sexuales contra ellos. A través de ChileAtiende y del Registro Civil se puede hacer en línea y gratis la consulta de inhabilidades, para saber si una persona puede trabajar con menores.",
+    "La ética también se juega en la información. Desde el 1 de diciembre de 2026 rige la Ley 21.719 de protección de datos personales. Entre sus principios están la finalidad, que exige usar los datos para fines específicos, y la proporcionalidad, que obliga a limitarse a lo necesario. Los datos de salud, por ejemplo, son datos sensibles y requieren un cuidado especial.",
+    "Finalmente, la ética incluye conocer los límites del rol. El inspector o inspectora acoge, registra, informa y deriva. No investiga delitos, no diagnostica ni hace terapia. Respetar esos límites protege a los estudiantes y también te protege a ti."
+   ],
+   "s": [
+    [
+     "lge",
+     "art. 10 letra e"
+    ],
+    [
+     "l21809"
+    ],
+    [
+     "l21430",
+     "art. 36"
+    ],
+    [
+     "l20594"
+    ],
+    [
+     "etica_inhab"
+    ],
+    [
+     "l21719",
+     "art. 3"
+    ]
+   ],
+   "preguntas": [
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿cómo se puede saber si una persona tiene inhabilidad para trabajar con menores de edad?",
+     "o": [
+      "Preguntándole a la persona en la entrevista",
+      "Con la consulta de inhabilidades del Registro Civil, en línea y gratuita",
+      "Pidiendo un informe a la Defensoría de la Niñez",
+      "Revisando sus redes sociales"
+     ],
+     "c": 1,
+     "e": "La consulta de inhabilidades del Registro Civil se hace en línea y en forma gratuita.",
+     "s": [
+      [
+       "etica_inhab"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ante una situación que excede su rol, ¿qué hace el inspector o inspectora?",
+     "o": [
+      "Investiga los hechos hasta aclararlos",
+      "Acoge, registra, informa y deriva",
+      "Hace un diagnóstico preliminar",
+      "Espera a que la familia lo pida"
+     ],
+     "c": 1,
+     "e": "El rol es acoger, registrar, informar y derivar. No investiga delitos, no diagnostica ni hace terapia.",
+     "s": [
+      [
+       "l21809"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "¿Qué exige el principio de proporcionalidad en el tratamiento de datos personales?",
+     "o": [
+      "Limitarse a los datos necesarios",
+      "Guardar todos los datos por si sirven después",
+      "Compartir los datos con toda la comunidad",
+      "Publicar los datos en forma anónima"
+     ],
+     "c": 0,
+     "e": "La proporcionalidad obliga a tratar solo los datos necesarios para la finalidad.",
+     "s": [
+      [
+       "l21719",
+       "art. 3"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la Ley 21.430, ¿qué pueden constituir el maltrato corporal relevante y el trato degradante hacia un niño?",
+     "o": [
+      "Una falta leve sin consecuencias",
+      "Una medida disciplinaria aceptada",
+      "Una conducta permitida si la familia lo autoriza",
+      "Delitos"
+     ],
+     "c": 3,
+     "e": "El artículo 36 señala que el maltrato corporal relevante y el trato degradante constituyen delitos según la ley penal.",
+     "s": [
+      [
+       "l21430",
+       "art. 36"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Revisión de mochilas: lo que la ley permite y lo que prohíbe",
+   "p": [
+    "La Ley 21.827 «Escuelas Protegidas» permite que el reglamento interno incluya la revisión de mochilas, bolsos y otros efectos personales. La revisión excluye la vestimenta: no se revisa el cuerpo ni la ropa que el estudiante lleva puesta. Los bolsillos solo se revisan pidiéndole que los muestre o vacíe, sin contacto físico. Está estrictamente prohibido pedirle que se desnude, y el personal no puede hacer la revisión a la fuerza.",
+    "Cuando la revisión es excepcional e individual, se hace en un lugar privado, con la presencia permanente de al menos dos adultos, uno de ellos del equipo de convivencia. Se deja un registro escrito y firmado con el nombre del estudiante, los adultos presentes, los motivos, los elementos hallados y la hora de inicio y término. Se entrega una copia al estudiante y a su apoderado.",
+    "Si se encuentran elementos prohibidos, el establecimiento avisa de inmediato a los padres o apoderados y a Carabineros o PDI. Si el estudiante se niega, se informa de inmediato a sus padres o apoderados, que deben venir a revisar las pertenencias. Mientras tanto, el estudiante queda acompañado en un espacio distinto de la sala de clases. Si el apoderado llega y el estudiante sigue negándose, el apoderado retira las pertenencias y el sostenedor deja constancia e informa a la Oficina Local de la Niñez.",
+    "Hay un resguardo especial para estudiantes con necesidades educativas especiales: solo se les revisa con el acompañamiento previo y permanente de un profesional del PIE o del equipo de convivencia, y nunca contra la oposición fundada de ese profesional. Como inspector o inspectora, tu deber es conocer bien este procedimiento y no improvisar."
+   ],
+   "s": [
+    [
+     "l21827",
+     "art. 1, que incorpora el art. 16 J a la LGE"
+    ]
+   ],
+   "preguntas": [
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la Ley 21.827, ¿qué queda fuera de la revisión de pertenencias?",
+     "o": [
+      "Las mochilas",
+      "Los bolsos",
+      "La vestimenta que el estudiante lleva puesta",
+      "Los estuches"
+     ],
+     "c": 2,
+     "e": "La revisión abarca mochilas, bolsos y efectos personales, pero excluye la vestimenta.",
+     "s": [
+      [
+       "l21827",
+       "art. 16 J LGE"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "¿Quiénes reciben copia del registro escrito de una revisión excepcional?",
+     "o": [
+      "El estudiante y su apoderado",
+      "Solo el director",
+      "Carabineros y la Fiscalía",
+      "Todos los apoderados del curso"
+     ],
+     "c": 0,
+     "e": "La ley ordena entregar copia del registro al estudiante y a su apoderado.",
+     "s": [
+      [
+       "l21827",
+       "art. 16 J LGE"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "En la revisión se encuentra un elemento prohibido. ¿A quién se avisa de inmediato?",
+     "o": [
+      "Solo al profesor jefe",
+      "A la Superintendencia, al final del semestre",
+      "A nadie hasta terminar la investigación interna",
+      "A los padres o apoderados y a Carabineros o PDI"
+     ],
+     "c": 3,
+     "e": "Ante hallazgos prohibidos se avisa de inmediato a la familia y a Carabineros o PDI.",
+     "s": [
+      [
+       "l21827",
+       "art. 16 J LGE"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Un estudiante se niega a la revisión. Mientras llega su apoderado, ¿dónde permanece?",
+     "o": [
+      "En su sala, con su mochila",
+      "Acompañado, en un espacio distinto de la sala de clases",
+      "Solo, en la portería",
+      "Fuera del establecimiento"
+     ],
+     "c": 1,
+     "e": "La ley indica que permanece con acompañamiento en un espacio distinto de la sala.",
+     "s": [
+      [
+       "l21827",
+       "art. 16 J LGE"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "et": 1,
+   "q": "Además de proteger los datos personales, ¿qué organismo crea la Ley 21.719?",
+   "o": [
+    "La Agencia de Protección de Datos Personales",
+    "La Superintendencia de Datos Escolares",
+    "Un tribunal de datos en cada región",
+    "Una oficina de datos en cada colegio"
+   ],
+   "c": 0,
+   "e": "La ley crea la Agencia de Protección de Datos Personales, que fiscaliza y resuelve reclamos.",
+   "s": [
+    [
+     "l21719"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 1,
+   "q": "Según las orientaciones de la Ley 21.809, ¿qué protocolos debe tener el sostenedor para sus trabajadores?",
+   "o": [
+    "Solo de accidentes del trabajo",
+    "De prevención, investigación y sanción del acoso sexual, laboral y de la violencia en el trabajo",
+    "Solo de evaluación docente",
+    "De horarios y turnos"
+   ],
+   "c": 1,
+   "e": "El sostenedor debe contar con protocolos frente al acoso sexual, laboral y la violencia en el trabajo.",
+   "s": [
+    [
+     "conv_ori21809"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Un funcionario comenta en la sala de profesores la situación socioeconómica de una familia. Según la Ley 21.719, ¿qué tipo de dato es ese?",
+   "o": [
+    "Un dato público, porque lo conoce el colegio",
+    "Un dato personal sensible",
+    "Un dato estadístico sin protección",
+    "Un dato que solo se protege si es de salud"
+   ],
+   "c": 1,
+   "e": "La ley incluye entre los datos sensibles la situación socioeconómica, junto con la salud, la orientación sexual y los datos biométricos, entre otros.",
+   "s": [
+    [
+     "l21719",
+     "art. 2 letra g"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Según la Ley 21.719, para tratar los datos de un niño menor de 14 años, como regla general se requiere:",
+   "o": [
+    "Solo la autorización del director",
+    "El consentimiento del propio niño",
+    "Nada, si los datos son para el colegio",
+    "El consentimiento de sus padres, representantes legales o quien tenga su cuidado personal"
+   ],
+   "c": 3,
+   "e": "El artículo 16 quáter exige ese consentimiento, salvo que la ley lo autorice o mande.",
+   "s": [
+    [
+     "l21719",
+     "art. 16 quáter"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Un apoderado pide corregir el teléfono desactualizado de la ficha de su hijo. ¿Qué derecho ejerce?",
+   "o": [
+    "Rectificación",
+    "Portabilidad",
+    "Oposición",
+    "Bloqueo"
+   ],
+   "c": 0,
+   "e": "El derecho de rectificación permite corregir datos inexactos, desactualizados o incompletos.",
+   "s": [
+    [
+     "l21719",
+     "art. 6"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "En una revisión excepcional e individual de mochila, ¿qué requisito debe cumplir uno de los adultos presentes?",
+   "o": [
+    "Ser el profesor jefe",
+    "Ser el apoderado del estudiante",
+    "Pertenecer al equipo de convivencia",
+    "Ser funcionario de Carabineros"
+   ],
+   "c": 2,
+   "e": "De los al menos dos adultos, uno debe ser del equipo de convivencia.",
+   "s": [
+    [
+     "l21827",
+     "art. 16 J LGE"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Un apoderado te pide la dirección de otro estudiante para «arreglar un problema» con su familia. ¿Qué corresponde?",
+   "o": [
+    "Dársela, porque es un dato público",
+    "No entregarla: los datos se usan solo para la finalidad con que se recogieron y hay deber de confidencialidad",
+    "Dársela solo si promete no ir enojado",
+    "Mandarla por WhatsApp para no dejar registro"
+   ],
+   "c": 1,
+   "e": "Los principios de finalidad y confidencialidad impiden entregar datos de un estudiante a terceros.",
+   "s": [
+    [
+     "l21719",
+     "arts. 3 y 14 bis"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 3,
+   "q": "¿Qué debe contener el registro escrito y firmado de una revisión excepcional?",
+   "o": [
+    "Solo la firma del estudiante",
+    "Una foto de la mochila",
+    "La opinión del inspector sobre la conducta del estudiante",
+    "Nombre del estudiante, adultos presentes, motivos, elementos hallados y hora de inicio y término"
+   ],
+   "c": 3,
+   "e": "La Ley 21.827 detalla esos contenidos mínimos del registro.",
+   "s": [
+    [
+     "l21827",
+     "art. 16 J LGE"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Un estudiante se resiste a que revisen su mochila. ¿Puede el personal revisarla a la fuerza?",
+   "o": [
+    "No, la ley prohíbe que la revisión se haga de manera forzosa",
+    "Sí, si hay dos adultos presentes",
+    "Sí, si el reglamento interno lo permite",
+    "Sí, si el estudiante tiene más de 14 años"
+   ],
+   "c": 0,
+   "e": "El personal no puede realizar la revisión de manera forzosa; ante la negativa se llama al apoderado.",
+   "s": [
+    [
+     "l21827",
+     "art. 16 J LGE"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Se quiere revisar la mochila de un estudiante del PIE y su educadora diferencial se opone con fundamentos. ¿Qué dice la ley?",
+   "o": [
+    "Se revisa igual si el director lo autoriza",
+    "Se revisa sin la profesional para no alterarlo",
+    "No se puede revisar contra la oposición fundada de ese profesional",
+    "Se revisa si lo autoriza un compañero de curso"
+   ],
+   "c": 2,
+   "e": "Con NEE se requiere acompañamiento de un profesional del PIE o convivencia y nunca contra su oposición fundada.",
+   "s": [
+    [
+     "l21827",
+     "art. 16 J LGE"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "El apoderado llega y el estudiante sigue negándose a la revisión. ¿Qué ocurre según la Ley 21.827?",
+   "o": [
+    "Se expulsa al estudiante en el acto",
+    "El apoderado retira las pertenencias y el sostenedor deja constancia e informa a la Oficina Local de la Niñez",
+    "El inspector revisa la mochila sin el estudiante presente",
+    "Se llama a Carabineros para que revise la mochila"
+   ],
+   "c": 1,
+   "e": "La ley indica que el apoderado retira las pertenencias y el sostenedor informa a la Oficina Local de la Niñez.",
+   "s": [
+    [
+     "l21827",
+     "art. 16 J LGE"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Según la Ley 21.719, ¿qué se requiere para tratar datos sensibles de un adolescente de 15 años?",
+   "o": [
+    "Solo el consentimiento del adolescente",
+    "Ningún consentimiento, por tener más de 14 años",
+    "La autorización del profesor jefe",
+    "El consentimiento de sus padres o representantes, salvo que la ley lo autorice o mande"
+   ],
+   "c": 3,
+   "e": "Aunque los mayores de 14 se rigen en general por las reglas de adultos, los datos sensibles de menores de 16 requieren consentimiento de padres o representantes.",
+   "s": [
+    [
+     "l21719",
+     "art. 16 quáter"
+    ]
+   ]
+  }
+ ]
+}

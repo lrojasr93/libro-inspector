@@ -1,0 +1,66 @@
+{
+  "fuentes": {},
+  "etapas": {
+    "f10": 1, "f45": 1, "f136": 1,
+    "f41": 2, "f137": 2, "f138": 2, "f139": 2,
+    "f42": 3, "f140": 3, "f47": 3,
+    "f38": 4, "f39": 4,
+    "p11": 1,
+    "p35": 2, "p36": 2, "p142": 2, "p143": 2,
+    "p33": 3, "p37": 3, "p41": 3, "p144": 3, "p145": 3,
+    "p34": 4, "p40": 4, "p146": 4,
+    "c1": 3, "c9": 3, "c6": 4, "c27": 4,
+    "r102": 2, "r108": 2, "r109": 2,
+    "r101": 3, "r103": 3, "r105": 3, "r107": 3, "r110": 3,
+    "r104": 4, "r106": 4
+  },
+  "lecturas": [
+    {
+      "et": 1,
+      "t": "Seguridad escolar: un plan de toda la comunidad",
+      "p": [
+        "La seguridad escolar busca que cada estudiante aprenda en un lugar protegido. Su herramienta central es el Plan Integral de Seguridad Educativa (PISE). Mineduc actualizó su manual en 2025 y lo describe como un instrumento de prevención y de formación. Ayuda a la comunidad a mitigar riesgos, prepararse, responder y recuperarse ante emergencias o desastres.",
+        "El plan no es tarea de una sola persona. La dirección cumple un rol esencial en organizar a la comunidad, y el sostenedor debe lograr que el plan sea conocido por todos. Un Comité de Seguridad Escolar, o el consejo escolar cuando asume esa función, revisa y actualiza los protocolos. Un coordinador o coordinadora de seguridad escolar se comunica con los organismos técnicos de respuesta e informa a la autoridad del establecimiento.",
+        "La seguridad también tiene un marco legal. El seguro escolar protege a los estudiantes desde que se matriculan, ante accidentes en actividades escolares y en el trayecto directo entre la casa y el colegio. La Ley 21.827 «Escuelas Protegidas», de agosto de 2026, permite que el reglamento interno incorpore la revisión de mochilas y exige prohibir prendas que impidan identificar el rostro.",
+        "Para el/la inspector/a, esto se traduce en tareas concretas: conocer las vías de evacuación y las zonas de seguridad, mantenerlas despejadas, apoyar los simulacros y avisar de inmediato cuando detecta un riesgo. El plan se revisa al menos una vez al año, y también después de cada simulacro o emergencia real."
+      ],
+      "s": [["seg_pise25"], ["seguro"], ["l21827"]],
+      "preguntas": [
+        { "n": 1, "et": 1, "q": "Según la lectura, ¿cómo describe el manual 2025 al PISE?", "o": ["Como un reglamento de sanciones para estudiantes", "Como un instrumento de prevención y de formación", "Como un seguro de salud para el personal", "Como un plan exclusivo para incendios"], "c": 1, "e": "El manual 2025 lo presenta como un instrumento de prevención y de formación ante emergencias.", "s": [["seg_pise25"]] },
+        { "n": 1, "et": 1, "q": "Según la lectura, ¿quién debe lograr que el PISE sea conocido por la comunidad?", "o": ["Cada apoderado por su cuenta", "Carabineros", "El sostenedor", "Los estudiantes de cuarto medio"], "c": 2, "e": "El manual indica que es responsabilidad de la entidad sostenedora que el plan sea conocido.", "s": [["seg_pise25"]] },
+        { "n": 1, "et": 1, "q": "¿Qué tarea del/la inspector/a menciona la lectura?", "o": ["Mantener despejadas las vías de evacuación y apoyar los simulacros", "Redactar la Ley de Escuelas Protegidas", "Atender médicamente a los heridos", "Aprobar el presupuesto del establecimiento"], "c": 0, "e": "La lectura nombra conocer y mantener despejadas las vías y zonas de seguridad, y apoyar los simulacros.", "s": [["seg_pise25"]] },
+        { "n": 1, "et": 1, "q": "Si no hay cambios en el entorno, ¿cada cuánto se revisa el PISE como mínimo?", "o": ["Cada cinco años", "Solo cuando ocurre un terremoto", "Nunca, porque es permanente", "Una vez al año"], "c": 3, "e": "El manual pide una revisión anual, además de evaluarlo tras cada simulacro o emergencia.", "s": [["seg_pise25"]] }
+      ]
+    },
+    {
+      "et": 3,
+      "t": "Revisión de mochilas paso a paso (Ley 21.827)",
+      "p": [
+        "La Ley 21.827 agregó a la Ley General de Educación la posibilidad de revisar mochilas, bolsos y efectos personales. Solo se aplica si el sostenedor la incorpora al reglamento interno y la comunica a la comunidad. La hace personal del establecimiento expresamente autorizado y capacitado, en lugares designados para eso. Nunca se revisa la ropa que el estudiante lleva puesta.",
+        "Si la revisión es individual, ocurre en un lugar privado y con al menos dos adultos presentes todo el tiempo, uno del equipo de convivencia. Está prohibido pedir al estudiante que se desnude, revisar su cuerpo o hacer la revisión a la fuerza. El reglamento puede permitir pedirle que muestre o vacíe sus bolsillos, sin contacto físico. Si el estudiante tiene discapacidad o es neurodivergente, debe acompañarlo desde antes un profesional del PIE o del equipo de convivencia.",
+        "Al terminar se levanta un registro escrito y firmado. Indica quién es el estudiante, los adultos presentes, los motivos, lo que se encontró y la hora de inicio y de término. Se entrega una copia al estudiante y otra a su madre, padre o apoderado. Si aparece un elemento prohibido, se avisa de inmediato a la familia y a Carabineros o la PDI.",
+        "Si el estudiante se niega, se informa de inmediato al apoderado, que puede venir a revisar. Si el apoderado llega y el estudiante sigue negándose, el apoderado retira las pertenencias y el sostenedor informa a la Oficina Local de la Niñez. Toda revisión activa el Plan de Gestión de Convivencia Educativa del establecimiento."
+      ],
+      "s": [["l21827", "art. 1, nuevo art. 16 J de la LGE"]],
+      "preguntas": [
+        { "n": 1, "et": 3, "q": "Según la lectura, ¿qué nunca se revisa en este procedimiento?", "o": ["La mochila", "Los bolsos", "La ropa que el estudiante lleva puesta", "Los efectos personales"], "c": 2, "e": "La ley permite revisar mochilas, bolsos y efectos personales, pero no la vestimenta.", "s": [["l21827"]] },
+        { "n": 1, "et": 3, "q": "¿Qué dato debe incluir el registro escrito de la revisión?", "o": ["La hora de inicio y de término", "Las notas del estudiante", "La dirección del colegio anterior", "La opinión del curso"], "c": 0, "e": "El registro identifica al estudiante y a los adultos, los motivos, lo hallado y la hora de inicio y término.", "s": [["l21827"]] },
+        { "n": 1, "et": 3, "q": "¿A quiénes se entrega copia del registro de la revisión?", "o": ["Solo al director", "A todo el curso", "A la Superintendencia de inmediato", "Al estudiante y a su madre, padre o apoderado"], "c": 3, "e": "La ley ordena entregar copia al estudiante y a su madre, padre o apoderado.", "s": [["l21827"]] },
+        { "n": 1, "et": 3, "q": "Si el apoderado llega y el estudiante sigue negándose a la revisión, ¿quién informa a la Oficina Local de la Niñez?", "o": ["El profesor jefe", "El sostenedor", "Un compañero de curso", "Carabineros"], "c": 1, "e": "La ley indica que el apoderado retira las pertenencias y el sostenedor informa a la Oficina Local de la Niñez.", "s": [["l21827"]] }
+      ]
+    }
+  ],
+  "preguntas": [
+    { "n": 1, "et": 1, "q": "Según el manual PISE 2025, ¿quién puede asumir las funciones del Comité de Seguridad Escolar?", "o": ["El centro de alumnos por sí solo", "Una empresa externa de guardias", "El consejo escolar, el consejo de educación parvularia o el comité paritario", "La municipalidad sin participación del colegio"], "c": 2, "e": "El manual permite un comité propio o que lo asuma el consejo escolar, el consejo de educación parvularia o el comité paritario.", "s": [["seg_pise25"]] },
+    { "n": 1, "et": 1, "q": "La Ley 21.827 exige que los reglamentos internos prohíban:", "o": ["Vestimentas o accesorios que impidan la identificación facial", "El uso de mochilas", "Las reuniones de apoderados", "Los recreos sin supervisión docente"], "c": 0, "e": "La ley modificó la Ley de Subvenciones para exigir esa prohibición en los reglamentos internos.", "s": [["l21827", "art. 4"]] },
+    { "n": 1, "et": 1, "q": "Según el manual PISE 2025, ¿cuál es el objetivo de la respuesta ante una emergencia?", "o": ["Encontrar culpables", "Suspender las clases por una semana", "Salvar vidas y reducir el impacto en la comunidad afectada", "Evitar avisar a las familias"], "c": 2, "e": "El manual define que la respuesta busca salvar vidas y reducir el impacto en la comunidad.", "s": [["seg_pise25"]] },
+    { "n": 1, "et": 2, "q": "¿En qué cuatro fases organiza la gestión del riesgo el manual PISE 2025?", "o": ["Alerta, castigo, informe y cierre", "Mitigación, preparación, respuesta y recuperación", "Matrícula, clases, evaluación y egreso", "Prevención, sanción, apelación y archivo"], "c": 1, "e": "El manual ordena la gestión del riesgo en mitigación, preparación, respuesta y recuperación.", "s": [["seg_pise25"]] },
+    { "n": 1, "et": 2, "q": "¿Qué función tiene el coordinador o coordinadora de seguridad escolar según el manual PISE 2025?", "o": ["Revisar mochilas a diario", "Calificar los simulacros con nota", "Atender el seguro escolar en el hospital", "Coordinar las acciones internas con los organismos técnicos de respuesta e informar a la autoridad del establecimiento"], "c": 3, "e": "Esa es su función según el manual, además de facilitar el trabajo de los organismos de primera respuesta.", "s": [["seg_pise25"]] },
+    { "n": 1, "et": 3, "q": "Según el manual PISE 2025, ¿cómo puede ser el mapa de riesgos del establecimiento?", "o": ["Un croquis o plano sencillo, con simbología clara y una leyenda visible", "Un informe técnico de 100 páginas", "Una lista de nombres de estudiantes", "Una foto aérea sin símbolos"], "c": 0, "e": "El manual indica que basta un croquis o plano sencillo con simbología clara y leyenda visible, idealmente en formatos accesibles.", "s": [["seg_pise25"]] },
+    { "n": 1, "et": 3, "q": "Tu colegio tiene niveles de prekínder y kínder. Según el manual PISE 2025, ¿qué se debe prever para la evacuación?", "o": ["Que los niños salgan solos al final", "Designar personas adultas que apoyen la evacuación de lactantes y niños pequeños", "Que esperen en la sala hasta que llegue su familia", "Usar el ascensor para ellos"], "c": 1, "e": "El manual pide designar adultos para apoyar la evacuación de lactantes y niños pequeños.", "s": [["seg_pise25"]] },
+    { "n": 2, "et": 4, "q": "Según la Ley 21.827, ¿puede hacerse la revisión de pertenencias de un estudiante con discapacidad si el profesional acompañante se opone de forma fundada?", "o": ["Sí, si lo ordena el inspector", "Sí, si hay dos adultos presentes", "Sí, si el apoderado no contesta", "No, la ley lo impide"], "c": 3, "e": "La ley señala que no puede realizarse contra la oposición fundada del profesional acompañante.", "s": [["l21827", "art. 16 J de la LGE"]] },
+    { "n": 2, "et": 4, "q": "Si el reglamento interno lo contempla, ¿qué se le puede pedir a un estudiante respecto de sus bolsillos?", "o": ["Que los muestre o vacíe, sin contacto físico", "Que un adulto los revise con sus manos", "Que entregue su chaqueta para revisarla en otra sala", "Nada, los bolsillos nunca se mencionan"], "c": 0, "e": "La ley permite pedir mostrar o vaciar los bolsillos, sin contacto físico y nunca de forma forzosa.", "s": [["l21827", "art. 16 J de la LGE"]] },
+    { "n": 2, "et": 4, "q": "Una estudiante usa una prenda que cubre parte del rostro por un motivo religioso justificado. Según la Ley 21.827, ¿aplica la prohibición?", "o": ["Sí, sin excepciones", "Sí, pero solo en los recreos", "No: la prohibición no aplica a necesidades de salud, religiosas u otras debidamente justificadas", "Depende de la opinión del inspector de turno"], "c": 2, "e": "La ley excluye de la prohibición las prendas que responden a necesidades de salud, religiosas u otras justificadas.", "s": [["l21827", "art. 4"]] },
+    { "n": 2, "et": 4, "q": "Según la Ley 21.827, ¿qué deben reportar los sostenedores que usan la revisión de mochilas?", "o": ["Nada, la medida es interna", "Semestralmente a la Seremi, la cantidad de registros y de elementos prohibidos o armas hallados", "Cada día a Carabineros, la lista de mochilas revisadas", "Una vez al año al centro de padres"], "c": 1, "e": "La ley exige un reporte semestral a la Seremi respectiva con esos datos.", "s": [["l21827", "art. 16 J de la LGE"]] }
+  ]
+}
