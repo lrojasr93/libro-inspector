@@ -1,0 +1,580 @@
+{
+ "fichas": [
+  {
+   "et": 2,
+   "t": "Rutinas que dan seguridad",
+   "r": "Momentos estables como el saludo, el círculo inicial o un cuento ayudan a niños y niñas a sentirse seguros ante los cambios. Los adultos acompañan sus emociones con diálogos respetuosos.",
+   "s": [
+    [
+     "parv_trans",
+     "p. 17"
+    ]
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Salidas pedagógicas en el jardín",
+   "r": "El reglamento interno regula las salidas pedagógicas y a terreno. El plan de seguridad las trata como una situación de rutina, con medidas preventivas y responsables definidos antes de salir.",
+   "s": [
+    [
+     "parv_ori_ri",
+     "p. 18 y 22"
+    ]
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Vulneración de derechos: obligación de denunciar",
+   "r": "El reglamento debe tener protocolos de detección, primera acogida e intervención ante vulneraciones de derechos. Los profesionales están obligados a denunciar hechos que puedan constituir delitos sexuales o maltrato. Tu rol: acoger, registrar e informar a dirección.",
+   "s": [
+    [
+     "parv_ori_ri",
+     "p. 24"
+    ]
+   ]
+  },
+  {
+   "et": 4,
+   "t": "Uniforme sin barreras",
+   "r": "Si el jardín tiene uniforme, se compra donde se ajuste al presupuesto familiar, sin marcas ni proveedores exigidos. La dirección puede eximir por causas justificadas y se permiten adaptaciones sensoriales para niños y niñas autistas.",
+   "s": [
+    [
+     "parv_ori_ri",
+     "p. 18"
+    ]
+   ]
+  },
+  {
+   "et": 4,
+   "t": "Faltas de adultos, sin costo para el niño",
+   "r": "Las sanciones se aplican solo a adultos, con debido proceso, y deben estar en el reglamento. En ningún caso pueden consistir en la expulsión. Un incumplimiento de la familia no puede afectar el derecho a la educación del párvulo.",
+   "s": [
+    [
+     "parv_ori_ri",
+     "p. 18, 23 y 24"
+    ]
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "et": 1,
+   "q": "Según las orientaciones sobre transiciones de la Subsecretaría de Educación Parvularia, ¿cómo se expresa la «escolarización» del Nivel Transición?",
+   "o": [
+    "Más juego libre y grupos pequeños",
+    "Más salidas pedagógicas",
+    "Grupos de gran tamaño y menos oportunidades de juego",
+    "Más participación de las familias"
+   ],
+   "c": 2,
+   "e": "Las orientaciones advierten sobre grupos grandes y la reducción del juego en el Nivel Transición.",
+   "s": [
+    [
+     "parv_trans",
+     "p. 4"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "¿Qué mecanismos de comunicación con las familias sugieren las orientaciones para el reglamento interno en educación parvularia?",
+   "o": [
+    "Libreta, correo electrónico y paneles, coherentes con los recursos de las familias",
+    "Solo reuniones presenciales mensuales",
+    "Solo una aplicación pagada",
+    "Solo mensajes de WhatsApp personales de las técnicas"
+   ],
+   "c": 0,
+   "e": "Los mecanismos deben ser coherentes con los recursos de las familias.",
+   "s": [
+    [
+     "parv_ori_ri",
+     "p. 17"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Una niña del nivel medio llega sin el buzo del jardín y la técnica propone dejarla en dirección hasta que lo traigan. ¿Qué corresponde?",
+   "o": [
+    "Dejarla en dirección: la norma es la norma",
+    "Mandarla de vuelta a su casa",
+    "Prestarle ropa solo si la familia paga",
+    "Que participe en la sala y conversar con la familia: el uniforme no puede afectar su derecho a la educación"
+   ],
+   "c": 3,
+   "e": "Un incumplimiento de los adultos no puede afectar el derecho a la educación del párvulo.",
+   "s": [
+    [
+     "parv_ori_ri",
+     "p. 18"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Un apoderado insulta reiteradamente a una técnica del jardín. Según las orientaciones para el reglamento interno, ¿qué medida NO puede aplicarse?",
+   "o": [
+    "Una medida al adulto prevista en el reglamento, con debido proceso",
+    "La expulsión del niño o niña",
+    "Una solicitud de disculpas",
+    "El registro de los hechos"
+   ],
+   "c": 1,
+   "e": "Las sanciones son solo para adultos y en ningún caso pueden consistir en la expulsión.",
+   "s": [
+    [
+     "parv_ori_ri",
+     "p. 23 y 24"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Un niño de 4 años cuenta a una asistente que un adulto de su casa le pega «con el cinturón». ¿Qué corresponde?",
+   "o": [
+    "Esperar a tener más pruebas antes de informar",
+    "Citar al adulto mencionado para aclarar",
+    "Acoger al niño, registrar su relato tal como lo dijo e informar de inmediato a dirección para activar el protocolo, que incluye la denuncia",
+    "Preguntarle varias veces para estar seguros"
+   ],
+   "c": 2,
+   "e": "Ante hechos que pueden constituir maltrato existe obligación de denunciar, y el protocolo busca evitar la victimización secundaria.",
+   "s": [
+    [
+     "parv_ori_ri",
+     "p. 24"
+    ]
+   ]
+  }
+ ],
+ "casos": [
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "Salida al museo con Transición",
+   "intro": "El nivel de Transición saldrá al museo regional en bus. Te piden apoyar la salida con 28 niños y niñas de 5 años.",
+   "pasos": [
+    {
+     "q": "Antes de subir al bus, ¿qué revisas?",
+     "o": [
+      {
+       "t": "Que todos tengan colación.",
+       "p": 1,
+       "f": "Sirve, pero lo esencial es la autorización y la cantidad de adultos responsables."
+      },
+      {
+       "t": "Que cada niño o niña tenga la autorización de su familia y que estén los adultos responsables definidos en el reglamento.",
+       "p": 2,
+       "f": "Las salidas se regulan en el reglamento con medidas preventivas y responsables."
+      },
+      {
+       "t": "Nada: la educadora ya organizó todo.",
+       "p": 0,
+       "f": "Cada adulto que acompaña verifica lo que le toca."
+      }
+     ]
+    },
+    {
+     "q": "En el museo, un niño se queda mirando una vitrina y el grupo avanza. ¿Qué haces?",
+     "o": [
+      {
+       "t": "Lo llamo desde lejos y sigo con el grupo.",
+       "p": 0,
+       "f": "Un niño pequeño no puede quedar fuera de la vista de un adulto."
+      },
+      {
+       "t": "Me quedo con él, aviso a la educadora y contamos de nuevo a todo el grupo.",
+       "p": 2,
+       "f": "Los niños pequeños deben estar supervisados todo el tiempo."
+      },
+      {
+       "t": "Le digo que si se queda atrás no vuelve a salir.",
+       "p": 0,
+       "f": "Las amenazas no son medidas formativas."
+      }
+     ]
+    },
+    {
+     "q": "Al bajar del bus, una niña se cae y se raspa la rodilla. ¿Qué sigue?",
+     "o": [
+      {
+       "t": "La atiendo, aviso a la educadora y, al volver, se informa a la familia y se aplica el protocolo de accidentes.",
+       "p": 2,
+       "f": "El protocolo de accidentes y el seguro escolar también aplican en salidas."
+      },
+      {
+       "t": "La limpio y no lo comento para no preocupar a la familia.",
+       "p": 0,
+       "f": "La familia siempre debe ser informada."
+      },
+      {
+       "t": "La dejo en el bus sola para que descanse.",
+       "p": 0,
+       "f": "Nunca se deja sola a una niña pequeña."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Autorizaciones y adultos responsables antes de salir.",
+    "Supervisión constante y conteo frecuente.",
+    "El protocolo de accidentes aplica fuera del jardín.",
+    "Informar siempre a la familia."
+   ],
+   "s": [
+    [
+     "parv_ori_ri",
+     "p. 18, 21 y 22"
+    ],
+    [
+     "parv_chcc_seg"
+    ],
+    [
+     "ds313",
+     "art. 3"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "titulo": "Un relato en la hora de la muda",
+   "intro": "Durante la muda, una técnica nota moretones en las piernas de un niño de 2 años y medio. El niño dice «papá pega». La técnica te pide ayuda en inspectoría.",
+   "pasos": [
+    {
+     "q": "¿Qué haces primero?",
+     "o": [
+      {
+       "t": "Reviso yo mismo al niño y le saco fotos a las marcas.",
+       "p": 0,
+       "f": "No corresponde exponer al niño a nuevas revisiones: se evita la victimización secundaria."
+      },
+      {
+       "t": "Pido a la técnica que escriba lo que vio y lo que dijo el niño, con sus palabras, e informo de inmediato a dirección.",
+       "p": 2,
+       "f": "Se registra el relato textual y se activa el protocolo."
+      },
+      {
+       "t": "Le pregunto al niño varias veces qué pasó.",
+       "p": 0,
+       "f": "Interrogar puede dañar y contaminar el relato."
+      }
+     ]
+    },
+    {
+     "q": "Dirección activa el protocolo. ¿Qué haces durante la jornada?",
+     "o": [
+      {
+       "t": "Mantener al niño acompañado por adultos de confianza durante la jornada.",
+       "p": 2,
+       "f": "Es parte de la acogida."
+      },
+      {
+       "t": "Llamar al padre para pedirle explicaciones antes de que se haga la denuncia.",
+       "p": 0,
+       "f": "Alertar al presunto agresor puede poner en riesgo al niño."
+      },
+      {
+       "t": "Esperar a que la familia venga a la reunión de apoderados.",
+       "p": 0,
+       "f": "La obligación de denunciar no espera."
+      }
+     ]
+    },
+    {
+     "q": "Una semana después, otra apoderada te pregunta si es cierto que «hay un niño maltratado». ¿Qué respondes?",
+     "o": [
+      {
+       "t": "Le cuento lo que sé para que esté tranquila.",
+       "p": 0,
+       "f": "La información del caso es confidencial."
+      },
+      {
+       "t": "Le digo que no puedo hablar de otros niños y que cualquier inquietud la canalice con dirección.",
+       "p": 2,
+       "f": "Se resguarda la privacidad del niño y su familia."
+      },
+      {
+       "t": "Le digo que no es nada grave.",
+       "p": 1,
+       "f": "Evita el tema, pero no debes dar información, ni siquiera para minimizar."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Registrar el relato textual, sin interrogar.",
+    "Informar de inmediato a dirección.",
+    "No alertar al presunto agresor.",
+    "Confidencialidad."
+   ],
+   "s": [
+    [
+     "parv_ori_ri",
+     "p. 24"
+    ],
+    [
+     "l21719"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "Sin buzo y sin colación",
+   "intro": "Una niña de 3 años llega varios días seguidos sin el buzo del jardín y sin colación. La educadora te pide ayuda para hablar con la familia.",
+   "pasos": [
+    {
+     "q": "Hoy llegó otra vez sin buzo. ¿Qué haces?",
+     "o": [
+      {
+       "t": "La dejo en dirección hasta que la retiren.",
+       "p": 0,
+       "f": "El incumplimiento de los adultos no puede afectar su derecho a la educación."
+      },
+      {
+       "t": "Que entre a la sala como cualquier día, y registro la situación para conversarla con la familia.",
+       "p": 2,
+       "f": "La niña participa normalmente y se aborda con la familia."
+      },
+      {
+       "t": "Le presto ropa y anoto una falta grave a la familia.",
+       "p": 1,
+       "f": "Prestar ropa ayuda, pero no corresponde una sanción sin conversar."
+      }
+     ]
+    },
+    {
+     "q": "La madre cuenta que no le alcanza para comprar el buzo. ¿Qué le dices?",
+     "o": [
+      {
+       "t": "Que debe comprarlo en la tienda del jardín igual.",
+       "p": 0,
+       "f": "No se puede exigir un proveedor."
+      },
+      {
+       "t": "Que puede comprarlo donde se ajuste a su presupuesto y que puede pedir a dirección una exención por causa justificada.",
+       "p": 2,
+       "f": "Así lo señalan las orientaciones para el reglamento interno."
+      },
+      {
+       "t": "Que mande a la niña con cualquier ropa, sin informar a nadie.",
+       "p": 1,
+       "f": "Es una salida práctica, pero conviene canalizarla formalmente con dirección."
+      }
+     ]
+    },
+    {
+     "q": "Además, la niña sigue llegando sin colación y con signos de poca higiene. ¿Qué haces?",
+     "o": [
+      {
+       "t": "Informo a la educadora y a dirección para evaluar apoyos y, si corresponde, activar el protocolo de vulneración de derechos.",
+       "p": 2,
+       "f": "Las necesidades básicas no cubiertas pueden ser una señal de vulneración que el equipo debe evaluar."
+      },
+      {
+       "t": "Le comento a otras familias para ver si pueden ayudar.",
+       "p": 0,
+       "f": "Se resguarda la privacidad de la familia."
+      },
+      {
+       "t": "Le reto a la madre en la entrada para que cambie.",
+       "p": 0,
+       "f": "El trato con las familias es respetuoso y por canales formales."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "El uniforme no limita el derecho a la educación.",
+    "Sin marca ni proveedor obligatorio; exención por causa justificada.",
+    "Necesidades básicas no cubiertas: informar al equipo.",
+    "Privacidad de la familia."
+   ],
+   "s": [
+    [
+     "parv_ori_ri",
+     "p. 18 y 24"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "Una cuenta en la nariz",
+   "intro": "En el nivel medio, los niños hacen collares con cuentas. La educadora te llama: un niño de 3 años se metió una cuenta en la nariz y está tranquilo.",
+   "pasos": [
+    {
+     "q": "¿Qué haces?",
+     "o": [
+      {
+       "t": "Intento sacarla con unas pinzas.",
+       "p": 0,
+       "f": "No se intenta sacar un objeto atascado: puede empujarse más adentro."
+      },
+      {
+       "t": "Le pido que sople fuerte por la boca.",
+       "p": 0,
+       "f": "No es lo indicado y puede hacer que la aspire."
+      },
+      {
+       "t": "No intento sacarla, lo mantengo tranquilo y acompañado, y aviso a dirección y a la familia para que reciba atención médica.",
+       "p": 2,
+       "f": "Un objeto atascado en la nariz lo saca personal de salud."
+      }
+     ]
+    },
+    {
+     "q": "La familia tardará en llegar. ¿Qué haces mientras?",
+     "o": [
+      {
+       "t": "Lo dejo jugar solo en un rincón.",
+       "p": 0,
+       "f": "Debe estar vigilado todo el tiempo."
+      },
+      {
+       "t": "Un adulto se queda con él observando cómo respira y se aplica el protocolo de accidentes.",
+       "p": 2,
+       "f": "Supervisión constante y protocolo de accidentes."
+      },
+      {
+       "t": "Le doy de comer para distraerlo.",
+       "p": 1,
+       "f": "Distraerlo ayuda, pero no corresponde dar comida mientras tiene un objeto en la nariz."
+      }
+     ]
+    },
+    {
+     "q": "¿Qué mejora propones para la actividad?",
+     "o": [
+      {
+       "t": "Revisar los materiales: piezas pequeñas solo con supervisión cercana y guardadas fuera de su alcance.",
+       "p": 2,
+       "f": "Revisar periódicamente juguetes y materiales previene accidentes."
+      },
+      {
+       "t": "Prohibir para siempre las actividades manuales.",
+       "p": 1,
+       "f": "Reduce el riesgo, pero quita oportunidades de aprendizaje."
+      },
+      {
+       "t": "Ninguna: fue un hecho aislado.",
+       "p": 0,
+       "f": "Cada accidente sirve para prevenir el siguiente."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "No intentar sacar el objeto.",
+    "Atención médica y aviso a la familia.",
+    "Supervisión constante.",
+    "Revisar materiales con piezas pequeñas."
+   ],
+   "s": [
+    [
+     "parv_chcc_pa"
+    ],
+    [
+     "parv_chcc_seg"
+    ],
+    [
+     "parv_ori_ri",
+     "p. 21"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "titulo": "Mediodía de calor en el patio",
+   "intro": "Es diciembre y el nivel medio juega en el patio a mediodía. Un niño de 4 años está decaído, muy colorado y caliente al tacto.",
+   "pasos": [
+    {
+     "q": "¿Qué haces primero?",
+     "o": [
+      {
+       "t": "Lo llevo a la sombra, lo refresco y aviso a la educadora y a dirección.",
+       "p": 2,
+       "f": "Un niño sobreexpuesto al sol se enfría y se gestiona atención."
+      },
+      {
+       "t": "Le digo que se siente en el patio hasta que se le pase.",
+       "p": 0,
+       "f": "Seguir al sol empeora la situación."
+      },
+      {
+       "t": "Le doy un medicamento para la fiebre.",
+       "p": 0,
+       "f": "No se dan medicamentos sin receta ni protocolo."
+      }
+     ]
+    },
+    {
+     "q": "Sigue decaído y casi no habla. ¿Qué haces?",
+     "o": [
+      {
+       "t": "Espero que llegue la familia en la tarde.",
+       "p": 0,
+       "f": "Con un niño decaído por calor la atención es urgente."
+      },
+      {
+       "t": "Le doy agua y espero media hora a ver si mejora.",
+       "p": 1,
+       "f": "Hidratar ayuda si está alerta, pero no reemplaza la atención de urgencia."
+      },
+      {
+       "t": "Se gestiona atención de urgencia, se avisa a la familia y se aplica el protocolo de accidentes.",
+       "p": 2,
+       "f": "Ante golpe de calor se necesita atención médica urgente."
+      }
+     ]
+    },
+    {
+     "q": "¿Qué propones para los días de calor?",
+     "o": [
+      {
+       "t": "Mantener los juegos al sol porque los niños necesitan moverse.",
+       "p": 0,
+       "f": "Hay que proteger del sol sin quitar el juego."
+      },
+      {
+       "t": "Preferir la sombra a mediodía, ofrecer agua con frecuencia y pedir a las familias filtro solar para el juego al aire libre.",
+       "p": 2,
+       "f": "Con calor los niños necesitan más líquido y protección solar."
+      },
+      {
+       "t": "Suspender todo juego al aire libre hasta marzo.",
+       "p": 1,
+       "f": "Reduce el riesgo, pero el juego al aire libre es valioso."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Sombra y enfriar.",
+    "Golpe de calor: atención urgente.",
+    "Sin medicamentos sin receta.",
+    "Prevención: sombra, agua y protector solar."
+   ],
+   "s": [
+    [
+     "parv_chcc_pa"
+    ],
+    [
+     "parv_chcc_seg"
+    ],
+    [
+     "parv_ori_ri",
+     "p. 19 y 21"
+    ]
+   ]
+  }
+ ]
+}

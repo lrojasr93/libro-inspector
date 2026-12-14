@@ -1,0 +1,97 @@
+{
+  "fuentes": {
+    "l21303": { "n": "Ley 21.303, modifica la Ley 20.422 para promover el uso de la lengua de señas (2021)", "org": "BCN · Ley Chile", "u": "https://www.bcn.cl/leychile/navegar?idNorma=1154963" },
+    "fis_visual": { "n": "Guía de apoyo técnico-pedagógico: NEE asociadas a discapacidad visual (Educación Parvularia, 2007)", "org": "Mineduc · Educación Especial", "u": "https://especial.mineduc.cl/wp-content/uploads/sites/31/2016/08/GuiaVisual.pdf" },
+    "fis_motora": { "n": "Guía de apoyo técnico-pedagógico: NEE asociadas a discapacidad motora (Educación Parvularia, 2007)", "org": "Mineduc · Educación Especial", "u": "https://especial.mineduc.cl/wp-content/uploads/sites/31/2016/08/GuiaMotora.pdf" },
+    "fis_sordos": { "n": "Orientaciones técnicas para establecimientos educacionales con estudiantes sordos (2022)", "org": "Mineduc · Educación Especial", "u": "https://especial.mineduc.cl/wp-content/uploads/sites/31/2022/04/OrientacionesEstablecimientosEstudiantesSordos2022-DIGITAL.pdf" },
+    "fis_senadis": { "n": "Medidas de accesibilidad e inclusión para personas con discapacidad", "org": "SENADIS", "u": "https://www.senadis.gob.cl/descarga/i/3408/documento" },
+    "fis_lenguaje": { "n": "Recomendaciones para el uso del lenguaje en discapacidad", "org": "SENADIS", "u": "https://www.senadis.gob.cl/resources/upload/documento/0357e697e6fbfb0c72ce70019afd43fb.pdf" },
+    "fis_emerg": { "n": "Recomendaciones para desarrollar planes de emergencia y evacuación en organismos públicos (2026)", "org": "SENADIS", "u": "https://www.senadis.gob.cl/descarga/i/8213/documento" }
+  },
+  "fichas": [
+    { "t": "Baja visión y ceguera", "r": "Para el Decreto 170, la baja visión permite una visión funcional con ayudas ópticas. La ceguera es una visión igual o menor a 0,05 en el mejor ojo, con la mejor corrección.", "s": [["d170", "art. 68"]] },
+    { "t": "Hipoacusia y sordera", "r": "La discapacidad auditiva incluye la hipoacusia (pérdida parcial) y la sordera (pérdida severa o total). La ley describe a la persona sorda como eminentemente visual, con derecho a la lengua de señas.", "s": [["d170", "art. 77"], ["l20422", "art. 6 letra h"]] },
+    { "t": "Lengua de señas chilena (LSCh)", "r": "La Ley 21.303 define la LSCh como lengua natural, originaria y patrimonio intangible de las personas sordas, y el Estado reconoce su carácter de lengua oficial de ellas. En su educación, la LSCh es la primera lengua y el español escrito la segunda.", "s": [["l21303"], ["l20422", "arts. 26 y 34"]] },
+    { "t": "Accesibilidad y diseño universal", "r": "Accesibilidad universal: que entornos, productos y servicios puedan ser usados y comprendidos por todas las personas. Diseño universal: pensarlos desde el origen para que los use la mayor cantidad posible de personas.", "s": [["l20422", "art. 3"]] },
+    { "t": "Guiar a una persona ciega", "r": "Preséntate con tu nombre y función. Ofrécele tu brazo, sin tomar el suyo, porque pierde estabilidad. Háblale a ella, no a su acompañante. Ante un peligro, usa una orden clara: «alto, no siga».", "s": [["fis_senadis"]] },
+    { "t": "Hablar con una persona sorda", "r": "Ubícate frente a ella, con tu rostro iluminado, y no subas el tono si no te lo pide. Para llamar su atención, usa un toque suave. Si usa LSCh, apóyate en un intérprete o en notas escritas.", "s": [["fis_senadis"], ["fis_emerg"]] },
+    { "t": "Usuario/a de silla de ruedas", "r": "Pregunta si necesita ayuda y cómo prefiere recibirla. No te apoyes en su silla ni la muevas sin su permiso. Para conversar, inclínate y quédate a su mismo nivel.", "s": [["fis_senadis"]] },
+    { "t": "Entorno ordenado y seguro", "r": "Mantén estables los muebles y avisa antes cualquier cambio. Los espacios deben estar iluminados y señalizados, y las escaleras deben tener pasamanos y gomas antideslizantes. Retira los objetos peligrosos del suelo.", "s": [["fis_visual"], ["fis_motora"]] },
+    { "t": "Palabras que sí y que no", "r": "Di «persona sorda», no «sordomudo». Di «persona ciega», no «no vidente». Di «persona usuaria de silla de ruedas», no «confinada a una silla». Evita «minusválido», «sufre de» o «padece».", "s": [["fis_lenguaje"]] }
+  ],
+  "preguntas": [
+    { "n": 1, "q": "¿Cómo se guía correctamente a un estudiante ciego?", "o": ["Tomándolo del brazo y llevándolo", "Ofreciéndole tu brazo, sin tomar el suyo", "Empujándolo suavemente por la espalda", "Tomando su bastón para dirigirlo"], "c": 1, "e": "Senadis indica ofrecer el brazo y no tomar el de la persona, porque pierde estabilidad.", "s": [["fis_senadis"]] },
+    { "n": 1, "q": "Un estudiante sordo lee los labios. ¿Cómo le hablas?", "o": ["De espaldas, mientras escribes en la pizarra", "Subiendo mucho el volumen de la voz", "Cara a cara, con tu rostro iluminado", "Solo a través de su compañero de banco"], "c": 2, "e": "Necesita ver tus labios; subir la voz no ayuda si no lo pide.", "s": [["fis_senadis"]] },
+    { "n": 1, "q": "Ves a un estudiante usuario de silla de ruedas detenido frente a una puerta pesada. ¿Qué haces?", "o": ["Empujas la silla de inmediato", "Te apoyas en la silla mientras abres la puerta", "Le hablas de pie a su acompañante", "Le preguntas si necesita ayuda y cómo prefiere que lo ayudes"], "c": 3, "e": "Siempre se pregunta antes de ayudar y no se mueve la silla sin permiso.", "s": [["fis_senadis"]] },
+    { "n": 1, "q": "¿Qué término recomienda Senadis?", "o": ["Sordomudo", "No vidente", "Persona sorda", "Minusválido"], "c": 2, "e": "Las personas sordas no son necesariamente mudas; se recomienda «persona sorda».", "s": [["fis_lenguaje"]] },
+    { "n": 1, "q": "Un estudiante ciego camina hacia un desnivel. ¿Cómo le avisas?", "o": ["Con una orden clara, como «alto, no siga»", "Gritando «¡cuidado!»", "Haciéndole señas con la mano", "Tirándolo bruscamente del brazo"], "c": 0, "e": "Senadis recomienda una orden clara en vez de exclamaciones que no indican qué hacer.", "s": [["fis_senadis"]] },
+    { "n": 1, "q": "Se reorganizan los muebles de la sala de un estudiante ciego. ¿Qué corresponde?", "o": ["No decirle nada para que se acostumbre", "Pedir que un compañero lo lleve siempre de la mano", "Avisarle antes y hacer con él un recorrido por la sala", "Pedirle que no se mueva de su puesto"], "c": 2, "e": "La guía Mineduc pide mantener estables los muebles, avisar los cambios y guiar un recorrido.", "s": [["fis_visual"]] },
+    { "n": 2, "q": "¿Qué establece la Ley 21.303?", "o": ["Crea el Programa de Integración Escolar", "Reconoce la LSCh como lengua oficial de las personas sordas y la fija como primera lengua en su educación", "Obliga a todos los estudiantes a aprender braille", "Cierra las escuelas especiales"], "c": 1, "e": "La ley modificó la Ley 20.422 para promover y reconocer la lengua de señas chilena.", "s": [["l21303"]] },
+    { "n": 2, "q": "Según la Ley 20.422, la accesibilidad universal es:", "o": ["Que solo las personas con discapacidad usen los espacios adaptados", "Que cada familia pague las adecuaciones de su hijo", "Que el colegio tenga un baño exclusivo para personas con discapacidad", "Que entornos, productos y servicios puedan ser usados y comprendidos por todas las personas"], "c": 3, "e": "Es uno de los principios del artículo 3 de la ley.", "s": [["l20422", "art. 3"]] },
+    { "n": 2, "q": "En una evacuación, ¿qué recomienda Senadis respecto de un estudiante usuario de silla de ruedas?", "o": ["No manipular su silla sin autorización y asegurar el traslado de sus ayudas técnicas", "Dejar su silla atrás siempre", "Separarlo de su acompañante para avanzar más rápido", "Esperar a que salgan todos antes de ocuparse de él"], "c": 0, "e": "Senadis pide no mover ayudas técnicas sin autorización, no separar a la persona de quien la acompaña y darle atención preferente.", "s": [["fis_emerg"]] }
+  ],
+  "casos": [
+    {
+      "n": 1,
+      "titulo": "Primer día de Antonia",
+      "intro": "Antonia, de 5° básico, tiene baja visión y llega hoy al colegio. Para salir al patio hay que bajar una escalera. Te piden recibirla en inspectoría.",
+      "pasos": [
+        { "q": "¿Cómo la recibes?", "o": [
+          { "t": "Te presentas con tu nombre y función, y le ofreces recorrer juntas los espacios que usará.", "p": 2, "f": "Bien: identificarte y recorrer el lugar le da seguridad para moverse." },
+          { "t": "Le entregas un plano impreso del colegio.", "p": 1, "f": "Ayuda poco si no está en un formato accesible; mejor un recorrido guiado." },
+          { "t": "Le pides a un compañero que la lleve de la mano todo el día.", "p": 0, "f": "Limita su autonomía sin preguntarle qué necesita." }
+        ] },
+        { "q": "Llegan a la escalera. ¿Qué haces?", "o": [
+          { "t": "Le dices «por aquí» y señalas con la mano.", "p": 1, "f": "Las señas visuales no le sirven; describe con palabras." },
+          { "t": "La tomas del brazo y bajas rápido.", "p": 0, "f": "Tomarla del brazo le quita estabilidad." },
+          { "t": "Le ofreces tu brazo, sin tomar el suyo, y le describes la escalera y el pasamanos.", "p": 2, "f": "Correcto: así se guía de forma segura." }
+        ] },
+        { "q": "Notas que la escalera no tiene gomas antideslizantes y hay mochilas en el suelo del pasillo. ¿Qué haces?", "o": [
+          { "t": "Informas a dirección y al encargado de seguridad para corregir esas barreras, y pides despejar el paso.", "p": 2, "f": "Bien: eliminar barreras del entorno previene accidentes para todos." },
+          { "t": "Solo le dices a Antonia que tenga cuidado.", "p": 1, "f": "Advertirle está bien, pero la barrera sigue ahí." },
+          { "t": "Le prohíbes salir al patio en los recreos.", "p": 0, "f": "La excluye en vez de quitar la barrera." }
+        ] }
+      ],
+      "claves": ["Presentarse y hacer un recorrido guiado", "Ofrecer el brazo y describir con palabras", "Eliminar barreras del entorno", "Favorecer la autonomía, no la dependencia"],
+      "s": [["fis_senadis"], ["fis_visual"], ["l20422", "art. 28"]]
+    },
+    {
+      "n": 2,
+      "titulo": "Simulacro en el segundo piso",
+      "intro": "Durante un simulacro del Plan Integral de Seguridad Escolar suena una alarma solo sonora. En el segundo piso están Benjamín, estudiante sordo usuario de LSCh, y Martina, que usa silla de ruedas y tiene una asistente.",
+      "pasos": [
+        { "q": "Benjamín sigue trabajando, no escuchó la alarma. ¿Qué haces?", "o": [
+          { "t": "Le gritas desde la puerta que salga.", "p": 0, "f": "No puede oírte; el aviso debe ser visual." },
+          { "t": "Te acercas, lo contactas con un toque suave, te pones frente a él y le indicas con señas o una nota que deben evacuar.", "p": 2, "f": "Correcto: contacto suave, de frente y por un canal visual." },
+          { "t": "Le pides a un compañero que le avise y sigues con el resto.", "p": 1, "f": "Puede funcionar, pero no te aseguras de que entendió." }
+        ] },
+        { "q": "Martina debe evacuar. ¿Qué haces?", "o": [
+          { "t": "Separas a Martina de su asistente para que todo sea más rápido.", "p": 0, "f": "Senadis indica no separar a la persona de quien la acompaña." },
+          { "t": "Le pides que espere a que salgan todos para no interrumpir.", "p": 1, "f": "Debe tener atención preferente, no quedar al final." },
+          { "t": "Sigues el plan acordado para ella, le preguntas cómo prefiere ser apoyada y no manipulas su silla sin su permiso.", "p": 2, "f": "Bien: plan previo, consulta a la persona y respeto por su ayuda técnica." }
+        ] },
+        { "q": "Terminado el simulacro, ¿qué haces?", "o": [
+          { "t": "Reportas al encargado de seguridad que la alarma es solo sonora y propones alertas visuales e incluir a estos estudiantes en el plan con apoyos definidos.", "p": 2, "f": "Correcto: los simulacros sirven para medir si las alertas y la evacuación son accesibles." },
+          { "t": "Lo comentas de pasada con un colega.", "p": 1, "f": "Si no se reporta, el plan no mejora." },
+          { "t": "Propones que en los próximos simulacros ellos se queden en la sala.", "p": 0, "f": "Los excluye y los deja en riesgo en una emergencia real." }
+        ] }
+      ],
+      "claves": ["Avisos por varios canales, incluidos los visuales", "Contacto suave y de frente con estudiantes sordos", "Atención preferente y no separar a la persona de su apoyo", "Reportar fallas para mejorar el plan de seguridad"],
+      "s": [["fis_emerg"], ["pise"], ["fis_senadis"]]
+    }
+  ],
+  "vf": [
+    { "a": "Las personas sordas son necesariamente mudas; por eso se dice «sordomudo».", "v": false, "e": "Senadis aclara que no son necesariamente mudas y recomienda «persona sorda».", "s": [["fis_lenguaje"]] },
+    { "a": "Para el Decreto 170, la discapacidad auditiva incluye la hipoacusia y la sordera.", "v": true, "e": "El decreto distingue pérdida parcial (hipoacusia) y severa o total (sordera).", "s": [["d170", "art. 77"]] },
+    { "a": "La Ley 21.303 reconoce la lengua de señas chilena como lengua oficial de las personas sordas.", "v": true, "e": "La ley reemplazó el artículo 26 de la Ley 20.422 con ese reconocimiento.", "s": [["l21303"]] },
+    { "a": "Se puede mover la silla de ruedas de un estudiante sin preguntarle si se nota apurado.", "v": false, "e": "No se mueve la silla sin permiso; primero se pregunta si necesita ayuda y cómo.", "s": [["fis_senadis"]] },
+    { "a": "Para guiar a una persona ciega conviene tomarla firmemente del brazo.", "v": false, "e": "Se ofrece el brazo propio; tomar el suyo le quita estabilidad.", "s": [["fis_senadis"]] },
+    { "a": "Mantener estables los muebles de la sala da seguridad a un estudiante ciego.", "v": true, "e": "La guía Mineduc lo recomienda y pide avisar cualquier cambio.", "s": [["fis_visual"]] },
+    { "a": "Los edificios de uso público deben ser accesibles y utilizables sin dificultad, en especial por personas con movilidad reducida.", "v": true, "e": "Así lo establece el artículo 28 de la Ley 20.422.", "s": [["l20422", "art. 28"]] },
+    { "a": "En una emergencia se puede separar a una persona con discapacidad de su perro de asistencia para evacuar más rápido.", "v": false, "e": "Senadis indica que no se debe separar a la persona de su cuidador ni de su perro de asistencia.", "s": [["fis_emerg"]] }
+  ],
+  "orden": [
+    { "t": "Ordena los pasos para guiar a un estudiante ciego a otro lugar del colegio.", "pasos": ["Identificarte con tu nombre y función", "Preguntarle si necesita ayuda", "Ofrecerle tu brazo, sin tomar el suyo", "Avanzar describiendo el recorrido y los obstáculos", "Al llegar, describirle los elementos del lugar"], "e": "La persona debe saber quién la ayuda y aceptar la ayuda antes del contacto; la descripción le da seguridad.", "s": [["fis_senadis"], ["fis_emerg"], ["fis_visual"]] },
+    { "t": "Ordena los pasos para avisar una evacuación a un estudiante sordo.", "pasos": ["Llamar su atención con un toque suave", "Ubicarte frente a él, con tu rostro visible", "Dar el mensaje con señas, nota escrita o intérprete de LSCh", "Comprobar que entendió", "Acompañarlo a la zona de seguridad"], "e": "Primero se capta su atención por un canal visual o táctil; luego se entrega y verifica el mensaje.", "s": [["fis_emerg"], ["fis_senadis"]] }
+  ]
+}

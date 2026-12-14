@@ -1,0 +1,356 @@
+{
+ "fuentes": {},
+ "etapas": {
+  "f1": 1,
+  "f8": 1,
+  "f13": 1,
+  "f20": 1,
+  "f2": 2,
+  "f3": 2,
+  "f80": 2,
+  "f81": 2,
+  "f5": 3,
+  "f46": 3,
+  "f14": 4,
+  "f82": 4,
+  "p8": 1,
+  "p45": 1,
+  "p46": 1,
+  "p2": 2,
+  "p3": 2,
+  "p43": 2,
+  "p1": 3,
+  "p42": 3,
+  "p49": 3,
+  "p71": 3,
+  "p10": 4,
+  "p72": 4,
+  "p73": 4,
+  "p74": 4,
+  "c4": 3,
+  "c5": 3,
+  "c13": 4,
+  "r1": 2,
+  "r2": 2,
+  "r6": 2,
+  "r9": 3,
+  "r10": 3,
+  "r3": 4,
+  "r4": 4,
+  "r5": 4,
+  "r7": 4,
+  "r8": 4
+ },
+ "lecturas": [
+  {
+   "et": 1,
+   "t": "La inspectoría dentro del sistema escolar",
+   "p": [
+    "El/la inspector/a apoya el funcionamiento diario del colegio o liceo. Controla asistencia, atrasos y retiros, cuida recreos, entrada y salida, atiende apoderados y da la primera respuesta ante incidentes. No actúa por intuición: todo lo hace siguiendo el reglamento interno del establecimiento.",
+    "La base legal es la Ley General de Educación (LGE), cuyo texto vigente está en el DFL 2 de 2009. Desde julio de 2026, la Ley 21.809 incorporó a la LGE las reglas de convivencia educativa: deberes de buen trato, un equipo de convivencia liderado por un/a coordinador/a y reglas para los procedimientos ante faltas. En agosto de 2026, la Ley 21.827 sumó medidas de seguridad y orden, como la posibilidad de regular la revisión de mochilas.",
+    "El reglamento interno baja esas leyes a la realidad de cada colegio. Contiene normas, faltas, medidas, procedimientos y protocolos. Se entrega a las familias al matricular y sus cambios se informan durante el año. La Circular 482 de la Superintendencia sigue vigente y da las instrucciones sobre estos reglamentos en básica y media.",
+    "Dos instituciones vigilan el sistema. La Superintendencia de Educación fiscaliza que se cumpla la normativa. La Agencia de Calidad evalúa y orienta. Ambas forman parte del Sistema Nacional de Aseguramiento de la Calidad, regulado por la Ley 20.529. Para el/la inspector/a esto tiene un efecto concreto: lo que registra y cómo actúa puede ser revisado en una fiscalización. Por eso necesita conocer el reglamento y aplicarlo tal como está escrito."
+   ],
+   "s": [
+    [
+     "lge"
+    ],
+    [
+     "l21809"
+    ],
+    [
+     "l21827"
+    ],
+    [
+     "c482"
+    ],
+    [
+     "l20529"
+    ]
+   ],
+   "preguntas": [
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿dónde está el texto vigente de la Ley General de Educación?",
+     "o": [
+      "En la Ley 21.827",
+      "En el DFL 2 de 2009",
+      "En la Circular 482",
+      "En el Estatuto Docente"
+     ],
+     "c": 1,
+     "e": "La lectura indica que el texto vigente de la LGE está en el DFL 2 de 2009.",
+     "s": [
+      [
+       "lge"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "¿Qué incorporó la Ley 21.809 a la LGE, según la lectura?",
+     "o": [
+      "Las reglas sobre uniforme escolar",
+      "Las reglas de subvenciones",
+      "Las reglas de convivencia educativa",
+      "Las reglas del seguro escolar"
+     ],
+     "c": 2,
+     "e": "La Ley 21.809 incorporó a la LGE las reglas de convivencia educativa desde julio de 2026.",
+     "s": [
+      [
+       "l21809"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿qué documento baja las leyes a la realidad de cada colegio?",
+     "o": [
+      "El reglamento interno",
+      "El libro de clases",
+      "El acta de matrícula",
+      "El horario de turnos"
+     ],
+     "c": 0,
+     "e": "El reglamento interno contiene las normas, faltas, medidas, procedimientos y protocolos de cada establecimiento.",
+     "s": [
+      [
+       "c482"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "¿Por qué el/la inspector/a necesita conocer el reglamento y aplicarlo tal como está escrito?",
+     "o": [
+      "Porque así puede crear sus propias sanciones",
+      "Porque la Agencia de Calidad lo contrata",
+      "Porque reemplaza al director cuando falta",
+      "Porque lo que registra y cómo actúa puede ser revisado en una fiscalización"
+     ],
+     "c": 3,
+     "e": "La Superintendencia fiscaliza el cumplimiento de la normativa, y eso incluye lo que hace y registra inspectoría.",
+     "s": [
+      [
+       "l20529"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Revisión de mochilas paso a paso",
+   "p": [
+    "La Ley 21.827 permite que el reglamento interno regule la revisión de mochilas y efectos personales de los estudiantes. Solo se puede aplicar cuando el colegio la incorporó a su reglamento y la comunicó a la comunidad. La realiza únicamente el personal expresamente autorizado y capacitado para eso, en los lugares designados.",
+    "Durante la revisión se evita todo contacto físico y toda exposición innecesaria. Está prohibido pedir al estudiante que se desnude y revisar su cuerpo o la ropa que lleva puesta. La revisión no puede hacerse a la fuerza. Si es una revisión excepcional e individual, deben estar presentes todo el tiempo al menos dos adultos del establecimiento, y uno de ellos debe integrar el equipo de convivencia. Se levanta un acta escrita y firmada.",
+    "Si el estudiante se niega, no se le obliga. El colegio avisa de inmediato a sus padres o apoderados, que deben venir para hacer la revisión. Mientras tanto, el estudiante espera en un espacio adecuado, distinto de la sala de clases. Si la negativa sigue, el apoderado retira las pertenencias y el sostenedor informa a la Oficina Local de la Niñez.",
+    "Si aparecen objetos prohibidos, se comunica de inmediato a los padres o apoderados y a Carabineros o la PDI. El/la inspector/a no interroga ni investiga por su cuenta: registra lo ocurrido con hechos y deriva al equipo directivo y de convivencia según el protocolo. Además, el sostenedor reporta cada semestre a la Seremi de Educación cuántas revisiones se hicieron y qué elementos prohibidos se encontraron."
+   ],
+   "s": [
+    [
+     "l21827",
+     "art. 1, nuevo art. 16 J de la LGE; art. transitorio"
+    ]
+   ],
+   "preguntas": [
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, ¿quién puede revisar mochilas en el colegio?",
+     "o": [
+      "Cualquier funcionario que esté de turno",
+      "Solo el personal expresamente autorizado y capacitado",
+      "El presidente del centro de padres",
+      "Los mismos compañeros de curso"
+     ],
+     "c": 1,
+     "e": "La Ley 21.827 reserva la revisión al personal expresamente autorizado y capacitado.",
+     "s": [
+      [
+       "l21827",
+       "art. 16 J LGE"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "En una revisión excepcional e individual, ¿quiénes deben estar presentes?",
+     "o": [
+      "Solo el/la inspector/a de turno",
+      "El estudiante y un compañero que haga de testigo",
+      "Un carabinero y el profesor jefe",
+      "Al menos dos adultos del establecimiento, uno del equipo de convivencia"
+     ],
+     "c": 3,
+     "e": "La ley exige la presencia permanente de al menos dos adultos, uno del equipo de convivencia.",
+     "s": [
+      [
+       "l21827",
+       "art. 16 J LGE"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Si un estudiante mantiene su negativa a la revisión, ¿qué ocurre según la lectura?",
+     "o": [
+      "El apoderado retira las pertenencias y el sostenedor informa a la Oficina Local de la Niñez",
+      "Se revisa la mochila a la fuerza",
+      "Se expulsa al estudiante ese mismo día",
+      "Se deja la mochila en la sala sin avisar a nadie"
+     ],
+     "c": 0,
+     "e": "Ante una negativa persistente, el apoderado retira las pertenencias y el sostenedor informa a la Oficina Local de la Niñez.",
+     "s": [
+      [
+       "l21827",
+       "art. 16 J LGE"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "¿A quién reporta el sostenedor cada semestre el número de revisiones realizadas?",
+     "o": [
+      "A la Defensoría de la Niñez",
+      "Al centro de alumnos",
+      "A la Seremi de Educación",
+      "Al Servicio de Registro Civil"
+     ],
+     "c": 2,
+     "e": "La Ley 21.827 obliga al sostenedor a reportar semestralmente a la Seremi respectiva.",
+     "s": [
+      [
+       "l21827",
+       "art. 16 J LGE"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "et": 1,
+   "q": "¿Qué ley de agosto de 2026, conocida como «Escuelas Protegidas», agregó medidas de seguridad, orden y respeto para la comunidad educativa?",
+   "o": [
+    "Ley 21.128",
+    "Ley 20.845",
+    "Ley 21.643",
+    "Ley 21.827"
+   ],
+   "c": 3,
+   "e": "La Ley 21.827 «Escuelas Protegidas» es de agosto de 2026 y trata la seguridad, el orden y el respeto en la comunidad educativa.",
+   "s": [
+    [
+     "l21827"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Según la definición de la Ley 21.809, ¿qué rasgo distingue al acoso escolar?",
+   "o": [
+    "Que ocurra solo dentro de la sala",
+    "Que sea una agresión u hostigamiento reiterado",
+    "Que lo cometa un adulto",
+    "Que quede grabado en video"
+   ],
+   "c": 1,
+   "e": "La ley define el acoso escolar como toda acción u omisión constitutiva de agresión u hostigamiento reiterado.",
+   "s": [
+    [
+     "l21809",
+     "art. 16 B LGE"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Un estudiante te cuenta en el patio que un compañero lo discrimina. Según la Ley 21.809, ¿a quién reportas esa información?",
+   "o": [
+    "Solo a su apoderado, por WhatsApp",
+    "A nadie, si el estudiante te pide guardar el secreto",
+    "Al centro de alumnos",
+    "Al equipo directivo o a quien determine el reglamento interno"
+   ],
+   "c": 3,
+   "e": "La ley obliga a los adultos de la comunidad a reportar al equipo directivo o a quien fije el reglamento toda información sobre posible acoso, violencia o discriminación.",
+   "s": [
+    [
+     "l21809",
+     "art. 16 E letra f LGE"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 3,
+   "q": "Según la Ley 21.809, ¿cuál es el plazo máximo de investigación de una falta cuando el involucrado es un estudiante?",
+   "o": [
+    "Dos meses",
+    "Diez días hábiles",
+    "Un semestre",
+    "El que decida el sostenedor"
+   ],
+   "c": 0,
+   "e": "La LGE, modificada por la Ley 21.809, fija en dos meses el plazo máximo de investigación en el caso de estudiantes.",
+   "s": [
+    [
+     "l21809",
+     "art. 16 E letra g LGE"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Un estudiante neurodivergente debe pasar por una revisión de mochila. Según la Ley 21.827, ¿qué corresponde?",
+   "o": [
+    "Revisarlo igual que a los demás, sin cambios",
+    "Saltarse siempre la revisión",
+    "Hacerla solo con acompañamiento profesional y nunca contra la oposición fundada de ese profesional",
+    "Hacerla solo si el estudiante firma un acta antes"
+   ],
+   "c": 2,
+   "e": "Con estudiantes con discapacidad o neurodivergencia, la revisión requiere acompañamiento profesional y no procede contra su oposición fundada.",
+   "s": [
+    [
+     "l21827",
+     "art. 16 J LGE"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Si el reglamento aplica la suspensión como medida de protección durante un procedimiento, ¿cuál es su límite según la Ley 21.809?",
+   "o": [
+    "Hasta fin del semestre",
+    "No más de quince días hábiles",
+    "Hasta que el apoderado firme",
+    "No tiene límite si la falta es grave"
+   ],
+   "c": 1,
+   "e": "La LGE, modificada por la Ley 21.809, dispone que esa suspensión no puede extenderse por más de quince días hábiles.",
+   "s": [
+    [
+     "l21809",
+     "art. 16 E letra j LGE"
+    ]
+   ]
+  }
+ ]
+}

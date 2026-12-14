@@ -1,0 +1,103 @@
+{
+ "fichas": [
+  {"et": 2, "t": "Seis derechos sobre los datos", "r": "La Ley 21.719 reconoce al titular los derechos de acceso, rectificación, supresión, oposición, portabilidad y bloqueo. Son personales, intransferibles e irrenunciables, y ningún acuerdo puede limitarlos.", "s": [["l21719", "arts. 4 a 9"]]},
+  {"et": 3, "t": "Datos exactos y al día", "r": "El principio de calidad exige que los datos sean exactos, completos, actuales y pertinentes. Si un apoderado cambia de teléfono o domicilio, se actualiza la ficha por el canal formal. Un número de emergencia viejo puede costar tiempo en un accidente.", "s": [["l21719", "art. 3 letra d"]]},
+  {"et": 3, "t": "Consentimiento según la edad", "r": "Los datos de menores de 14 años se tratan con consentimiento de padres, representantes o quien tenga su cuidado, salvo que la ley lo autorice. Los datos sensibles de adolescentes menores de 16 años también requieren consentimiento de sus padres o representantes.", "s": [["l21719", "art. 16 quáter"]]},
+  {"et": 4, "t": "Huella o rostro: dato biométrico", "r": "La huella digital o los rasgos faciales son datos biométricos, y por tanto sensibles. Para usarlos, por ejemplo en un control de ingreso, se necesita consentimiento expreso e informar el sistema usado, su finalidad, el período de uso y cómo ejercer los derechos.", "s": [["l21719", "arts. 16 y 16 ter"]]},
+  {"et": 4, "t": "Guardar solo lo necesario", "r": "Por el principio de proporcionalidad, los datos se limitan a lo necesario y se guardan solo el tiempo que se requiere. Después se suprimen o anonimizan, salvo que una norma pida conservarlos, como el respaldo de cinco años del libro de clases digital.", "s": [["l21719", "art. 3 letra c"], ["adm_ede"]]}
+ ],
+ "preguntas": [
+  {"n": 1, "et": 1, "q": "Según la Ley 21.719, ¿cómo son los derechos del titular sobre sus datos personales?", "o": ["Personales, intransferibles e irrenunciables", "Renunciables si el apoderado firma", "Transferibles al colegio al matricular", "Vigentes solo mientras dura la matrícula"], "c": 0, "e": "El art. 4 dice que no pueden limitarse por ningún acto o convención.", "s": [["l21719", "art. 4"]]},
+  {"n": 1, "et": 2, "q": "Al elegir un software de libro de clases digital, ¿cuál de estas exigencias menciona Mineduc?", "o": ["Estar en un listado oficial de marcas aprobadas", "Funcionar sin conexión a internet", "Usar el estándar de datos para la educación y permitir exportar la información", "Ser gratuito para el sostenedor"], "c": 2, "e": "Mineduc exige usar el estándar de datos y permitir exportar, entre otras condiciones.", "s": [["adm_ede"]]},
+  {"n": 1, "et": 3, "q": "Un apoderado te avisa en la entrada que cambió de número de teléfono. ¿Qué principio de la Ley 21.719 te recuerda actualizar su ficha por el canal formal?", "o": ["El de portabilidad", "El de oposición", "El de transparencia", "El de calidad: datos exactos y actuales"], "c": 3, "e": "El principio de calidad exige datos exactos, completos, actuales y pertinentes.", "s": [["l21719", "art. 3 letra d"]]},
+  {"n": 2, "et": 3, "q": "El colegio quiere registrar la asistencia de 4° básico con huella digital. ¿Qué exige la Ley 21.719?", "o": ["Solo avisar en la reunión de apoderados", "Consentimiento expreso de los padres e informar finalidad, período y forma de ejercer derechos", "Nada, porque es para la asistencia", "Autorización de la Agencia de Calidad"], "c": 1, "e": "Es un dato biométrico sensible de menores de 14 años: requiere consentimiento expreso de los padres e información.", "s": [["l21719", "arts. 16 ter y 16 quáter"]]},
+  {"n": 2, "et": 4, "q": "Un apoderado pidió rectificar un dato de su hijo y el colegio aún lo revisa. ¿Qué derecho permite suspender temporalmente el tratamiento de ese dato mientras tanto?", "o": ["Portabilidad", "Acceso", "Bloqueo", "Oposición"], "c": 2, "e": "El bloqueo es la suspensión temporal del tratamiento mientras se resuelve una rectificación, supresión u oposición.", "s": [["l21719", "art. 8 ter"]]}
+ ],
+ "casos": [
+  {"n": 1, "et": 3, "titulo": "El número que no existe", "intro": "11:20, clase de Educación Física. Una estudiante de 3° básico cae y se golpea la muñeca. Llamas al teléfono de emergencia de su ficha y la grabación dice que el número no existe. La ficha se llenó hace dos años.",
+   "pasos": [
+    {"q": "¿Qué haces?", "o": [
+     {"t": "Espero a la salida para avisar a quien venga a buscarla.", "p": 0, "f": "Un accidente exige aviso oportuno al apoderado."},
+     {"t": "Sigo el protocolo de accidentes: pruebo los otros contactos registrados y aviso a la dirección.", "p": 2, "f": "Se busca a la familia por los medios formales sin detener la atención."},
+     {"t": "Le pido a la niña el teléfono de su mamá y la llamo desde mi celular.", "p": 1, "f": "Puede ayudar a ubicarla, pero no reemplaza los contactos formales ni el protocolo."}]},
+    {"q": "Ubicas a la madre. ¿Qué haces con el número nuevo?", "o": [
+     {"t": "Lo anoto en mi cuaderno personal para la próxima vez.", "p": 0, "f": "Un registro personal no actualiza la ficha y queda fuera de resguardo."},
+     {"t": "Lo guardo en mi celular.", "p": 0, "f": "Los datos de contacto no se manejan en equipos personales."},
+     {"t": "Le pido que actualice sus datos por el canal formal del colegio y aviso a quien administra las fichas.", "p": 2, "f": "Principio de calidad: datos exactos y actuales, por el canal formal."}]},
+    {"q": "¿Qué propones para el futuro?", "o": [
+     {"t": "Que cada inspector tenga su propia lista de teléfonos.", "p": 0, "f": "Multiplica copias y riesgos de los datos."},
+     {"t": "Que se pida a las familias revisar y actualizar sus datos de contacto al inicio de cada año.", "p": 2, "f": "Mantiene los datos exactos y actuales."},
+     {"t": "Que solo se actualice cuando haya un accidente.", "p": 1, "f": "Es tarde: el problema aparece justo cuando se necesita el dato."}]}
+   ],
+   "claves": ["Protocolo de accidentes sin demora.", "Usar contactos formales.", "Datos exactos y actuales.", "Actualizar por el canal formal."],
+   "s": [["seguro"], ["l21719", "art. 3 letra d"]]},
+  {"n": 2, "et": 4, "titulo": "La lista del diario mural", "intro": "Llegas temprano y ves, pegada en el diario mural del pasillo, una lista con nombres de estudiantes de 6° básico, sus diagnósticos y los medicamentos que toman. La pegó una funcionaria «para que todos sepan qué hacer».",
+   "pasos": [
+    {"q": "¿Qué haces primero?", "o": [
+     {"t": "Retiro la lista de inmediato y la dejo resguardada.", "p": 2, "f": "Son datos sensibles de salud expuestos a cualquiera."},
+     {"t": "Le saco una foto para tener evidencia y la dejo ahí.", "p": 0, "f": "Copiar los datos amplía la exposición."},
+     {"t": "La tapo con otra hoja.", "p": 1, "f": "Reduces la exposición, pero los datos siguen al alcance de cualquiera."}]},
+    {"q": "La funcionaria dice que la información es necesaria ante una emergencia. ¿Qué le respondes?", "o": [
+     {"t": "Que tiene razón y que la pegue en la sala de profesores.", "p": 0, "f": "Sigue siendo una exposición más amplia que lo necesario."},
+     {"t": "Que su intención es buena, pero que los datos de salud son sensibles y solo deben conocerlos quienes los necesitan, por un medio resguardado.", "p": 2, "f": "Confidencialidad y proporcionalidad, sin descalificar su intención."},
+     {"t": "Que eso no es tema suyo.", "p": 0, "f": "Cierra el diálogo y no explica el criterio."}]},
+    {"q": "¿Qué sigue?", "o": [
+     {"t": "Lo comento con los apoderados del curso para que sepan.", "p": 0, "f": "Difunde aún más el incidente y los datos."},
+     {"t": "No digo nada porque ya la retiré.", "p": 1, "f": "Resolviste lo inmediato, pero el responsable debe saberlo para evaluar el incidente."},
+     {"t": "Informo al equipo directivo, porque el responsable de los datos debe evaluar lo ocurrido, y dejo registro.", "p": 2, "f": "La exposición de datos sensibles se informa por el canal formal."}]}
+   ],
+   "claves": ["Los datos de salud son sensibles.", "Acceso solo a quien lo necesita.", "Retirar y resguardar de inmediato.", "Informar al equipo directivo."],
+   "s": [["l21719", "art. 3 letras c y h"], ["l19628"]]},
+  {"n": 1, "et": 3, "titulo": "«Quiero ver todo lo que tienen de mi hijo»", "intro": "Un apoderado de 8° básico llega a inspectoría. Quiere saber qué datos guarda el colegio de su hijo, pide borrar una anotación que considera injusta y corregir la fecha de nacimiento, que está mal en la ficha.",
+   "pasos": [
+    {"q": "¿Cómo recibes la solicitud de conocer sus datos?", "o": [
+     {"t": "Le imprimo en ese momento todo lo que aparece en el sistema.", "p": 0, "f": "La respuesta formal la da el responsable, tras verificar identidad y alcance."},
+     {"t": "Le digo que esa información es interna.", "p": 0, "f": "Tiene derecho de acceso a los datos de su hijo."},
+     {"t": "Registro la solicitud y la derivo al responsable, explicándole que tiene derecho de acceso.", "p": 2, "f": "Reconoces el derecho y usas el canal formal."}]},
+    {"q": "Insiste en que borres la anotación. ¿Qué haces?", "o": [
+     {"t": "La borro para evitar el conflicto.", "p": 0, "f": "No se borran registros por presión, y el sistema deja huella."},
+     {"t": "Le explico que no puedo borrarla y lo oriento a plantear su desacuerdo por el conducto formal del reglamento.", "p": 2, "f": "La anotación es un registro del procedimiento; su revisión tiene su propio canal."},
+     {"t": "Le digo que hable con el profesor que la puso.", "p": 1, "f": "Puede ayudar, pero el desacuerdo se canaliza formalmente."}]},
+    {"q": "¿Y la fecha de nacimiento equivocada?", "o": [
+     {"t": "Registro la solicitud de rectificación con el documento que la respalda y la derivo para que se corrija.", "p": 2, "f": "El derecho de rectificación corrige datos inexactos."},
+     {"t": "Le digo que eso no importa.", "p": 0, "f": "Un dato inexacto afecta al estudiante."},
+     {"t": "La cambio yo en el sistema sin documento.", "p": 1, "f": "Debe corregirse, pero con respaldo y por quien corresponda."}]}
+   ],
+   "claves": ["Derecho de acceso a los datos de su hijo.", "No borrar registros por presión.", "Rectificación con respaldo.", "Registrar y derivar."],
+   "s": [["l21719", "arts. 5, 6 y 7"], ["adm_ede"]]},
+  {"n": 2, "et": 4, "titulo": "Reconocimiento facial para los atrasos", "intro": "El sostenedor instalará una cámara con reconocimiento facial en la entrada para registrar atrasos. Te piden inscribir esta semana a todo 1° básico, tomando fotos a los niños en el patio, sin avisar a las familias.",
+   "pasos": [
+    {"q": "¿Qué planteas antes de empezar?", "o": [
+     {"t": "Que se trata de datos biométricos, sensibles, y que para niños menores de 14 años se requiere el consentimiento expreso de sus padres.", "p": 2, "f": "Así lo exige la Ley 21.719."},
+     {"t": "Que basta con avisar después en la reunión de apoderados.", "p": 0, "f": "El consentimiento es previo y expreso."},
+     {"t": "Nada: es una orden del sostenedor.", "p": 0, "f": "Una orden no reemplaza el consentimiento que exige la ley."}]},
+    {"q": "Dos familias no consienten. ¿Qué haces con sus hijos?", "o": [
+     {"t": "Los inscribo igual para no tener dos sistemas.", "p": 0, "f": "Sin consentimiento no se tratan sus datos biométricos."},
+     {"t": "Registro su llegada por el medio que use el colegio sin biometría, sin exponerlos frente al curso.", "p": 2, "f": "Se respeta su decisión y se mantiene el registro de asistencia."},
+     {"t": "Les pido a los niños que convenzan a sus padres.", "p": 0, "f": "Presionar a los niños es inaceptable."}]},
+    {"q": "¿Qué información debe recibir cada familia?", "o": [
+     {"t": "Solo la fecha de inicio del sistema.", "p": 0, "f": "Es insuficiente."},
+     {"t": "Que es por seguridad, sin más detalle.", "p": 1, "f": "La finalidad se informa, pero no basta."},
+     {"t": "El sistema usado, su finalidad, el período de uso y cómo ejercer sus derechos.", "p": 2, "f": "Es la información que exige la ley para datos biométricos."}]}
+   ],
+   "claves": ["Biometría es dato sensible.", "Menores de 14: consentimiento de los padres.", "Alternativa sin biometría.", "Informar sistema, finalidad, período y derechos."],
+   "s": [["l21719", "arts. 16, 16 ter y 16 quáter"]]},
+  {"n": 1, "et": 3, "titulo": "Un exalumno pide borrar datos", "intro": "Un exalumno de 19 años, que egresó hace un año, llega a inspectoría. Pide que el colegio deje de usar sus datos en una base de contactos de exalumnos que, según él, nunca autorizó.",
+   "pasos": [
+    {"q": "¿Cómo recibes su solicitud?", "o": [
+     {"t": "Registro su solicitud, con fecha y lo que pide, y la derivo al responsable de los datos.", "p": 2, "f": "Es una solicitud de un titular y sigue el canal formal."},
+     {"t": "Le digo que vuelva con su apoderado.", "p": 0, "f": "Es mayor de edad y titular de sus datos."},
+     {"t": "Le digo que ya no es alumno y que no podemos ayudarlo.", "p": 0, "f": "Sus derechos sobre sus datos siguen vigentes."}]},
+    {"q": "Te pide que lo borres tú, porque sabes la clave del sistema. ¿Qué haces?", "o": [
+     {"t": "Lo borro para ayudarlo rápido.", "p": 0, "f": "La decisión la toma el responsable, que debe evaluar y responder formalmente."},
+     {"t": "Le explico que la solicitud se resuelve por el responsable y que tiene un plazo legal para responder.", "p": 2, "f": "Respetas el procedimiento y le das certeza."},
+     {"t": "Le digo que lo voy a intentar.", "p": 1, "f": "Generas una expectativa fuera del procedimiento."}]},
+    {"q": "Al cerrar, ¿qué cuidas?", "o": [
+     {"t": "Comentar su caso en la sala de profesores.", "p": 0, "f": "Rompe la confidencialidad."},
+     {"t": "Guardar la confidencialidad de su solicitud y sus datos.", "p": 2, "f": "El deber de secreto se mantiene incluso tras egresar."},
+     {"t": "Enviarle un mensaje de WhatsApp para saber si quedó conforme.", "p": 1, "f": "El seguimiento es bueno, pero por canales formales."}]}
+   ],
+   "claves": ["El titular adulto ejerce sus propios derechos.", "Registrar y derivar.", "Decide el responsable, dentro del plazo legal.", "Confidencialidad."],
+   "s": [["l21719", "arts. 3 letra h, 7 y 8"]]}
+ ]
+}

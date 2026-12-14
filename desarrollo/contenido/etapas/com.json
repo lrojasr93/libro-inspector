@@ -1,0 +1,453 @@
+{
+ "fuentes": {},
+ "etapas": {
+  "f198": 1,
+  "f199": 1,
+  "f195": 2,
+  "f196": 2,
+  "f197": 2,
+  "f200": 3,
+  "f202": 3,
+  "f203": 3,
+  "f201": 4,
+  "f204": 4,
+  "p203": 1,
+  "p204": 1,
+  "p198": 2,
+  "p199": 2,
+  "p200": 2,
+  "p201": 3,
+  "p207": 3,
+  "p202": 4,
+  "p205": 4,
+  "p206": 4,
+  "c37": 3,
+  "c38": 4,
+  "r166": 1,
+  "r168": 1,
+  "r161": 2,
+  "r162": 2,
+  "r167": 3,
+  "r169": 3,
+  "r170": 3,
+  "r163": 4,
+  "r164": 4,
+  "r165": 4
+ },
+ "lecturas": [
+  {
+   "et": 1,
+   "t": "Familias y colegio: una relación con reglas claras",
+   "p": [
+    "La Ley General de Educación reconoce a padres, madres y apoderados el derecho a ser informados sobre el rendimiento, la convivencia y el proceso educativo de sus hijos, y a ser escuchados y participar en lo que les corresponde. También les fija deberes, como informarse, respetar la normativa interna y tratar con respeto a toda la comunidad educativa.",
+    "Desde julio de 2026, la Ley 21.809 agrega que estudiantes y apoderados deben mantener siempre un buen trato con todo el personal del establecimiento y canalizar sus inquietudes por los conductos formales que fija el colegio. Esto ordena la relación: cada tema tiene un camino y una persona responsable. La Ley 21.827 suma que el colegio debe programar y citar periódicamente a reuniones de apoderados según su reglamento interno, y que el apoderado debe comparecer a las citaciones formales por medidas disciplinarias o protocolos de convivencia.",
+    "La Política Nacional de Convivencia Educativa pide construir el vínculo con las familias sobre la base de la confianza, la corresponsabilidad y la colaboración. También pide mantener canales de comunicación abiertos y fluidos dentro de la comunidad, y convocar e incluir a todas las familias por igual.",
+    "Para muchas familias, el/la inspector/a es la primera cara del colegio: en la entrada, en un retiro o en una llamada. Su tarea es recibir con respeto, escuchar, orientar hacia el conducto que corresponde y dejar registro. No resuelve temas pedagógicos ni aplica sanciones por su cuenta: deriva al profesor jefe, al equipo de convivencia o a la dirección, según lo que diga el reglamento interno."
+   ],
+   "s": [
+    [
+     "lge"
+    ],
+    [
+     "l21809",
+     "art. 16 A LGE"
+    ],
+    [
+     "conv_cart2"
+    ],
+    [
+     "com_agencia"
+    ],
+    [
+     "l21827",
+     "arts. 3 y 16 K LGE"
+    ]
+   ],
+   "preguntas": [
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿qué agregó la Ley 21.809 respecto de los apoderados?",
+     "o": [
+      "Que pueden entrar a cualquier sala sin aviso",
+      "Que deben mantener buen trato con el personal y usar los conductos formales",
+      "Que eligen al inspector general",
+      "Que no pueden reclamar nunca"
+     ],
+     "c": 1,
+     "e": "La Ley 21.809 exige buen trato con todo el personal y canalizar las inquietudes por los conductos formales.",
+     "s": [
+      [
+       "l21809",
+       "art. 16 A LGE"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "¿Sobre qué valores pide la Política Nacional de Convivencia Educativa construir el vínculo con las familias?",
+     "o": [
+      "Obediencia, disciplina y control",
+      "Competencia, rapidez y eficiencia",
+      "Confianza, corresponsabilidad y colaboración",
+      "Silencio, distancia y formalidad"
+     ],
+     "c": 2,
+     "e": "La Cartilla 2 de la Política propone relacionarse sobre la base de la confianza, la corresponsabilidad y la colaboración.",
+     "s": [
+      [
+       "conv_cart2"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿cómo deben ser los canales de comunicación dentro de la comunidad educativa?",
+     "o": [
+      "Abiertos y fluidos",
+      "Solo escritos y una vez al año",
+      "Exclusivos para el centro de padres",
+      "Reservados a los apoderados con problemas"
+     ],
+     "c": 0,
+     "e": "La Política pide mantener canales de comunicación abiertos y fluidos dentro de la comunidad.",
+     "s": [
+      [
+       "conv_cart2"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Un apoderado plantea en la entrada una duda sobre la nota de una prueba. Según la lectura, ¿qué hace el/la inspector/a?",
+     "o": [
+      "Cambia la nota si el apoderado tiene razón",
+      "Le dice que no es su problema",
+      "Le pide que vuelva el próximo año",
+      "Lo escucha y lo orienta al conducto que corresponde, como el profesor jefe"
+     ],
+     "c": 3,
+     "e": "El/la inspector/a no resuelve temas pedagógicos: escucha, orienta al conducto formal y deja registro.",
+     "s": [
+      [
+       "l21809",
+       "art. 16 A LGE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Atender a un apoderado molesto, paso a paso",
+   "p": [
+    "Un apoderado molesto puede llegar sin aviso a inspectoría o a la entrada. Lo primero es mantener la calma y evaluar la mejor acción. Si la persona está muy alterada, dale tiempo y espacio para calmarse antes de conversar: en ese estado una conversación constructiva es difícil.",
+    "Luego escucha activamente. Puedes parafrasear, es decir, repetir con tus palabras lo que escuchaste para confirmar que entendiste: «Si le entiendo bien, lo que me quiere decir es que…». También puedes reflejar la emoción que notas: «Noto que esto le preocupa». No uses estas técnicas para juzgar lo que dijo: si la persona se siente juzgada, se cierra. Evita también las frases que bloquean el diálogo, como ordenar, moralizar o amenazar.",
+    "Habla solo de su propio hijo o hija, porque la información de otros estudiantes es reservada. Explica cuál es el conducto formal para su inquietud. Si hay una medida disciplinaria, recuerda que el estudiante y su apoderado tienen derecho a ser oídos, presentar descargos y pedir reconsideración, y explícale cómo hacerlo. Si el tema no te corresponde, no prometas resultados: dile quién lo verá y por qué conducto.",
+    "Al terminar, registra la conversación con hechos, no opiniones: fecha, hora, lo que pidió y a quién derivaste. Si el apoderado insulta, amenaza o agrede, ya no es una conversación: es violencia en el trabajo ejercida por terceros y se activan los protocolos del reglamento interno. Avisa al equipo directivo y no enfrentes solo la situación."
+   ],
+   "s": [
+    [
+     "com_crit",
+     "p. 18"
+    ],
+    [
+     "conv_cart6"
+    ],
+    [
+     "l19628"
+    ],
+    [
+     "l21809",
+     "art. 16 E letra i LGE"
+    ],
+    [
+     "l21809",
+     "art. 16 B LGE"
+    ]
+   ],
+   "preguntas": [
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, si el apoderado llega muy alterado, ¿qué conviene hacer antes de conversar?",
+     "o": [
+      "Darle tiempo y espacio para calmarse",
+      "Responderle con el mismo tono",
+      "Pedirle que se vaya sin escucharlo",
+      "Llamar a todos los profesores"
+     ],
+     "c": 0,
+     "e": "Mineduc recomienda dar tiempo y espacio para que una persona muy alterada se calme antes de una conversación constructiva.",
+     "s": [
+      [
+       "conv_cart6"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "¿Qué significa parafrasear?",
+     "o": [
+      "Corregir lo que dijo el apoderado",
+      "Repetir con tus palabras lo que escuchaste para confirmar que entendiste",
+      "Leerle el reglamento completo",
+      "Cambiar de tema para calmarlo"
+     ],
+     "c": 1,
+     "e": "Parafrasear es reformular lo escuchado para comprobar que se entendió, sin juzgar.",
+     "s": [
+      [
+       "conv_cart6"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, ¿qué tipo de frases bloquean el diálogo?",
+     "o": [
+      "Las que reflejan emociones",
+      "Las que resumen lo escuchado",
+      "Las que ordenan, moralizan o amenazan",
+      "Las que explican el conducto formal"
+     ],
+     "c": 2,
+     "e": "Ordenar, moralizar o amenazar son formas de comunicación que cierran el diálogo.",
+     "s": [
+      [
+       "conv_cart6"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Al terminar la conversación, ¿cómo se registra según la lectura?",
+     "o": [
+      "Con tu impresión sobre el carácter del apoderado",
+      "No se registra si terminó bien",
+      "Solo con la firma del apoderado",
+      "Con hechos: fecha, hora, lo que pidió y a quién derivaste"
+     ],
+     "c": 3,
+     "e": "El registro debe contener hechos y no opiniones, para dar seguimiento y respaldo.",
+     "s": [
+      [
+       "com_crit"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "et": 1,
+   "q": "Según la Política Nacional de Convivencia Educativa, ¿qué condición previa necesita la participación de las familias?",
+   "o": [
+    "Que las familias paguen una cuota",
+    "Que exista un vínculo con ellas, porque sin vínculo no hay participación",
+    "Que las familias tengan estudios superiores",
+    "Que el colegio tenga página web"
+   ],
+   "c": 1,
+   "e": "La Cartilla 2 señala que sin vínculo no hay participación.",
+   "s": [
+    [
+     "conv_cart2"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 1,
+   "q": "Según los Estándares Indicativos de Desempeño citados por la Agencia de Calidad, ¿quiénes promueven activamente que familias y apoderados se involucren?",
+   "o": [
+    "El director y los profesores jefes",
+    "Solo el centro de alumnos",
+    "La Superintendencia de Educación",
+    "Solo los apoderados delegados"
+   ],
+   "c": 0,
+   "e": "El estándar 7.5 indica que el director y los profesores jefes promueven activamente el involucramiento de las familias.",
+   "s": [
+    [
+     "com_agencia"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Necesitas decirle a un apoderado algo que te incomoda sin agredirlo. ¿Qué formato asertivo propone Mineduc?",
+   "o": [
+    "«Usted siempre hace lo mismo»",
+    "«Si no cambia, va a ver lo que pasa»",
+    "«Yo me siento… cuando… porque…»",
+    "«Eso no es mi problema»"
+   ],
+   "c": 2,
+   "e": "La Cartilla 6 propone el mensaje en primera persona, que expresa la propia visión sin culpar ni generalizar.",
+   "s": [
+    [
+     "conv_cart6"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "¿Cuál de estos es un obstaculizador de la relación con las familias según la Política Nacional de Convivencia Educativa?",
+   "o": [
+    "Valorar los avances del estudiante",
+    "Programar instancias de diálogo",
+    "Hacer partícipes a las familias de los protocolos",
+    "Relacionarse desde los problemas en lugar de buscar soluciones conjuntas"
+   ],
+   "c": 3,
+   "e": "La Cartilla 2 nombra como obstaculizador la tendencia a relacionarse desde los problemas en vez de buscar soluciones conjuntas.",
+   "s": [
+    [
+     "conv_cart2"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Según la Cartilla 2, ¿qué instancia es un ejemplo de participación de las familias en la toma de decisiones?",
+   "o": [
+    "El Consejo Escolar",
+    "La fila de entrada",
+    "El recreo largo",
+    "El kiosco del colegio"
+   ],
+   "c": 0,
+   "e": "Incorporar representantes de las familias en instancias como el Consejo Escolar es participación en la toma de decisiones.",
+   "s": [
+    [
+     "conv_cart2"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Durante una emergencia grave en el colegio, ¿qué recomienda Mineduc respecto de los apoderados?",
+   "o": [
+    "Pedirles que vengan todos de inmediato",
+    "Que no intenten acceder al establecimiento, mientras se les informa por los canales definidos",
+    "No informarles nada hasta el día siguiente",
+    "Dejar que cada docente les avise como quiera"
+   ],
+   "c": 1,
+   "e": "Las orientaciones indican que no es recomendable que los apoderados intenten acceder al establecimiento durante la emergencia.",
+   "s": [
+    [
+     "com_crit",
+     "p. 14"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Tras una situación crítica, ¿qué debe tener definido el colegio para comunicarse con los apoderados?",
+   "o": [
+    "Un grupo de WhatsApp manejado por un estudiante",
+    "Una conferencia de prensa",
+    "Un proceso para entregar rápidamente una versión institucional de lo ocurrido",
+    "Una carta a fin de mes"
+   ],
+   "c": 2,
+   "e": "Mineduc recomienda definir un proceso de transmisión de información para dar rápido una versión institucional.",
+   "s": [
+    [
+     "com_crit",
+     "p. 21"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 3,
+   "q": "Un apoderado agrede verbalmente a una profesora. Según la Ley 21.827, ¿qué puede fundar medidas inmediatas de resguardo?",
+   "o": [
+    "Un comentario en redes sociales",
+    "La opinión de otros apoderados",
+    "Un rumor del pasillo",
+    "El relato escrito y documentado de la profesional afectada"
+   ],
+   "c": 3,
+   "e": "La Ley 21.827 reconoce que el relato escrito y documentado del profesional afectado puede fundar medidas inmediatas.",
+   "s": [
+    [
+     "l21827",
+     "art. 3"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Para conocer las necesidades de las familias, ¿qué recomienda la Política Nacional de Convivencia Educativa?",
+   "o": [
+    "Programar instancias de diálogo que recojan sus necesidades",
+    "Esperar a que reclamen",
+    "Hablar con ellas solo cuando hay problemas",
+    "Revisar sus redes sociales"
+   ],
+   "c": 0,
+   "e": "La Cartilla 2 recomienda programar instancias de diálogo, individuales y colectivas, para recoger las necesidades de las familias.",
+   "s": [
+    [
+     "conv_cart2"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Un apoderado agrede físicamente a un estudiante en la entrada. Según la Ley 21.827, ¿puede el reglamento interno suspender su derecho de ingreso?",
+   "o": [
+    "No, solo procede si agrede a un funcionario",
+    "No, porque solo los tribunales pueden hacerlo",
+    "Sí, porque la ley la contempla también por agresiones a estudiantes",
+    "Sí, pero solo por un año completo"
+   ],
+   "c": 2,
+   "e": "La ley permite regular la suspensión por agresiones físicas, verbales o digitales contra un funcionario o un estudiante.",
+   "s": [
+    [
+     "l21827",
+     "art. 7"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "El reglamento interno de tu colegio aún no regula la suspensión del ingreso de apoderados agresores. ¿Se puede aplicar igual por la Ley 21.827?",
+   "o": [
+    "Sí, la ley se aplica directamente desde agosto de 2026",
+    "No, solo cuando el reglamento la incorpore y la comunique a la comunidad",
+    "Sí, si lo decide el/la inspector/a de turno",
+    "Sí, si el apoderado firma su conformidad"
+   ],
+   "c": 1,
+   "e": "Las disposiciones de la Ley 21.827 que requieren cambios al reglamento solo se aplican una vez incorporadas y comunicadas.",
+   "s": [
+    [
+     "l21827",
+     "art. transitorio"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,588 @@
+{
+ "fichas": [
+  {
+   "et": 2,
+   "t": "Informe escolar para el médico",
+   "r": "La Guía Clínica del Minsal pide, para la consulta, un informe escolar con un cuestionario para profesores: el TOCA-RR en escuelas con Habilidades para la Vida o el Conners abreviado. Lo responde quien conoce al estudiante en clases.",
+   "s": [
+    [
+     "tdah_minsal",
+     "p. 19"
+    ]
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Señales acordadas",
+   "r": "La guía Mineduc sugiere acordar «señales» que le recuerden, por ejemplo, respetar los turnos. Un gesto o una tarjeta acordada en privado evita nombrarlo frente a todos. También sirven letreros o imágenes con la norma.",
+   "s": [
+    [
+     "tdah_guia",
+     "p. 26"
+    ],
+    [
+     "tdah_parv",
+     "pp. 19 y 31"
+    ]
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Qué contarle a la familia",
+   "r": "La guía Mineduc pide no caer en comunicaciones diarias que relaten todas las conductas disruptivas. Los padres necesitan saber cómo ayudar, no solo la lista de hechos. Una nota especial también puede reconocer un logro.",
+   "s": [
+    [
+     "tdah_guia",
+     "pp. 37 y 62"
+    ]
+   ]
+  },
+  {
+   "et": 4,
+   "t": "No todo es TDAH",
+   "r": "El Minsal describe que el TDAH suele presentarse junto a otros cuadros: oposicionista desafiante, conductuales, depresivos, ansiosos o de aprendizaje. Si notas un cambio nuevo de ánimo o conducta, infórmalo al equipo. No lo expliques solo por el TDAH.",
+   "s": [
+    [
+     "tdah_minsal",
+     "p. 11"
+    ]
+   ]
+  },
+  {
+   "et": 4,
+   "t": "Adolescencia y consumo",
+   "r": "Según el Minsal, sin diagnóstico ni tratamiento oportuno aumenta el riesgo de consumo abusivo de alcohol y drogas en la adolescencia. Ante señales, el/la inspector/a registra e informa según el protocolo. No interroga ni etiqueta.",
+   "s": [
+    [
+     "tdah_minsal",
+     "pp. 10 y 11"
+    ],
+    [
+     "c482"
+    ]
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "et": 1,
+   "q": "Según la Guía Clínica del Minsal, ¿qué aporta el colegio a la consulta médica por sospecha de TDAH?",
+   "o": [
+    "Un certificado de conducta firmado por inspectoría",
+    "Un informe escolar con un cuestionario para profesores, como el Conners abreviado",
+    "La receta del medicamento sugerido por el profesor",
+    "Nada: el colegio no participa en la evaluación"
+   ],
+   "c": 1,
+   "e": "La guía pide un informe escolar con cuestionario para profesores (TOCA-RR o Conners abreviado).",
+   "s": [
+    [
+     "tdah_minsal",
+     "p. 19"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Según la Guía Clínica del Minsal, ¿quién realiza la psicoeducación sobre el TDAH?",
+   "o": [
+    "El/la inspector/a, en una charla al curso",
+    "Los compañeros de curso",
+    "Un apoderado voluntario",
+    "Un profesional del equipo de salud, con los adultos responsables y el propio estudiante"
+   ],
+   "c": 3,
+   "e": "La psicoeducación la hace un profesional de salud y comparte información del trastorno con los adultos y el niño o adolescente.",
+   "s": [
+    [
+     "tdah_minsal",
+     "p. 26"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Te toca tomar en inspectoría una prueba atrasada a un estudiante con TDAH. ¿Qué recomienda la guía Mineduc sobre las evaluaciones?",
+   "o": [
+    "Darle el tiempo suficiente para prepararse y para responder",
+    "Ponerle un cronómetro visible para que se apure",
+    "Tomarla en el pasillo para vigilar a la vez la entrada",
+    "Leerle todas las instrucciones juntas al inicio"
+   ],
+   "c": 0,
+   "e": "La guía pide dar a estos estudiantes tiempo suficiente para prepararse y realizar la evaluación.",
+   "s": [
+    [
+     "tdah_guia",
+     "p. 60"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Una profesora jefe te pide enviar cada día al apoderado de un estudiante con TDAH la lista de todo lo que hizo mal. ¿Qué sugiere la guía Mineduc?",
+   "o": [
+    "Hacerlo, porque la familia debe saberlo todo",
+    "Enviarla solo los viernes, con todo junto",
+    "Evitar los reportes diarios de conductas y contarle a la familia cómo puede ayudar",
+    "No comunicarse con la familia hasta fin de semestre"
+   ],
+   "c": 2,
+   "e": "La guía advierte no caer en comunicaciones diarias de conductas disruptivas: los padres necesitan saber cómo ayudar.",
+   "s": [
+    [
+     "tdah_guia",
+     "p. 62"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Un estudiante de 2° medio con TDAH empieza a faltar y un compañero te dice que «está fumando marihuana». ¿Qué haces?",
+   "o": [
+    "Revisas su mochila para confirmarlo",
+    "Registras lo informado y lo comunicas al equipo según el protocolo, sin interrogarlo ni etiquetarlo",
+    "Le dices al curso que tenga cuidado con él",
+    "No haces nada, porque el TDAH explica las faltas"
+   ],
+   "c": 1,
+   "e": "El Minsal advierte mayor riesgo de consumo en adolescentes con TDAH; el rol del/la inspector/a es registrar e informar, no investigar.",
+   "s": [
+    [
+     "tdah_minsal",
+     "pp. 10 y 11"
+    ],
+    [
+     "c482"
+    ]
+   ]
+  }
+ ],
+ "casos": [
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "Prueba atrasada en inspectoría",
+   "intro": "Joaquín, de 6° básico, tiene TDAH y debe rendir una prueba atrasada de Ciencias en inspectoría. Es la hora de entrada del segundo ciclo y entran apoderados a cada rato.",
+   "s": [
+    [
+     "tdah_guia",
+     "pp. 43 y 60"
+    ],
+    [
+     "d83",
+     "pp. 9 y 10"
+    ]
+   ],
+   "pasos": [
+    {
+     "q": "¿Dónde lo ubicas?",
+     "o": [
+      {
+       "t": "En el mesón de atención, para vigilarlo mientras atiendes.",
+       "p": 0,
+       "f": "El tránsito y las conversaciones son distractores que afectan su rendimiento."
+      },
+      {
+       "t": "En un espacio tranquilo y visible, lejos de la puerta y del tránsito de personas.",
+       "p": 2,
+       "f": "Organizar el entorno es una adecuación de acceso que facilita la evaluación."
+      },
+      {
+       "t": "En la sala de su curso, aunque están en clase de Música.",
+       "p": 1,
+       "f": "Lo deja con un adulto, pero el ruido de la clase también lo distrae."
+      }
+     ]
+    },
+    {
+     "q": "¿Cómo le das las instrucciones?",
+     "o": [
+      {
+       "t": "Le entrego la prueba y le digo que la lea completa.",
+       "p": 0,
+       "f": "Leer todo junto le cuesta; las instrucciones se dan por partes."
+      },
+      {
+       "t": "Le explico rápido, porque ya la rindió su curso.",
+       "p": 1,
+       "f": "Que el curso la conozca no asegura que él entienda lo que se pide."
+      },
+      {
+       "t": "Le explico por partes, marco los pasos y compruebo que entendió antes de empezar.",
+       "p": 2,
+       "f": "Así lo recomienda la guía Mineduc para estos estudiantes."
+      }
+     ]
+    },
+    {
+     "q": "A los 40 minutos te dice que no alcanza a terminar. ¿Qué haces?",
+     "o": [
+      {
+       "t": "Reviso con el docente lo acordado para él y le doy el tiempo suficiente que corresponda.",
+       "p": 2,
+       "f": "La guía pide darle tiempo suficiente; el docente define el ajuste."
+      },
+      {
+       "t": "Le retiro la prueba: el tiempo es igual para todos.",
+       "p": 0,
+       "f": "Las actividades con tiempo límite aumentan su impulsividad y desorganización."
+      },
+      {
+       "t": "Le doy más tiempo sin avisar a nadie.",
+       "p": 1,
+       "f": "La intención es buena, pero el ajuste debe coordinarse con el docente."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Lugar tranquilo, lejos del tránsito.",
+    "Instrucciones por partes y comprobar.",
+    "Tiempo suficiente, coordinado con el docente."
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "Interrupciones en el acto",
+   "intro": "En el acto del lunes, Emilia, de 2° básico, tiene TDAH. Habla en voz alta, toca a sus compañeros y se sale de la fila. La profesora está en el escenario y tú acompañas al curso.",
+   "s": [
+    [
+     "tdah_guia",
+     "pp. 26, 37 y 39"
+    ],
+    [
+     "tdah_parv",
+     "p. 19"
+    ]
+   ],
+   "pasos": [
+    {
+     "q": "¿Qué haces en ese momento?",
+     "o": [
+      {
+       "t": "La reto por el micrófono para que todos la vean.",
+       "p": 0,
+       "f": "Los llamados de atención en público menoscaban la autoestima y no frenan la conducta."
+      },
+      {
+       "t": "Me acerco, le hablo en voz baja y le doy una tarea breve, como sostener el cartel del curso.",
+       "p": 2,
+       "f": "Bajar la exposición y canalizar el movimiento ayuda a recuperar la calma."
+      },
+      {
+       "t": "La saco del acto y la dejo sola en inspectoría.",
+       "p": 1,
+       "f": "Corta la interrupción, pero la deja fuera y sin acompañamiento."
+      }
+     ]
+    },
+    {
+     "q": "Emilia se queda tranquila unos minutos. ¿Qué haces?",
+     "o": [
+      {
+       "t": "Nada: era lo que correspondía.",
+       "p": 1,
+       "f": "No hay daño, pero se pierde la ocasión de reforzar el logro."
+      },
+      {
+       "t": "Le digo al curso que por fin se portó bien.",
+       "p": 0,
+       "f": "Exponerla frente al grupo la etiqueta."
+      },
+      {
+       "t": "Le reconozco el logro en privado, con una frase o un gesto.",
+       "p": 2,
+       "f": "La guía pide estimular cada logro con refuerzo social."
+      }
+     ]
+    },
+    {
+     "q": "Esto pasa en cada acto. ¿Qué propones?",
+     "o": [
+      {
+       "t": "Que no asista a los actos.",
+       "p": 0,
+       "f": "Excluirla no le enseña la conducta esperada y limita su participación."
+      },
+      {
+       "t": "Acordar con la profesora una señal privada que le recuerde la norma, y anticiparle qué pasará en el acto.",
+       "p": 2,
+       "f": "La guía sugiere señales acordadas y avisar con tiempo lo que viene."
+      },
+      {
+       "t": "Pedir a la familia que le hable antes de cada lunes.",
+       "p": 1,
+       "f": "Sumar a la familia ayuda, pero falta una estrategia en el colegio."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Nada de retos en público.",
+    "Reconocer el logro en privado.",
+    "Señal acordada y anticipación."
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "titulo": "La libreta llena de anotaciones",
+   "intro": "El papá de Tomás, de 4° básico con TDAH, llega molesto a inspectoría. Dice que cada día recibe en la libreta una nueva anotación y que su hijo ya «odia el colegio».",
+   "s": [
+    [
+     "tdah_guia",
+     "pp. 41 y 62"
+    ],
+    [
+     "c482"
+    ]
+   ],
+   "pasos": [
+    {
+     "q": "¿Cómo lo recibes?",
+     "o": [
+      {
+       "t": "Le explico que las anotaciones son reglas del colegio y no se discuten.",
+       "p": 0,
+       "f": "Cerrar la conversación aumenta la tensión y no ayuda a Tomás."
+      },
+      {
+       "t": "Lo escucho con calma, en un lugar privado, y anoto sus inquietudes.",
+       "p": 2,
+       "f": "Acoger y registrar abre una vía de trabajo con la familia."
+      },
+      {
+       "t": "Le prometo que no habrá más anotaciones.",
+       "p": 1,
+       "f": "Calma el momento, pero no puedes prometer algo que no te corresponde decidir."
+      }
+     ]
+    },
+    {
+     "q": "Te pide que borres las anotaciones. ¿Qué respondes?",
+     "o": [
+      {
+       "t": "Las borro, para cuidar la relación con la familia.",
+       "p": 0,
+       "f": "Alterar registros oficiales no corresponde."
+      },
+      {
+       "t": "Le digo que no se puede y lo despido.",
+       "p": 1,
+       "f": "Es cierto que no se borran, pero falta ofrecer un camino."
+      },
+      {
+       "t": "Le explico que el registro se mantiene y le ofrezco una entrevista con el profesor jefe para revisar cómo se le comunica.",
+       "p": 2,
+       "f": "Orienta su reclamo hacia quien puede ajustar la estrategia."
+      }
+     ]
+    },
+    {
+     "q": "En la reunión con el profesor jefe, ¿qué aportas?",
+     "o": [
+      {
+       "t": "Mis observaciones de recreos y la idea de informar también logros y lo que ayuda, no solo faltas.",
+       "p": 2,
+       "f": "La guía pide que los padres sepan cómo ayudar; la triada familia, profesor y especialista es clave."
+      },
+      {
+       "t": "La lista completa de todo lo que Tomás hizo en el año.",
+       "p": 0,
+       "f": "Sumar faltas no le dice a la familia cómo apoyar."
+      },
+      {
+       "t": "Mi opinión sobre si Tomás necesita otro medicamento.",
+       "p": 1,
+       "f": "Tus observaciones sirven, pero el tratamiento lo define el médico."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Acoger y registrar el reclamo.",
+    "Los registros no se borran.",
+    "Comunicar cómo ayudar, no solo faltas."
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "Caída en la escalera",
+   "intro": "En el cambio de hora, Benjamín, de 5° básico con TDAH, baja corriendo la escalera y se cae. Se queja de dolor en el tobillo. Varios compañeros se agrupan alrededor.",
+   "s": [
+    [
+     "tdah_minsal",
+     "p. 11"
+    ],
+    [
+     "ds313"
+    ],
+    [
+     "seguro"
+    ],
+    [
+     "tdah_guia",
+     "p. 58"
+    ]
+   ],
+   "pasos": [
+    {
+     "q": "¿Qué haces primero?",
+     "o": [
+      {
+       "t": "Lo reto por correr en la escalera.",
+       "p": 0,
+       "f": "Primero se atiende la lesión; la conversación viene después."
+      },
+      {
+       "t": "Lo ayudo a ponerse de pie para ver si puede caminar.",
+       "p": 1,
+       "f": "Moverlo sin evaluar puede empeorar una lesión."
+      },
+      {
+       "t": "Despejo el lugar, lo atiendo sin moverlo bruscamente y pido apoyo a otro adulto.",
+       "p": 2,
+       "f": "Proteger y atender es lo primero."
+      }
+     ]
+    },
+    {
+     "q": "El tobillo se hincha. ¿Cómo sigues?",
+     "o": [
+      {
+       "t": "Aviso al apoderado, completo la declaración de accidente escolar y se gestiona el traslado si corresponde.",
+       "p": 2,
+       "f": "Así se activa el seguro escolar."
+      },
+      {
+       "t": "Le pongo hielo y lo mando a clases.",
+       "p": 0,
+       "f": "Sin aviso ni registro no se activa el seguro escolar."
+      },
+      {
+       "t": "Llamo al apoderado para que lo lleve a una clínica particular.",
+       "p": 1,
+       "f": "Avisar está bien, pero falta la declaración para que opere el seguro."
+      }
+     ]
+    },
+    {
+     "q": "Días después, ¿qué propones para prevenir?",
+     "o": [
+      {
+       "t": "Prohibirle salir de la sala en los cambios de hora.",
+       "p": 0,
+       "f": "Restringirlo no le enseña y lo excluye."
+      },
+      {
+       "t": "Contarle a su curso que es «propenso a accidentes».",
+       "p": 0,
+       "f": "Exponer su condición lo etiqueta."
+      },
+      {
+       "t": "Coordinar con el profesor jefe rutinas claras para las transiciones y una tarea con movimiento seguro.",
+       "p": 2,
+       "f": "El Minsal describe alta accidentabilidad; las rutinas para transiciones ayudan."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Atender sin mover bruscamente.",
+    "Declaración de accidente escolar.",
+    "Prevenir con rutinas, no con castigos."
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "titulo": "«Es su TDAH»",
+   "intro": "Fernanda, de 1° medio, tiene TDAH. Hace tres semanas que pasa los recreos sola, llora en el baño y no almuerza. Un docente te dice: «es su TDAH, siempre ha sido despistada».",
+   "s": [
+    [
+     "tdah_minsal",
+     "p. 11"
+    ],
+    [
+     "sm_c3"
+    ]
+   ],
+   "pasos": [
+    {
+     "q": "¿Cómo te acercas a Fernanda?",
+     "o": [
+      {
+       "t": "Le pregunto frente a sus compañeras qué le pasa.",
+       "p": 0,
+       "f": "Exponerla puede cerrar la conversación."
+      },
+      {
+       "t": "La busco en un momento tranquilo, le digo que la he notado triste y la escucho sin presionar.",
+       "p": 2,
+       "f": "Acoger con respeto y en privado facilita que hable."
+      },
+      {
+       "t": "Le digo que se esfuerce por estar más alegre.",
+       "p": 0,
+       "f": "Minimiza lo que siente."
+      }
+     ]
+    },
+    {
+     "q": "¿Qué respondes al docente?",
+     "o": [
+      {
+       "t": "Que tiene razón y no hay que preocuparse.",
+       "p": 0,
+       "f": "El cambio es nuevo y no se explica solo por el TDAH."
+      },
+      {
+       "t": "Que el TDAH puede coexistir con otros cuadros, como los ansiosos o depresivos, y que el cambio debe informarse.",
+       "p": 2,
+       "f": "El Minsal describe estas comorbilidades frecuentes."
+      },
+      {
+       "t": "Que seguramente tiene depresión.",
+       "p": 0,
+       "f": "No te corresponde diagnosticar."
+      }
+     ]
+    },
+    {
+     "q": "¿Qué haces después?",
+     "o": [
+      {
+       "t": "Registro lo observado y lo informo al profesor jefe y al equipo de convivencia, según el protocolo de salud mental.",
+       "p": 2,
+       "f": "La detección se registra y se deriva al equipo para su seguimiento."
+      },
+      {
+       "t": "Llamo a la apoderada y le sugiero cambiar el medicamento.",
+       "p": 0,
+       "f": "El tratamiento lo define el equipo de salud."
+      },
+      {
+       "t": "Espero una semana más para ver si mejora.",
+       "p": 1,
+       "f": "Observar sirve, pero el cambio ya lleva semanas y debe informarse."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Acoger en privado.",
+    "No atribuir todo al TDAH.",
+    "Registrar y derivar al equipo.",
+    "No diagnosticar."
+   ]
+  }
+ ]
+}

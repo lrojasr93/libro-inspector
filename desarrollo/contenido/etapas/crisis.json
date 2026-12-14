@@ -1,0 +1,437 @@
+{
+ "fuentes": {},
+ "etapas": {
+  "f91": 1,
+  "f50": 2,
+  "f51": 2,
+  "f92": 2,
+  "f53": 3,
+  "f54": 3,
+  "f56": 3,
+  "f58": 3,
+  "f93": 3,
+  "f94": 3,
+  "f55": 4,
+  "f57": 4,
+  "p52": 2,
+  "p95": 2,
+  "p97": 2,
+  "p51": 3,
+  "p53": 3,
+  "p61": 3,
+  "p96": 3,
+  "p98": 3,
+  "p57": 4,
+  "p99": 4,
+  "c10": 3,
+  "c18": 4,
+  "r41": 2,
+  "r42": 3,
+  "r44": 3,
+  "r48": 3,
+  "r49": 3,
+  "r50": 3,
+  "r43": 4,
+  "r45": 4,
+  "r46": 4,
+  "r47": 4
+ },
+ "lecturas": [
+  {
+   "et": 1,
+   "t": "Crisis en la escuela: por qué se necesita un plan",
+   "p": [
+    "En cualquier colegio puede pasar que un estudiante se desborde: grita, llora, patea o, al revés, se encierra en sí mismo y deja de responder. Mineduc llama a esto desregulación emocional y conductual. Es una reacción ante estímulos que lo sobrepasan, en la que el estudiante no logra comprender ni expresar lo que siente y no puede calmarse sin ayuda.",
+    "La conducta comunica. Detrás de una crisis puede haber ruido, cansancio, un cambio inesperado o una instrucción que no se entendió. Mineduc distingue el meltdown, una crisis hacia afuera, del shutdown, una crisis hacia adentro. Cuando estos episodios se repiten en la escuela, pueden llevar al burnout, un agotamiento emocional y físico prolongado.",
+    "La norma pide prepararse. La Ley 21.545 exige que los establecimientos ajusten sus reglamentos para abordar las desregulaciones. La circular de la Superintendencia de Educación, aprobada por la Resolución Exenta 586 de 2023, indica que el reglamento interno debe incluir un protocolo que asigne responsabilidades. En 2025, Mineduc publicó lineamientos para el Plan de Acompañamiento Emocional y Conductual (PAEC), que cada estudiante autista debe tener.",
+    "Un protocolo sirve para que nadie improvise. Define quién acompaña, quién avisa a la familia y quién registra. En su elaboración participan equipos docentes, de convivencia, de gestión o del PIE, junto con la familia. El/la inspector/a suele ser de los primeros en llegar, por eso necesita conocer su papel y respetar sus límites: acompaña y coordina, pero no anuncia sanciones en plena crisis."
+   ],
+   "s": [
+    [
+     "tea_paec"
+    ],
+    [
+     "dec"
+    ],
+    [
+     "l21545"
+    ],
+    [
+     "c586"
+    ]
+   ],
+   "preguntas": [
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿qué puede provocar la repetición de crisis en la escuela?",
+     "o": [
+      "Una mejora automática de la conducta",
+      "Un diagnóstico de TEA",
+      "Un burnout, es decir, un agotamiento emocional y físico prolongado",
+      "La pérdida de la matrícula"
+     ],
+     "c": 2,
+     "e": "Los episodios repetidos pueden llevar al burnout.",
+     "s": [
+      [
+       "tea_paec"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿para qué sirve un protocolo de desregulación?",
+     "o": [
+      "Para que nadie improvise: define quién acompaña, quién avisa y quién registra",
+      "Para decidir la expulsión del estudiante",
+      "Para reemplazar la atención de salud",
+      "Para que solo actúe el director"
+     ],
+     "c": 0,
+     "e": "El protocolo ordena roles y evita improvisar.",
+     "s": [
+      [
+       "tea_paec"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿qué hace el/la inspector/a en plena crisis?",
+     "o": [
+      "Aplica de inmediato una anotación",
+      "Pide al estudiante que explique su conducta",
+      "Llama a carabineros en todos los casos",
+      "Acompaña y coordina, sin anunciar sanciones"
+     ],
+     "c": 3,
+     "e": "En la crisis se acompaña y coordina; las medidas no se anuncian en ese momento.",
+     "s": [
+      [
+       "tea_paec"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿qué puede haber detrás de una crisis?",
+     "o": [
+      "Siempre un deseo de desafiar al adulto",
+      "Ruido, cansancio, un cambio inesperado o una instrucción que no se entendió",
+      "Falta de reglas en la familia, en todos los casos",
+      "Nada: las crisis no tienen causa"
+     ],
+     "c": 1,
+     "e": "La conducta comunica una necesidad o una dificultad.",
+     "s": [
+      [
+       "dec"
+      ],
+      [
+       "tea_paec"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Paso a paso ante una desregulación",
+   "p": [
+    "Los lineamientos Mineduc ordenan la respuesta en etapas. Primero responde el equipo docente más cercano y se valora si corresponde activar el protocolo. Luego se despliega: un adulto queda a cargo y otro lo acompaña, idealmente alguien con un vínculo significativo con el estudiante. Se recomienda que el resto de las personas salga del lugar y deje a cargo a quienes corresponde.",
+    "Durante la crisis se facilita que el estudiante vaya a un espacio de calma. El adulto mantiene su propia calma, usa un lenguaje simple y no entra en discusiones. La contención física no es una estrategia de respuesta: es un último recurso ante un riesgo inminente, después de haber agotado otras medidas no invasivas.",
+    "Después se decide si la familia debe acudir y cuándo, y se sigue la situación hasta que el estudiante y su entorno recuperen la calma. El protocolo define quién registra lo ocurrido y cómo, y también cómo y en qué plazo se informa a la familia. Luego se evalúan la situación y las respuestas usadas, como un recurso para aprender y mejorar.",
+    "La última etapa es el acompañamiento y la corregulación con el estudiante, de manera privada y con trato digno. El/la inspector/a puede ser quien queda a cargo, quien acompaña o quien coordina desde afuera, según lo que asigne el protocolo. Lo importante es saber de antemano qué le toca y cumplirlo con calma."
+   ],
+   "s": [
+    [
+     "tea_paec"
+    ],
+    [
+     "dec"
+    ]
+   ],
+   "preguntas": [
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, ¿qué se recomienda a las personas que no están a cargo de la crisis?",
+     "o": [
+      "Que se acerquen a mirar para ayudar",
+      "Que salgan del lugar y dejen a cargo a quienes corresponde",
+      "Que graben lo que ocurre",
+      "Que opinen sobre la conducta del estudiante"
+     ],
+     "c": 1,
+     "e": "Los lineamientos recomiendan que el resto salga del lugar.",
+     "s": [
+      [
+       "tea_paec"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, ¿quién conviene que acompañe al adulto a cargo?",
+     "o": [
+      "Alguien con un vínculo significativo con el estudiante",
+      "Un adulto que no lo conozca, para ser imparcial",
+      "Un compañero de curso",
+      "El apoderado de otro estudiante"
+     ],
+     "c": 0,
+     "e": "Se recomienda que una de las personas adultas tenga un vínculo significativo con el estudiante.",
+     "s": [
+      [
+       "tea_paec"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, ¿cómo es el acompañamiento con el que termina el protocolo?",
+     "o": [
+      "Frente al curso, como ejemplo",
+      "Por escrito, sin conversar",
+      "A cargo de los compañeros",
+      "Privado y con trato digno"
+     ],
+     "c": 3,
+     "e": "La última etapa es acompañamiento y corregulación privada, con trato digno.",
+     "s": [
+      [
+       "tea_paec"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, ¿con qué parte el protocolo?",
+     "o": [
+      "Con la llamada a la Superintendencia",
+      "Con el registro escrito del episodio",
+      "Con la respuesta del equipo docente más cercano y la valoración de si se activa el protocolo",
+      "Con la sanción al estudiante"
+     ],
+     "c": 2,
+     "e": "Las primeras etapas son la respuesta inicial y la valoración de la situación.",
+     "s": [
+      [
+       "tea_paec"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "et": 1,
+   "q": "¿Qué ley exige que los establecimientos ajusten sus reglamentos para abordar las desregulaciones emocionales y conductuales?",
+   "o": [
+    "La Ley 20.000",
+    "La Ley 21.156",
+    "La Ley 21.545",
+    "La Ley 19.253"
+   ],
+   "c": 2,
+   "e": "La Ley TEA pide ajustar los reglamentos para abordar las desregulaciones.",
+   "s": [
+    [
+     "l21545"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 1,
+   "q": "Según la circular de la Superintendencia sobre TEA, el reglamento interno debe incluir un protocolo de desregulación que:",
+   "o": [
+    "Asigne responsabilidades a los adultos",
+    "Fije multas a las familias",
+    "Prohíba la matrícula de estudiantes con crisis",
+    "Delegue todo en el servicio de salud"
+   ],
+   "c": 0,
+   "e": "La circular pide un protocolo que permita asignar responsabilidades.",
+   "s": [
+    [
+     "tea_paec"
+    ],
+    [
+     "c586"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 1,
+   "q": "¿Qué documento publicó Mineduc en 2025 para orientar el acompañamiento emocional y conductual del estudiantado autista?",
+   "o": [
+    "El Plan Integral de Seguridad Escolar",
+    "El Decreto 67 de evaluación",
+    "El manual de convivencia de 2011",
+    "Los lineamientos para elaborar el PAEC"
+   ],
+   "c": 3,
+   "e": "Mineduc publicó en 2025 los lineamientos del PAEC, en el marco de la Ley 21.545.",
+   "s": [
+    [
+     "tea_paec"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 1,
+   "q": "Según Mineduc, ¿qué carácter tiene el PAEC dentro del colegio?",
+   "o": [
+    "Es un informe médico privado",
+    "Es un documento oficial del establecimiento",
+    "Es una sanción disciplinaria",
+    "Es un documento optativo de la familia"
+   ],
+   "c": 1,
+   "e": "Los lineamientos lo definen como documento oficial del establecimiento.",
+   "s": [
+    [
+     "tea_paec"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Según los lineamientos Mineduc, la desregulación emocional:",
+   "o": [
+    "No es un diagnóstico, sino una manifestación de la persona",
+    "Es un diagnóstico que entrega el colegio",
+    "Es siempre una falta grave",
+    "Solo ocurre en educación parvularia"
+   ],
+   "c": 0,
+   "e": "Los lineamientos aclaran que no es un diagnóstico.",
+   "s": [
+    [
+     "tea_paec"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "¿Qué es la corregulación según los lineamientos Mineduc?",
+   "o": [
+    "Una sanción compartida entre dos estudiantes",
+    "Un medicamento para calmar la ansiedad",
+    "Un acompañamiento intencionado y sensible, con interacciones cálidas, que ayuda al estudiante a comprender, expresar y regular sus emociones",
+    "La revisión del reglamento por el consejo escolar"
+   ],
+   "c": 2,
+   "e": "La corregulación entrega apoyo, orientación y modelado desde un vínculo cálido.",
+   "s": [
+    [
+     "tea_paec"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "¿Cómo debe ser el espacio de calma al que se invita a un estudiante durante una desregulación?",
+   "o": [
+    "Libre de estímulos, que le permita autorregularse, sin intervención directa de terceros",
+    "Una sala con el resto del curso mirando",
+    "Un lugar cerrado con llave",
+    "La oficina del director, con varios adultos dando consejos"
+   ],
+   "c": 0,
+   "e": "Los lineamientos recomiendan un espacio de calma libre de estímulos y sin intervención de terceros.",
+   "s": [
+    [
+     "tea_paec"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Ante un riesgo inminente y tras agotar medidas no invasivas, fue necesaria una contención física. Según los lineamientos Mineduc, ¿por cuánto tiempo procede?",
+   "o": [
+    "Hasta que termine la jornada escolar",
+    "Hasta que el estudiante pida disculpas",
+    "Por el tiempo que fije el reglamento, sin límite",
+    "Por el menor tiempo posible, mientras llega la familia o el servicio de urgencia"
+   ],
+   "c": 3,
+   "e": "La contención es un último recurso y se usa por el menor tiempo posible.",
+   "s": [
+    [
+     "tea_paec"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "En plena crisis, un profesor se pone frente al estudiante y lo mira fijo a los ojos para que lo escuche. Según los lineamientos Mineduc:",
+   "o": [
+    "Es lo recomendado para que el estudiante obedezca",
+    "Se debe evitar el contacto visual directo durante la crisis",
+    "Solo es un problema si el profesor grita",
+    "Corresponde si el estudiante tiene más de 12 años"
+   ],
+   "c": 1,
+   "e": "Entre lo que no se hace en una desregulación está mantener contacto visual directo.",
+   "s": [
+    [
+     "tea_paec"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Mientras un estudiante está en crisis, dos adultos comentan a su lado lo que hizo. Según los lineamientos Mineduc:",
+   "o": [
+    "Está bien si hablan en voz baja",
+    "Ayuda a que el estudiante entienda su error",
+    "No se debe hablar del estudiante en su presencia",
+    "Es necesario para registrar el episodio"
+   ],
+   "c": 2,
+   "e": "Los lineamientos indican no hablar del estudiante frente a él o ella.",
+   "s": [
+    [
+     "tea_paec"
+    ]
+   ]
+  }
+ ],
+ "fichas": [
+  {
+   "t": "El protocolo de desregulación es obligatorio",
+   "r": "La Ley 21.545 pide ajustar los reglamentos para abordar las desregulaciones. La circular de la Superintendencia (Res. Ex. 586 de 2023) exige un protocolo en el reglamento interno que asigne responsabilidades. Mineduc lo orienta en los lineamientos del PAEC de 2025.",
+   "et": 1,
+   "s": [
+    [
+     "l21545"
+    ],
+    [
+     "c586"
+    ],
+    [
+     "tea_paec"
+    ]
+   ]
+  }
+ ]
+}

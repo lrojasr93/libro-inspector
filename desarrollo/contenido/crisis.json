@@ -1,0 +1,52 @@
+{
+  "fuentes": {
+    "tea_paec": { "n": "Lineamientos para la elaboración de planes de acompañamiento emocional y conductual (PAEC) del estudiantado autista, Ley 21.545 (2025)", "org": "Mineduc · Educación Especial", "u": "https://especial.mineduc.cl/wp-content/uploads/sites/31/2025/11/LINEAMIENTOS-PAEC-Ley-Autismo-21.545.pdf" },
+    "tea_guia08": { "n": "Guía de apoyo técnico-pedagógico: necesidades educativas especiales en Educación Parvularia. Autismo (2008)", "org": "Mineduc · Educación Especial", "u": "https://especial.mineduc.cl/wp-content/uploads/sites/31/2016/08/GuiaAutismo.pdf" }
+  },
+  "fichas": [
+    { "t": "Conducta desafiante: ¿qué necesita?", "r": "La conducta siempre comunica un mensaje. A veces no es desafío, sino que el estudiante no entendió lo que se le pidió. A mediano plazo se le enseñan habilidades alternativas que cumplan la misma función que esa conducta.", "s": [["tea_paec", "p. 35"], ["tea_guia08", "p. 44"], ["dec", "seguimiento"]] },
+    { "t": "Crisis hacia afuera y hacia adentro", "r": "Mineduc distingue el meltdown (gritos, llanto, patadas) del shutdown (el estudiante se retira, puede dejar de hablar o buscar un lugar tranquilo). Ambos requieren atención: un estudiante callado también puede estar sobrepasado.", "s": [["tea_paec", "pp. 35 y 36"]] },
+    { "t": "Desescalar: primero el adulto se regula", "r": "El adulto mantiene la calma y modela autorregulación. Usa lenguaje simple, valida lo que el estudiante siente, no debate ni negocia, evita el contacto físico no pedido y mantiene pocos adultos cerca.", "s": [["tea_paec", "pp. 32 a 34"]] },
+    { "t": "Seguimiento: aprender del episodio", "r": "El protocolo define quién registra, cómo, y cómo y en qué plazo se informa a la familia. Luego se evalúan las respuestas usadas para mejorar, y se acuerda un tiempo y un encargado para la reparación.", "s": [["tea_paec", "p. 39"], ["dec", "reparación"]] }
+  ],
+  "preguntas": [
+    { "n": 1, "q": "Tras una mañana ruidosa, un estudiante deja de hablar, se va a un rincón y no responde. ¿Cómo se interpreta?", "o": ["Puede ser un shutdown, una crisis hacia adentro que también necesita apoyo", "Indica que ya está tranquilo y no necesita nada", "Es una falta de respeto que se anota", "Se resuelve exigiéndole que vuelva a su puesto"], "c": 0, "e": "Los lineamientos Mineduc describen el shutdown como un bloqueo interno y piden atender las conductas internalizantes.", "s": [["tea_paec", "pp. 35 y 36"]] },
+    { "n": 1, "q": "Durante una desescalada, ¿qué corresponde?", "o": ["Discutir con el estudiante hasta que reconozca su error", "Ofrecerle premios a cambio de que se calme", "Hablar con lenguaje simple, validar lo que siente y mantener pocos adultos cerca", "Rodearlo con varios adultos para controlarlo"], "c": 2, "e": "Mineduc recomienda calma, lenguaje simple, validar, no negociar y reducir el número de personas.", "s": [["tea_paec", "pp. 32 a 34"]] },
+    { "n": 1, "q": "Un estudiante tira su estuche cada vez que le piden leer en voz alta. ¿Cuál es un enfoque adecuado?", "o": ["Castigarlo siempre igual hasta que pare", "Ignorar la situación sin informar a nadie", "Exponerlo ante el curso para que se avergüence", "Pensar qué está comunicando y buscar con el equipo una forma alternativa de expresarlo"], "c": 3, "e": "La conducta comunica; se busca su función y se enseñan habilidades alternativas que cumplan esa misma función.", "s": [["tea_paec", "p. 35"], ["dec", "seguimiento"]] },
+    { "n": 2, "q": "Según los lineamientos Mineduc, ¿qué debe definir el protocolo respecto de lo que ocurre tras un episodio?", "o": ["Solo la sanción aplicable", "Quién registra, cómo, y cómo y en qué plazo se informa a la familia", "Que no se registre para proteger la privacidad", "Que la familia firme una renuncia a reclamar"], "c": 1, "e": "El protocolo asigna el registro y fija cómo y cuándo se informa a la familia.", "s": [["tea_paec", "p. 39"]] },
+    { "n": 2, "q": "En plena crisis, un adulto quiere anunciarle al estudiante la medida disciplinaria que le aplicarán. Según los lineamientos Mineduc:", "o": ["Es lo mejor, para que entienda las consecuencias", "Se debe hacer frente al curso", "Se debe evitar iniciar medidas disciplinarias durante la crisis", "Solo se permite si el estudiante es mayor de 14 años"], "c": 2, "e": "Entre lo que se evita durante la crisis está iniciar medidas disciplinarias; la conversación viene cuando hay calma.", "s": [["tea_paec", "pp. 32 a 34"]] }
+  ],
+  "casos": [
+    { "n": 2, "titulo": "Golpe en el pasillo", "intro": "Ignacio, de 8° básico, tiene un PAEC. Después de una prueba, un compañero se burla de él. Ignacio grita, patea un basurero y lanza su mochila. Un grupo de estudiantes se junta a mirar.", "pasos": [
+      { "q": "Eres el primer adulto en llegar. ¿Qué haces?", "o": [
+        { "t": "Le gritas que se detenga y lo tomas del brazo.", "p": 0, "f": "Gritar y tocarlo sin que lo pida aumenta la escalada." },
+        { "t": "Pides con calma al grupo que se retire, apartas objetos peligrosos y te ubicas a una distancia segura hablando poco y con voz baja.", "p": 2, "f": "Bien: reduces público y riesgos, y acompañas sin invadir." },
+        { "t": "Dispersas al grupo y lo dejas solo mientras vas a buscar ayuda.", "p": 1, "f": "Reducir el público está bien, pero el estudiante necesita un adulto que lo acompañe; pide apoyo sin dejarlo solo." }
+      ] },
+      { "q": "Ignacio se sienta en el suelo y llora. Llega el adulto encargado según su PAEC. ¿Qué haces ahora?", "o": [
+        { "t": "Asumes el rol de acompañante externo: avisas a dirección y a la familia según el PAEC, registrando la hora.", "p": 2, "f": "Bien: un adulto acompaña, otro coordina, y se informa por la vía acordada." },
+        { "t": "Te quedas al lado del encargado para ayudar a convencerlo.", "p": 1, "f": "Tu intención es apoyar, pero se recomienda mantener pocos adultos cerca." },
+        { "t": "Le pides que explique ya por qué lo hizo.", "p": 0, "f": "No se razona con el estudiante sobre su conducta en plena crisis." }
+      ] },
+      { "q": "Al día siguiente, ¿cómo cierras el episodio?", "o": [
+        { "t": "Registras solo «pateó un basurero».", "p": 1, "f": "Registrar es necesario, pero sin contexto (la burla, lo que funcionó) no sirve para aprender del episodio." },
+        { "t": "Propones suspenderlo sin revisar su PAEC.", "p": 0, "f": "No se aplican medidas fundadas en su condición sin analizar el origen de la conducta." },
+        { "t": "Registras en la bitácora qué lo gatilló, qué se hizo y qué funcionó, y lo revisas con el equipo, incluyendo la reparación y la burla del compañero.", "p": 2, "f": "Bien: el registro y la evaluación permiten ajustar el plan y abordar también la conducta del otro estudiante." }
+      ] }
+    ], "claves": ["Reducir el público y los objetos de riesgo, y acompañar a distancia.", "Mantener pocos adultos con roles claros: uno acompaña, otro coordina.", "No razonar ni sancionar en plena crisis.", "Registrar con contexto y evaluar en equipo para ajustar el PAEC."], "s": [["dec", "etapas 1 y 2, roles"], ["tea_paec", "pp. 32 a 39"], ["c586"]] }
+  ],
+  "vf": [
+    { "a": "Un estudiante que se queda callado y retraído no puede estar en crisis.", "v": false, "e": "El shutdown es una crisis hacia adentro: el estudiante se retira o deja de hablar.", "s": [["tea_paec", "pp. 35 y 36"]] },
+    { "a": "El adulto que acompaña una crisis debe primero mantener su propia calma.", "v": true, "e": "Los lineamientos piden que el adulto se regule y modele autorregulación.", "s": [["tea_paec", "p. 32"]] },
+    { "a": "Durante la crisis conviene negociar con el estudiante para que se calme.", "v": false, "e": "Negociar durante la crisis está entre lo que se recomienda evitar.", "s": [["tea_paec", "pp. 32 a 34"]] },
+    { "a": "A mediano plazo se enseñan habilidades alternativas que cumplan la misma función que la conducta de desregulación.", "v": true, "e": "El protocolo de la Seremi de Valparaíso lo plantea como parte del seguimiento.", "s": [["dec", "seguimiento"]] },
+    { "a": "La reparación hacia terceros debe hacerse de inmediato, aunque el estudiante siga alterado.", "v": false, "e": "La reparación se hace cuando el estudiante ha vuelto a la calma, sin apresurar el proceso.", "s": [["dec", "reparación"]] },
+    { "a": "Corregir las groserías involuntarias (coprolalia) en plena crisis ayuda a que el estudiante se calme.", "v": false, "e": "Los lineamientos Mineduc indican no corregir la coprolalia durante la crisis.", "s": [["tea_paec", "pp. 32 a 34"]] },
+    { "a": "El contacto físico se ofrece solo según el perfil sensorial del estudiante o si lo pide.", "v": true, "e": "Los lineamientos piden evitar el contacto físico salvo que sea solicitado o acorde a su perfil sensorial.", "s": [["tea_paec", "pp. 32 a 34"]] },
+    { "a": "El registro de un episodio sirve como recurso para aprender y mejorar las respuestas.", "v": true, "e": "El seguimiento del episodio se plantea como una oportunidad de aprendizaje y mejora.", "s": [["tea_paec", "p. 39"]] }
+  ],
+  "orden": [
+    { "t": "Ordena estos pasos del protocolo de desregulación según los lineamientos Mineduc.", "pasos": ["Respuesta inicial del adulto más cercano", "Evaluar la situación y si corresponde activar el protocolo", "Activar el protocolo", "Acompañar y proteger al estudiante y a los demás", "Recuperar la calma del estudiante y del entorno", "Evaluar las respuestas usadas y registrar el episodio"], "e": "Primero se actúa y se evalúa, luego se protege a todos; la evaluación y el registro vienen cuando hay calma.", "s": [["tea_paec", "pp. 38 y 39"]] },
+    { "t": "Ordena el seguimiento posterior a una crisis.", "pasos": ["Esperar a que el estudiante haya vuelto a la calma", "Mostrarle afecto y comprensión", "Conversar lo ocurrido y acordar cómo reparar, sin apresurar", "Registrar la intervención en la bitácora", "Revisar con el equipo y la familia qué la gatilló y ajustar el plan"], "e": "La conversación y la reparación requieren calma; el registro permite revisar el episodio y mejorar el plan.", "s": [["dec", "reparación y bitácora"], ["tea_paec", "p. 39"]] }
+  ]
+}

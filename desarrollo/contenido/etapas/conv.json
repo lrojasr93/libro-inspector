@@ -1,0 +1,67 @@
+{
+  "fuentes": {},
+  "etapas": {
+    "f9": 1, "f11": 1, "f12": 1, "f32": 1,
+    "f16": 2, "f18": 2, "f19": 2, "f31": 2, "f36": 2,
+    "f21": 3, "f33": 3, "f34": 3, "f37": 3,
+    "f35": 4, "f40": 4,
+    "p7": 1, "p9": 1, "p44": 1,
+    "p13": 2, "p15": 2, "p27": 2, "p32": 2, "p47": 2, "p75": 2, "p76": 2, "p77": 2, "p79": 2, "p80": 2,
+    "p16": 3, "p26": 3, "p30": 3, "p81": 3,
+    "p28": 4, "p29": 4, "p31": 4, "p78": 4,
+    "c14": 3, "c15": 4,
+    "r11": 2, "r13": 2, "r16": 2, "r17": 2,
+    "r14": 3, "r15": 3, "r19": 3, "r20": 3,
+    "r12": 4, "r18": 4
+  },
+  "lecturas": [
+    {
+      "et": 1,
+      "t": "La convivencia educativa y la Ley 21.809",
+      "p": [
+        "Desde el 1 de julio de 2026 rige la Ley 21.809 sobre convivencia, buen trato y bienestar de las comunidades educativas. Según las orientaciones del Mineduc, su objetivo es «prevenir y erradicar el acoso escolar, la discriminación y todo tipo de violencia» en los establecimientos. La ley define la buena convivencia como «la coexistencia armónica de los miembros de la comunidad educativa» y se apoya en la Política Nacional de Convivencia Educativa 2024-2030, que pone la salud mental como eje central.",
+        "Para lograrlo, cada establecimiento debe tener un equipo de convivencia liderado por un coordinador o coordinadora de convivencia educativa. Esta persona debe ser profesional de la educación o del área psicosocial o psicopedagógica y trabajar con jornada completa y dedicación exclusiva. Hay excepciones: establecimientos rurales, aulas hospitalarias, contextos de encierro, educación parvularia y matrícula inferior a 150. En esos casos basta designar a un coordinador entre el personal que ya existe.",
+        "El trabajo se ordena en dos documentos. El Plan de Gestión de Convivencia Educativa fija objetivos, acciones y metas, e incluye líneas como el bienestar y la salud mental, la prevención de la conducta suicida y la prevención del consumo de drogas y alcohol. Se actualiza en forma participativa al menos cada cuatro años. El reglamento interno, por su parte, regula derechos, deberes, faltas, medidas y protocolos, y debe ofrecer un canal de denuncia seguro y confidencial que resguarde la identidad de quien denuncia.",
+        "¿Dónde entra el inspector o inspectora? Eres uno de los adultos que más ve lo que pasa en patios, pasillos y portería. La ley te pide reportar los hechos que puedan ser acoso, violencia o discriminación, registrarlos con cuidado y derivarlos al equipo de convivencia. No resuelves solo: trabajas dentro del plan y del reglamento de tu establecimiento."
+      ],
+      "s": [["conv_ori21809"], ["l21809", "arts. 15, 16 A, 16 D y 16 E"]],
+      "preguntas": [
+        {"n": 1, "et": 1, "q": "Según las orientaciones del Mineduc, ¿cuál es el objetivo de la Ley 21.809?", "o": ["Aumentar las horas de clases de orientación", "Prevenir y erradicar el acoso escolar, la discriminación y todo tipo de violencia", "Reemplazar el reglamento interno por un reglamento nacional único", "Traspasar la convivencia escolar a los tribunales de familia"], "c": 1, "e": "La lectura cita ese objetivo tal como lo plantean las orientaciones de implementación de la ley.", "s": [["conv_ori21809"]]},
+        {"n": 1, "et": 1, "q": "Como regla general, ¿con qué jornada trabaja el coordinador o coordinadora de convivencia educativa?", "o": ["Media jornada, compartida con otro cargo", "Solo las horas que fije cada semestre el consejo escolar", "Jornada completa y dedicación exclusiva", "Por horas, según la cantidad de casos"], "c": 2, "e": "La ley exige jornada completa con dedicación exclusiva, salvo las excepciones que indica.", "s": [["l21809", "art. 15"]]},
+        {"n": 1, "et": 1, "q": "Un liceo tiene 120 estudiantes matriculados. ¿Qué pasa con la coordinación de convivencia?", "o": ["Basta designar a un coordinador entre el personal existente", "No necesita coordinador de convivencia", "Debe contratar un equipo de tres profesionales exclusivos", "La coordinación la asume la Superintendencia"], "c": 0, "e": "Con matrícula inferior a 150 se permite designar a un coordinador de la dotación existente.", "s": [["conv_ori21809"]]},
+        {"n": 1, "et": 1, "q": "¿Cada cuánto tiempo, como mínimo, se actualiza en forma participativa el Plan de Gestión de Convivencia Educativa?", "o": ["Cada año", "Cada dos años", "Cada diez años", "Al menos cada cuatro años"], "c": 3, "e": "La actualización participativa del plan es al menos cada cuatro años.", "s": [["l21809", "art. 16 H"], ["conv_ori21809"]]}
+      ]
+    },
+    {
+      "et": 3,
+      "t": "Cuando hay una falta: cómo avanza el procedimiento",
+      "p": [
+        "Cuando ocurre un hecho que puede ser una falta a la convivencia, el reglamento interno indica cómo se investiga y qué medidas se pueden tomar. La Ley 21.809 exige que esa investigación respete cuatro principios: imparcialidad, proporcionalidad, confidencialidad y celeridad. Quienes participan tienen derecho a ser oídos y a presentar antecedentes. Si la investigación involucra a estudiantes, el plazo máximo es de dos meses.",
+        "Lo primero es proteger. Desde que el establecimiento toma conocimiento de los hechos, y durante todo el proceso, se pueden aplicar medidas de protección para la persona afectada. Mientras tanto, tu aporte como inspector o inspectora es dejar un registro claro de lo que viste u oíste, con fecha, hora y lugar, e informar al equipo de convivencia según el protocolo. No decides tú la sanción: eso lo resuelve quien indica el reglamento.",
+        "Al cerrar la investigación, la ley pide preferir medidas formativas y pedagógicas, proporcionales a la falta. La expulsión y la cancelación de matrícula son excepcionales: según el Mineduc, se usan cuando otros procedimientos no dieron resultado y está en riesgo la integridad de la comunidad. Antes de decidirlas, una comisión emite un informe.",
+        "Si el director aplica una expulsión, debe notificar al apoderado. Si el estudiante es mayor de edad, basta con notificarlo a él. En la notificación se informan los plazos para pedir reconsideración, y el director comunica la medida dentro de cinco días hábiles a la Superintendencia de Educación y a la Seremi. Luego, el Mineduc vela por la reubicación del estudiante e informa a la Defensoría de la Niñez. Así se busca que nadie quede fuera del sistema escolar."
+      ],
+      "s": [["l21809", "art. 16 E letras g, i y j"], ["conv_ori21809"]],
+      "preguntas": [
+        {"n": 1, "et": 3, "q": "¿Qué principios debe respetar la investigación de una falta según la Ley 21.809?", "o": ["Rapidez, castigo ejemplar, publicidad y firmeza", "Imparcialidad, proporcionalidad, confidencialidad y celeridad", "Voluntariedad, neutralidad, gratuidad y oralidad", "Reserva total, sin derecho a presentar antecedentes"], "c": 1, "e": "La ley exige imparcialidad, proporcionalidad, confidencialidad y celeridad en la investigación.", "s": [["l21809", "art. 16 E letra g"]]},
+        {"n": 1, "et": 3, "q": "¿Desde cuándo se pueden aplicar medidas de protección para la persona afectada?", "o": ["Desde que el establecimiento toma conocimiento de los hechos", "Solo cuando termina la investigación", "Solo si lo ordena un tribunal", "Desde que el apoderado firma una autorización"], "c": 0, "e": "Las medidas de protección proceden desde que el establecimiento conoce los hechos y durante el proceso.", "s": [["conv_ori21809"]]},
+        {"n": 1, "et": 3, "q": "Según la lectura, ¿cuál es tu aporte como inspector o inspectora cuando presencias una posible falta?", "o": ["Decidir la sanción en el momento", "Citar a ambas familias a un careo", "Registrar con claridad lo que viste u oíste e informar al equipo de convivencia", "Esperar a que alguien presente una denuncia formal"], "c": 2, "e": "Tu rol es registrar los hechos con fecha, hora y lugar e informar según el protocolo; la sanción la decide quien indica el reglamento.", "s": [["l21809", "art. 16 E letra f"]]},
+        {"n": 1, "et": 3, "q": "Si se expulsa a un estudiante mayor de edad, ¿a quién se notifica la medida?", "o": ["Solo a la Seremi", "Al apoderado que figure en la ficha de matrícula", "A la Defensoría de la Niñez", "Basta con notificar al propio estudiante"], "c": 3, "e": "Las orientaciones indican que, si el estudiante es mayor de edad, basta notificarlo a él.", "s": [["conv_ori21809"]]}
+      ]
+    }
+  ],
+  "preguntas": [
+    {"n": 1, "et": 1, "q": "¿En qué política nacional se sustenta la Ley 21.809, según las orientaciones del Mineduc?", "o": ["La Política Nacional de Convivencia Educativa 2024-2030", "La Política Nacional de Seguridad Pública", "El Plan Nacional de Lectura", "La Política de Infraestructura Escolar"], "c": 0, "e": "Las orientaciones señalan que la ley se sustenta en la Política Nacional de Convivencia Educativa 2024-2030.", "s": [["conv_ori21809"]]},
+    {"n": 1, "et": 1, "q": "¿Quiénes forman parte de la comunidad educativa que participa en la convivencia?", "o": ["Solo directivos y docentes", "Solo estudiantes y sus familias", "Estudiantes, familias, docentes, asistentes de la educación y directivos", "Solo el equipo de convivencia"], "c": 2, "e": "Las orientaciones incluyen a todos los integrantes: estudiantes, familias, docentes, asistentes y directivos.", "s": [["conv_ori21809"]]},
+    {"n": 1, "et": 2, "q": "En un conflicto, la Cartilla 6 distingue posición e interés. ¿Qué es el interés?", "o": ["Lo que cada parte pide en voz alta", "El motivo que está detrás de lo que se pide", "La sanción que espera cada parte", "La opinión del adulto que media"], "c": 1, "e": "La posición es lo que se pide y el interés es el motivo; la cartilla advierte no confundirlos.", "s": [["conv_cart6"]]},
+    {"n": 1, "et": 2, "q": "¿Cuál de estos NO es uno de los cinco estilos para enfrentar conflictos que describe la Cartilla 6?", "o": ["Colaborativo", "Evitativo", "De compromiso", "Punitivo"], "c": 3, "e": "Los estilos son competitivo, acomodativo, colaborativo, de compromiso y evitativo.", "s": [["conv_cart6"]]},
+    {"n": 1, "et": 3, "q": "Antes de iniciar una mediación, ¿en qué condición deben estar las partes según la Cartilla 6?", "o": ["Calmadas y con un clima de confianza", "Con la sanción ya decidida", "Acompañadas de sus apoderados", "Recién ocurrido el hecho, aunque estén alteradas"], "c": 0, "e": "La mediación requiere que las partes estén calmadas y que exista confianza.", "s": [["conv_cart6"]]},
+    {"n": 1, "et": 3, "q": "En la negociación entre estudiantes, ¿cuál es el primer paso según la Cartilla 6?", "o": ["Exponer los intereses de cada uno", "Acordar la solución", "Acordar dialogar con respeto", "Pedir a un adulto que decida"], "c": 2, "e": "La negociación parte acordando dialogar con respeto; luego se aclara el conflicto, se exponen intereses y se acuerda la solución.", "s": [["conv_cart6"]]},
+    {"n": 1, "et": 3, "q": "¿En qué momento deben recibir los apoderados el reglamento interno y el Plan de Gestión de Convivencia?", "o": ["Solo si hay un conflicto con su hijo", "Al momento de la matrícula", "Al final del año escolar", "Cuando lo pidan por Transparencia"], "c": 1, "e": "La Ley 21.809 dispone que se entreguen al matricular y que la comunidad sea informada al inicio de cada año.", "s": [["l21809", "art. 16 G"]]},
+    {"n": 1, "et": 3, "q": "Al escuchar a un estudiante molesto, ¿qué herramienta de escucha activa recomienda la Cartilla 6?", "o": ["Sermonear para que entienda su error", "Usar la ironía para bajar la tensión", "Interpretar lo que realmente quiso decir", "Parafrasear y reflejar sus emociones"], "c": 3, "e": "La cartilla recomienda parafrasear y reflejar emociones, y evitar sermonear, interpretar o ironizar.", "s": [["conv_cart6"]]},
+    {"n": 1, "et": 3, "q": "¿Qué estructura propone la Cartilla 6 para un mensaje en primera persona?", "o": ["«Yo me siento… cuando… porque…»", "«Tú siempre… y nunca…»", "«Si no lo haces, entonces…»", "«Todos dicen que tú…»"], "c": 0, "e": "El mensaje en primera persona expresa la propia emoción sin acusar al otro.", "s": [["conv_cart6"]]},
+    {"n": 2, "et": 4, "q": "¿Qué establecimientos deben crear un Comité de Buena Convivencia Educativa?", "o": ["Todos los que tengan más de 150 estudiantes", "Solo los liceos técnico-profesionales", "Los que no están obligados a tener Consejo Escolar", "Solo los que tuvieron una expulsión el año anterior"], "c": 2, "e": "El comité cumple el propósito del Consejo Escolar donde este no es obligatorio.", "s": [["conv_ori21809"]]},
+    {"n": 2, "et": 4, "q": "Al intentar una conversación, un estudiante dice que «no hay ningún problema» mientras el otro se siente sometido. ¿Qué advierte la Cartilla 6?", "o": ["Que basta con insistir hasta que ambos reconozcan el conflicto", "Que si una parte no reconoce el conflicto puede haber abuso de poder o violencia", "Que se debe aplicar de inmediato un arbitraje pedagógico", "Que el conflicto se resolverá solo con el tiempo"], "c": 1, "e": "Si una parte no reconoce el conflicto puede haber abuso de poder o violencia, que no se trata como un simple conflicto.", "s": [["conv_cart6"]]},
+    {"n": 2, "et": 4, "q": "Tras resolver un conflicto, ¿qué frase sugiere evitar la Cartilla 6?", "o": ["«¿Cómo te sientes ahora?»", "«Gracias por conversar con calma»", "«Si vuelve a pasar, puedes buscarme»", "«Ya pasó, no te enojes»"], "c": 3, "e": "Resolver un conflicto no devuelve automáticamente a la amistad previa, por eso no se minimiza lo que sienten.", "s": [["conv_cart6"]]}
+  ]
+}

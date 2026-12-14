@@ -1,0 +1,102 @@
+{
+  "fuentes": {
+    "conv_orient2011": { "n": "Orientaciones para la elaboración y revisión de reglamentos de convivencia escolar (2011)", "org": "Mineduc · División de Educación General", "u": "https://epja.mineduc.cl/wp-content/uploads/sites/43/2016/05/Reglamento-de-Convivencia-Escolar.pdf" },
+    "conv_cart6": { "n": "Política Nacional de Convivencia Educativa 2024-2030, Cartilla 6: Resolución dialogada y pacífica de conflictos", "org": "Mineduc", "u": "https://culturaeducativa.mineduc.gob.cl/wp-content/uploads/2025/12/Cartilla-6.pdf" },
+    "conv_cart2": { "n": "Política Nacional de Convivencia Educativa 2024-2030, Cartilla 2: Iniciando en familia el camino de la convivencia", "org": "Mineduc", "u": "https://culturaeducativa.mineduc.gob.cl/wp-content/uploads/2025/12/Cartilla-2.pdf" },
+    "conv_gcc": { "n": "Decálogo para la Gestión Colaborativa de Conflictos (tríptico)", "org": "Mineduc · Cultura Educativa", "u": "https://culturaeducativa.mineduc.gob.cl/wp-content/uploads/2023/12/Triptico_decalogo_GCC.pdf" },
+    "conv_herr": { "n": "Herramientas metodológicas para la pedagogización de la convivencia educativa (2025)", "org": "Subsecretaría de Educación · Mineduc", "u": "https://culturaeducativa.mineduc.gob.cl/wp-content/uploads/2026/03/02.-Herramientas-Metodologicas-para-la-Pedagogizacion-de-la-Convivencia-.pdf" },
+    "conv_ori21809": { "n": "Orientaciones para la implementación de la Ley N.° 21.809 (2026)", "org": "Mineduc", "u": "https://culturaeducativa.mineduc.gob.cl/wp-content/uploads/2026/08/ORIENTACIONES-PARA-LA-IMPLEMENTACION-DE-LA-LEY-21.809.pdf" }
+  },
+  "fichas": [],
+  "preguntas": [
+    { "n": 1, "q": "¿Qué técnica de resolución pacífica de conflictos se da cuando las partes buscan por sí mismas una solución, sin un tercero?", "o": ["Arbitraje pedagógico", "Mediación", "Negociación", "Conciliación ante la Superintendencia"], "c": 2, "e": "En la negociación las partes en conflicto buscan por sí mismas una solución y llegan a un acuerdo en que ambas ceden algo.", "s": [["conv_cart6", "p. 13"], ["conv_orient2011"]] },
+    { "n": 1, "q": "En el arbitraje pedagógico, el tercero neutral:", "o": ["Decide por las partes una solución justa y formativa", "Solo ayuda a que conversen, sin proponer nada", "Registra el conflicto y lo envía a tribunales", "Representa a la parte más afectada"], "c": 0, "e": "En el arbitraje un adulto con atribuciones en la escuela decide por las partes, buscando una solución justa y formativa.", "s": [["conv_cart6", "p. 13"], ["conv_orient2011"]] },
+    { "n": 2, "q": "Según la Ley 21.809, la gestión colaborativa de conflictos del reglamento interno se rige por los principios de:", "o": ["Celeridad, sanción y publicidad", "Obligatoriedad, gradualidad y reparación", "Imparcialidad, proporcionalidad y celeridad", "Voluntariedad, confidencialidad, igualdad, imparcialidad y neutralidad"], "c": 3, "e": "El art. 16 E letra k de la LGE fija esos cinco principios para la gestión colaborativa de conflictos.", "s": [["l21809", "art. 16 E letra k LGE"]] },
+    { "n": 2, "q": "¿En qué casos la Ley 21.809 excluye la gestión colaborativa de conflictos (como la mediación)?", "o": ["Cuando los estudiantes son de distinto curso", "Cuando se trata de hechos constitutivos de delito o de vulneración de derechos fundamentales", "Cuando el conflicto ocurre fuera del establecimiento", "Cuando uno de los apoderados no asiste a la reunión"], "c": 1, "e": "La ley señala que estos mecanismos no se aplican a hechos que constituyen delito ni a vulneraciones de derechos fundamentales.", "s": [["l21809", "art. 16 E letra k LGE"], ["conv_ori21809", "p. 8"]] },
+    { "n": 1, "q": "Un apoderado reclama que nadie le explicó una anotación de convivencia de su hijo. Según la LGE, los apoderados tienen derecho a:", "o": ["Revisar el libro de clases de todo el curso", "Anular la anotación si no están de acuerdo", "Ser informados sobre el rendimiento y la convivencia de su hijo y ser escuchados", "Elegir qué medida se aplica a su hijo"], "c": 2, "e": "El art. 10 letra b de la LGE reconoce el derecho de los apoderados a ser informados sobre rendimiento y convivencia, y a ser escuchados.", "s": [["lge", "art. 10 letra b"]] },
+    { "n": 1, "q": "En la disciplina formativa, el «servicio pedagógico» consiste en:", "o": ["Una acción en el tiempo libre del estudiante, asesorado por un docente", "Una suspensión de clases con tareas para la casa", "Limpiar el colegio como castigo frente a otros", "Una multa que paga el apoderado"], "c": 0, "e": "Las orientaciones Mineduc lo describen como una acción en el tiempo libre del estudiante con asesoría de un docente.", "s": [["conv_orient2011"]] },
+    { "n": 2, "q": "Según las orientaciones del Mineduc, una acción reparatoria debe ser:", "o": ["Impuesta por el inspector para que sea efectiva", "Voluntaria y proporcional al daño causado", "Pública, para que sirva de ejemplo al curso", "Igual para todas las faltas, sin importar el daño"], "c": 1, "e": "La reparación debe ser absolutamente voluntaria y proporcional al daño causado.", "s": [["conv_orient2011"]] }
+  ],
+  "casos": [
+    {
+      "n": 1,
+      "titulo": "Discusión por la pelota",
+      "intro": "En el recreo, dos estudiantes de 6° básico discuten a gritos y se empujan por quién usa la pelota. No hay heridos. Ambos dicen que el otro empezó.",
+      "pasos": [
+        {
+          "q": "¿Qué haces en el momento?",
+          "o": [
+            { "t": "Te acercas, los separas con calma, revisas que nadie esté herido y los llevas a un lugar tranquilo.", "p": 2, "f": "Primero se detiene la situación y se cuida a ambos; luego se conversa con calma." },
+            { "t": "Los retas frente a todos y les quitas la pelota.", "p": 1, "f": "Detienes la discusión, pero la exposición pública no ayuda a resolver ni a aprender." },
+            { "t": "Los dejas, porque es algo normal entre niños.", "p": 0, "f": "Los adultos deben intervenir cuando está en juego la seguridad; un conflicto mal resuelto puede escalar." }
+          ]
+        },
+        {
+          "q": "Ya están calmados. ¿Cómo abordas el conflicto?",
+          "o": [
+            { "t": "Escuchas la versión de cada uno y les ofreces una mediación, si ambos aceptan.", "p": 2, "f": "Antes de cualquier medida hay que conocer todas las versiones, y la mediación es voluntaria." },
+            { "t": "Los obligas a darse la mano y pedirse perdón.", "p": 0, "f": "Una reparación impuesta no es formativa: la acción reparatoria debe ser voluntaria." },
+            { "t": "Anotas a ambos en el libro de clases y los mandas a la sala.", "p": 1, "f": "Registrar es útil, pero se pierde la oportunidad de que ellos construyan una solución." }
+          ]
+        },
+        {
+          "q": "Llegan a un acuerdo para turnarse la pelota. ¿Qué sigue?",
+          "o": [
+            { "t": "Registras el acuerdo, informas al profesor jefe y en unos días verificas si se cumple.", "p": 2, "f": "El seguimiento de los acuerdos permite ajustar si algo no funciona." },
+            { "t": "Das el tema por cerrado.", "p": 0, "f": "Sin seguimiento no sabes si el acuerdo resolvió el problema." },
+            { "t": "Envías una nota a los apoderados y no vuelves a revisar el caso.", "p": 1, "f": "Informar está bien, pero falta acompañar el cumplimiento del acuerdo." }
+          ]
+        }
+      ],
+      "claves": ["Detener y resguardar antes de conversar", "Escuchar la versión de todos antes de aplicar una medida", "La mediación y la reparación son voluntarias", "Registrar y dar seguimiento a los acuerdos"],
+      "s": [["conv_cart6", "pp. 10-14"], ["conv_orient2011"], ["conv_gcc", "puntos 2 y 9"]]
+    },
+    {
+      "n": 2,
+      "titulo": "Un apoderado furioso en la entrada",
+      "intro": "Un apoderado llega a la portería gritando. Dice que un compañero golpeó a su hijo de 5° básico y exige entrar a la sala para «hablar» con ese niño.",
+      "pasos": [
+        {
+          "q": "¿Cuál es tu primera reacción?",
+          "o": [
+            { "t": "Mantienes la calma, le explicas que no puede entrar a la sala y lo invitas a un espacio aparte para escucharlo.", "p": 2, "f": "Proteges a los estudiantes y, a la vez, respetas su derecho a ser escuchado." },
+            { "t": "Lo acompañas a la sala para que todo se aclare rápido.", "p": 0, "f": "Exponer a un estudiante a un adulto alterado pone en riesgo su integridad." },
+            { "t": "Le dices que se retire y vuelva con hora.", "p": 1, "f": "Mantienes la seguridad, pero no escuchas un reclamo que puede revelar una agresión." }
+          ]
+        },
+        {
+          "q": "Mientras habla, te insulta y te amenaza. ¿Qué haces?",
+          "o": [
+            { "t": "Pones un límite con tono firme, pides apoyo a un directivo, registras lo ocurrido e informas a la dirección.", "p": 2, "f": "La agresión de un apoderado a un trabajador es violencia en el trabajo ejercida por terceros y debe informarse." },
+            { "t": "Le respondes con el mismo tono para que te respete.", "p": 0, "f": "Responder con agresión aumenta el conflicto y no corresponde a un trato respetuoso." },
+            { "t": "Lo dejas desahogarse y no le cuentas a nadie.", "p": 1, "f": "Evitas escalar, pero la agresión debe informarse para activar el resguardo que corresponda." }
+          ]
+        },
+        {
+          "q": "¿Cómo canalizas su denuncia sobre el golpe a su hijo?",
+          "o": [
+            { "t": "Informas a la coordinación de convivencia para que active el protocolo y le explicas cómo será informado.", "p": 2, "f": "El reclamo se canaliza por el protocolo del reglamento interno y el apoderado tiene derecho a ser informado." },
+            { "t": "Le prometes que el otro niño será expulsado.", "p": 0, "f": "No puedes anticipar sanciones: hay un procedimiento con debido proceso." },
+            { "t": "Le sugieres juntarse con la otra familia para arreglarlo entre ellos.", "p": 1, "f": "Una mediación puede servir más adelante, pero la define el equipo de convivencia y siempre es voluntaria." }
+          ]
+        }
+      ],
+      "claves": ["Resguardar a los estudiantes: un apoderado alterado no entra a la sala", "La agresión de un apoderado a un funcionario es violencia en el trabajo por terceros", "Canalizar el reclamo por el protocolo del reglamento interno", "No prometer sanciones ni resultados"],
+      "s": [["l21809", "art. 16 B LGE"], ["l21827", "art. 7"], ["lge", "art. 10 letra b"], ["conv_cart2"]]
+    }
+  ],
+  "vf": [
+    { "a": "La mediación busca establecer quién es el culpable y qué sanción le corresponde.", "v": false, "e": "La mediación no establece sanciones ni culpables: busca un acuerdo para restablecer la relación.", "s": [["conv_orient2011"]] },
+    { "a": "La mediación no es aplicable cuando ha existido un uso ilegítimo de la fuerza o el poder.", "v": true, "e": "Las orientaciones Mineduc indican que la mediación no está pensada para abordar conductas de abuso.", "s": [["conv_orient2011"]] },
+    { "a": "La gestión colaborativa de conflictos del reglamento interno se rige, entre otros, por el principio de voluntariedad.", "v": true, "e": "La Ley 21.809 incluye la voluntariedad entre sus principios, junto a confidencialidad, igualdad, imparcialidad y neutralidad.", "s": [["l21809", "art. 16 E letra k LGE"]] },
+    { "a": "Para que una acción reparatoria sea efectiva, el inspector puede imponerla aunque el estudiante no quiera.", "v": false, "e": "La acción reparatoria debe ser voluntaria y proporcional al daño.", "s": [["conv_orient2011"]] },
+    { "a": "Antes de aplicar una sanción o medida, es necesario conocer la versión de todos los involucrados.", "v": true, "e": "También se consideran el contexto, la edad y el rol de cada persona.", "s": [["conv_orient2011"]] },
+    { "a": "Basta con que una de las partes quiera para que se haga una mediación.", "v": false, "e": "La mediación es voluntaria para las partes; además requiere que estén calmadas y que exista confianza.", "s": [["l21809", "art. 16 E letra k LGE"], ["conv_cart6", "p. 14"]] },
+    { "a": "Los apoderados tienen el deber de respetar la normativa interna y brindar un trato respetuoso a la comunidad educativa.", "v": true, "e": "Así lo establece el art. 10 letra b de la LGE.", "s": [["lge", "art. 10 letra b"]] },
+    { "a": "En educación parvularia se pueden aplicar medidas disciplinarias por faltas a la convivencia.", "v": false, "e": "En parvularia no se incorporan medidas disciplinarias; se usan medidas pedagógicas, por ejemplo para desarrollar la empatía.", "s": [["conv_ori21809", "p. 9"]] }
+  ],
+  "orden": [
+    { "t": "Ordena las etapas de una mediación según la Política Nacional de Convivencia Educativa.", "pasos": ["Premediación", "Presentación y reglas del encuentro", "Escuchar a cada parte («Cuéntame y te escucho»)", "Aclarar el problema", "Proponer soluciones", "Llegar a un acuerdo"], "e": "Primero se prepara y se fijan reglas; luego cada parte se siente escuchada, se entiende el problema y recién ahí se buscan soluciones y acuerdos.", "s": [["conv_cart6", "p. 14"]] },
+    { "t": "Ordena los pasos ante un apoderado molesto que llega a reclamar por un conflicto entre estudiantes.", "pasos": ["Mantener la calma y llevarlo a un espacio aparte, lejos de las salas", "Escuchar su reclamo sin prometer sanciones", "Registrar por escrito y en forma objetiva lo que relata", "Informar a la coordinación de convivencia para activar el protocolo", "Explicarle cómo y cuándo será informado del procedimiento"], "e": "Se resguarda a los estudiantes, se respeta el derecho del apoderado a ser escuchado e informado, y el caso se canaliza por el protocolo del reglamento.", "s": [["lge", "art. 10 letra b"], ["l21809", "arts. 16 A y 16 E LGE"], ["conv_cart2"]] }
+  ]
+}

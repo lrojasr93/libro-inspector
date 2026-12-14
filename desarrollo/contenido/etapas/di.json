@@ -1,0 +1,450 @@
+{
+ "fuentes": {},
+ "etapas": {
+  "f73": 1,
+  "f106": 1,
+  "f108": 1,
+  "f71": 2,
+  "f72": 2,
+  "f107": 2,
+  "f112": 2,
+  "f74": 3,
+  "f109": 3,
+  "f110": 3,
+  "f111": 4,
+  "f113": 4,
+  "p63": 1,
+  "p64": 2,
+  "p65": 2,
+  "p113": 2,
+  "p114": 2,
+  "p115": 2,
+  "p116": 2,
+  "p70": 3,
+  "p110": 3,
+  "p111": 3,
+  "p112": 3,
+  "p117": 3,
+  "c21": 3,
+  "c22": 4,
+  "r61": 2,
+  "r64": 2,
+  "r66": 3,
+  "r68": 3,
+  "r69": 3,
+  "r70": 3,
+  "r62": 4,
+  "r63": 4,
+  "r65": 4,
+  "r67": 4
+ },
+ "lecturas": [
+  {
+   "et": 1,
+   "t": "Discapacidad intelectual: qué es y qué la protege",
+   "p": [
+    "La discapacidad intelectual implica limitaciones significativas en el funcionamiento intelectual y en la conducta adaptativa, que aparecen antes de los 18 años. La conducta adaptativa abarca lo conceptual, lo social y lo práctico: desde leer o manejar dinero hasta seguir normas, vestirse o desplazarse. Para el Decreto 170 es una necesidad educativa especial permanente.",
+    "La Ley 20.422 explica que la discapacidad aparece cuando una deficiencia, por ejemplo de origen intelectual, se encuentra con barreras del entorno que impiden o restringen la participación plena. Por eso no depende solo de la persona: el funcionamiento del estudiante cambia según los apoyos que recibe. La misma ley obliga al Estado a garantizar el acceso a los establecimientos públicos y a los privados que reciben aportes del Estado.",
+    "En el colegio, el principal apoyo es el Programa de Integración Escolar (PIE), que entrega recursos adicionales dentro de la sala regular. El Decreto 83 agrega criterios para diversificar la enseñanza y hacer adecuaciones curriculares. Se basa en principios como la igualdad de oportunidades, la inclusión y valoración de la diversidad, y la flexibilidad en la respuesta educativa.",
+    "El/la inspector/a no evalúa al estudiante ni define sus adecuaciones. Sí cumple un rol diario importante: le habla directamente, con frases simples y trato acorde a su edad; cuida que participe en recreos, salidas y actos; y aporta al equipo lo que observa fuera de la sala. También evita dos barreras de actitud muy comunes: la sobreprotección y la compasión."
+   ],
+   "s": [
+    [
+     "d170"
+    ],
+    [
+     "l20422",
+     "arts. 5 y 34"
+    ],
+    [
+     "d83"
+    ],
+    [
+     "pie"
+    ]
+   ],
+   "preguntas": [
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la Ley 20.422, ¿cuándo aparece la discapacidad?",
+     "o": [
+      "Cuando una deficiencia se encuentra con barreras del entorno que restringen la participación",
+      "Solo cuando hay un diagnóstico médico",
+      "Cuando el estudiante tiene malas notas",
+      "Solo cuando la deficiencia es física"
+     ],
+     "c": 0,
+     "e": "La ley sitúa la discapacidad en la interacción entre la deficiencia y las barreras del entorno.",
+     "s": [
+      [
+       "l20422",
+       "art. 5"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "¿Cuál de estos principios del Decreto 83 menciona la lectura?",
+     "o": [
+      "Selección por rendimiento",
+      "Flexibilidad en la respuesta educativa",
+      "Educación separada por capacidades",
+      "Promoción automática"
+     ],
+     "c": 1,
+     "e": "El Decreto 83 incluye la flexibilidad en la respuesta educativa entre sus principios.",
+     "s": [
+      [
+       "d83"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la Ley 20.422, el Estado garantiza a las personas con discapacidad el acceso a:",
+     "o": [
+      "Solo escuelas especiales",
+      "Solo colegios municipales",
+      "Establecimientos públicos y privados que reciben aportes del Estado",
+      "Solo colegios particulares pagados"
+     ],
+     "c": 2,
+     "e": "El artículo 34 garantiza el acceso a establecimientos públicos y privados con aportes del Estado.",
+     "s": [
+      [
+       "l20422",
+       "art. 34"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿qué NO le corresponde al/la inspector/a?",
+     "o": [
+      "Hablarle directamente al estudiante",
+      "Cuidar que participe en los recreos",
+      "Aportar lo que observa fuera de la sala",
+      "Evaluar al estudiante y definir sus adecuaciones"
+     ],
+     "c": 3,
+     "e": "La evaluación y las adecuaciones las definen los profesionales del establecimiento.",
+     "s": [
+      [
+       "d83"
+      ],
+      [
+       "d170"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Del diagnóstico al PACI: cómo se organizan los apoyos",
+   "p": [
+    "Antes de evaluar a un estudiante por posibles necesidades educativas especiales, el colegio necesita la autorización escrita del padre, la madre o el apoderado. La evaluación es integral e interdisciplinaria. La realizan profesionales inscritos en el Registro Nacional de Profesionales de la Educación Especial. Además, los estudiantes con NEE se reevalúan cada año.",
+    "Con esa información, el equipo decide los apoyos. El Decreto 83 distingue dos tipos de adecuaciones curriculares. Las de acceso reducen o eliminan barreras sin bajar las expectativas: cambian la forma de presentar la información, la forma de responder, el entorno o la organización del tiempo. Las de objetivos de aprendizaje ajustan lo que se espera lograr, por ejemplo graduando la complejidad o priorizando ciertos objetivos.",
+    "Estas decisiones se organizan en el Plan de Adecuaciones Curriculares Individualizado (PACI). Lo definen los profesionales del establecimiento, como el docente de asignatura y el profesor de educación especial, en conjunto con la familia. El estudiante se evalúa de acuerdo con sus adecuaciones, y su promoción se decide según sus logros en los objetivos de su plan.",
+    "¿Y el/la inspector/a? Debe conocer los apoyos que le toca aplicar, por ejemplo avisar con tiempo un cambio de sala o dar una instrucción a la vez. Informa al profesor jefe o al equipo PIE lo que observa en recreos, pasillos y comedor. Y trata la información de las evaluaciones como privada: no la comenta con otros apoderados ni con estudiantes."
+   ],
+   "s": [
+    [
+     "d170",
+     "arts. 5, 11 y 15"
+    ],
+    [
+     "d83"
+    ],
+    [
+     "pie"
+    ]
+   ],
+   "preguntas": [
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según el Decreto 170, ¿qué se necesita antes de evaluar a un estudiante por posibles NEE?",
+     "o": [
+      "Una orden del director",
+      "La autorización escrita del padre, madre o apoderado",
+      "Un informe del inspector",
+      "Que el estudiante repita de curso"
+     ],
+     "c": 1,
+     "e": "El Decreto 170 exige la autorización escrita de la familia para evaluar.",
+     "s": [
+      [
+       "d170",
+       "art. 5"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "¿Cuáles son los dos tipos de adecuaciones curriculares que distingue el Decreto 83?",
+     "o": [
+      "De acceso y de objetivos de aprendizaje",
+      "De castigo y de premio",
+      "De matrícula y de retiro",
+      "Médicas y psicológicas"
+     ],
+     "c": 0,
+     "e": "El Decreto 83 distingue adecuaciones de acceso y adecuaciones en los objetivos de aprendizaje.",
+     "s": [
+      [
+       "d83"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, ¿de qué depende la promoción de un estudiante con PACI?",
+     "o": [
+      "De que apruebe las mismas pruebas que todo el curso, sin cambios",
+      "De la opinión del inspector",
+      "De sus logros en los objetivos de aprendizaje de su plan",
+      "De su asistencia a los recreos"
+     ],
+     "c": 2,
+     "e": "El Decreto 83 indica que la promoción se determina según los logros en los objetivos del plan.",
+     "s": [
+      [
+       "d83"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, ¿a quién informa el/la inspector/a lo que observa en recreos y pasillos?",
+     "o": [
+      "A otros apoderados del curso",
+      "A los compañeros del estudiante",
+      "A nadie, para no intervenir",
+      "Al profesor jefe o al equipo PIE"
+     ],
+     "c": 3,
+     "e": "El/la inspector/a aporta sus observaciones al profesor jefe o al equipo PIE.",
+     "s": [
+      [
+       "pie"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "et": 1,
+   "q": "¿Qué ley establece normas sobre igualdad de oportunidades e inclusión social de las personas con discapacidad?",
+   "o": [
+    "Ley 20.422",
+    "Ley 21.128",
+    "Ley 20.000",
+    "Ley 19.464"
+   ],
+   "c": 0,
+   "e": "La Ley 20.422 es el marco general de inclusión de las personas con discapacidad.",
+   "s": [
+    [
+     "l20422"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 1,
+   "q": "¿Qué norma regula la evaluación diagnóstica de las NEE y la subvención de educación especial?",
+   "o": [
+    "El Decreto 67",
+    "El Decreto 170",
+    "La Ley Aula Segura",
+    "El Decreto 215"
+   ],
+   "c": 1,
+   "e": "El Decreto 170 fija las normas para evaluar las NEE y acceder a la subvención de educación especial.",
+   "s": [
+    [
+     "d170"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 1,
+   "q": "¿En qué niveles se aplica el Decreto 83 de adecuaciones curriculares?",
+   "o": [
+    "Solo en educación superior",
+    "Solo en escuelas especiales",
+    "En educación parvularia y educación general básica",
+    "Solo en educación media técnica"
+   ],
+   "c": 2,
+   "e": "El Decreto 83 rige para parvularia y básica, en establecimientos regulares con o sin PIE.",
+   "s": [
+    [
+     "d83"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Darle más tiempo a un estudiante para terminar una prueba es una adecuación de acceso del criterio:",
+   "o": [
+    "Graduación de la complejidad",
+    "Eliminación de objetivos",
+    "Enriquecimiento del currículum",
+    "Organización del tiempo y el horario"
+   ],
+   "c": 3,
+   "e": "El Decreto 83 incluye la organización del tiempo y el horario entre los criterios de acceso.",
+   "s": [
+    [
+     "d83"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Según el Decreto 170, ¿cada cuánto se reevalúa a un estudiante con NEE?",
+   "o": [
+    "Cada cinco años",
+    "Anualmente",
+    "Solo al cambiar de ciclo",
+    "Nunca, el diagnóstico es definitivo"
+   ],
+   "c": 1,
+   "e": "El Decreto 170 dispone que los estudiantes con NEE se reevalúen anualmente.",
+   "s": [
+    [
+     "d170",
+     "art. 11"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 3,
+   "q": "En una evacuación, ¿cómo recomienda Senadis comunicarse con un estudiante con discapacidad intelectual?",
+   "o": [
+    "Con un lenguaje claro, directo y predecible, sin tacto forzado",
+    "Gritando para que reaccione rápido",
+    "Tomándolo del brazo sin explicarle nada",
+    "Dejando que siga solo al grupo"
+   ],
+   "c": 0,
+   "e": "Senadis pide lenguaje claro, directo y predecible, y evitar el tacto forzado.",
+   "s": [
+    [
+     "fis_emerg"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Una docente propone eliminar objetivos de lectura a un estudiante con DI «para que no sufra». ¿Qué señala el Decreto 83?",
+   "o": [
+    "Que es la primera medida a tomar",
+    "Que la decide sola la docente",
+    "Que la eliminación es la última alternativa y no debe afectar aprendizajes básicos como la lectoescritura",
+    "Que está prohibida en cualquier caso"
+   ],
+   "c": 2,
+   "e": "El Decreto 83 reserva la eliminación para cuando se agotaron otras adecuaciones y protege los aprendizajes imprescindibles.",
+   "s": [
+    [
+     "d83"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Un colega priorizó algunos objetivos de la unidad para un estudiante con DI y lo anotó como «adecuación de acceso». ¿Es correcto?",
+   "o": [
+    "Sí, toda adecuación es de acceso",
+    "No: priorizar objetivos es una adecuación en los objetivos de aprendizaje",
+    "Sí, porque no cambia lo que debe aprender",
+    "No, porque priorizar objetivos está prohibido"
+   ],
+   "c": 1,
+   "e": "La priorización es un criterio de adecuación en los objetivos; las de acceso no cambian lo que se espera aprender.",
+   "s": [
+    [
+     "d83"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "En sala de profesores alguien dice «el retrasado del 6° B». Según Senadis, ¿qué término corresponde?",
+   "o": [
+    "Niño especial",
+    "Retrasado mental leve",
+    "Niño con capacidades diferentes",
+    "Persona en situación de discapacidad de origen intelectual"
+   ],
+   "c": 3,
+   "e": "Senadis desaconseja «retrasado mental» y «capacidades diferentes» y recomienda nombrar primero a la persona.",
+   "s": [
+    [
+     "fis_lenguaje"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Un docente quiere enviar a un estudiante con DI a una escuela especial porque «no avanza». ¿Qué dice la Ley 20.422?",
+   "o": [
+    "Que basta la opinión del docente",
+    "Que la educación especial procede si la integración no es posible, según informes de equipos multiprofesionales que consideran la opinión del colegio, el estudiante y la familia",
+    "Que todo estudiante con DI debe estar en escuela especial",
+    "Que lo decide el/la inspector/a general"
+   ],
+   "c": 1,
+   "e": "La ley prioriza la educación regular y exige informes multiprofesionales que escuchen al estudiante y su familia.",
+   "s": [
+    [
+     "l20422",
+     "arts. 36 y 37"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Un apoderado dice que su hijo «tiene discapacidad intelectual» porque su informe dice «rendimiento intelectual limítrofe». ¿Qué precisión corresponde?",
+   "o": [
+    "Son lo mismo",
+    "El limítrofe es más grave que la DI",
+    "El rendimiento intelectual limítrofe se clasifica como NEE transitoria, distinta de la DI, que es permanente",
+    "El limítrofe no da derecho a ningún apoyo"
+   ],
+   "c": 2,
+   "e": "Mineduc ubica el rendimiento intelectual limítrofe entre las NEE transitorias y la DI entre las permanentes.",
+   "s": [
+    [
+     "d170"
+    ],
+    [
+     "pie"
+    ]
+   ]
+  }
+ ],
+ "fichas": []
+}

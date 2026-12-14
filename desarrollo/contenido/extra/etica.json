@@ -1,0 +1,138 @@
+{
+ "fichas": [
+  {"et": 1, "t": "Inhabilidad perpetua o temporal", "r": "Con la Ley 20.594, quien es condenado por ciertos delitos sexuales contra menores de 14 años queda inhabilitado de por vida para cargos en ámbitos educacionales o con relación directa y habitual con menores. Si la víctima tenía entre 14 y 18 años, la inhabilitación es temporal.", "s": [["l20594"]]},
+  {"et": 2, "t": "Acoso laboral y sexual", "r": "Con la Ley Karin, el acoso laboral es una agresión u hostigamiento que causa menoscabo, maltrato o humillación, y puede darse una sola vez o en forma reiterada. El acoso sexual son requerimientos de carácter sexual no consentidos. Ambos pueden ocurrir entre colegas.", "s": [["l21643", "art. 2 Código del Trabajo"]]},
+  {"et": 3, "t": "Derechos sobre los datos", "r": "Toda persona puede pedir acceso, rectificación, supresión u oposición sobre sus datos y, en ciertos casos, portabilidad o bloqueo temporal. El responsable debe responder en máximo 30 días corridos, prorrogables una vez. Si recibes una solicitud, la canalizas por la vía que defina el colegio.", "s": [["l21719", "arts. 4 a 11"]]},
+  {"et": 4, "t": "Uso del registro de inhabilidades", "r": "La consulta de inhabilidades sirve para contratar personal que trabajará con menores. Usar esa información para otros fines se sanciona con multa de 2 a 10 UTM. Se exceptúan las comunicaciones internas del colegio sobre si una persona puede trabajar ahí. No la comentes fuera de ese marco.", "s": [["l20594"], ["etica_inhab"]]},
+  {"et": 4, "t": "Si se pierden o filtran datos", "r": "Una vulneración de seguridad, como perder un pendrive con fichas, se reporta a la Agencia de Protección de Datos sin dilaciones indebidas si hay riesgo para los titulares. Si afecta datos sensibles o de menores de 14 años, también se comunica a los afectados. Tú avisas de inmediato a la dirección.", "s": [["l21719", "art. 14 sexies"]]}
+ ],
+ "preguntas": [
+  {"n": 1, "et": 1, "q": "Según la Ley 20.594, ¿qué inhabilitación recibe quien es condenado por un delito sexual contra un niño menor de 14 años?", "o": ["Ninguna, si ya cumplió su condena", "Una inhabilitación de cinco años", "Una inhabilitación absoluta perpetua para cargos en ámbitos educacionales o con relación directa y habitual con menores", "Solo la prohibición de acercarse a la víctima"], "c": 2, "e": "Cuando la víctima es menor de 14 años la inhabilitación es perpetua; si tiene entre 14 y 18, es temporal.", "s": [["l20594"]]},
+  {"n": 1, "et": 2, "q": "Un colega te humilla gravemente una vez frente a todo el equipo. ¿Puede ser acoso laboral según la Ley Karin?", "o": ["Sí, el acoso laboral puede manifestarse una sola vez o de manera reiterada", "No, el acoso laboral exige que se repita", "Solo si lo hace un superior", "Solo si hay contacto físico"], "c": 0, "e": "La Ley Karin define el acoso laboral como una conducta que puede darse una sola vez o en forma reiterada.", "s": [["l21643", "art. 2 Código del Trabajo"]]},
+  {"n": 1, "et": 3, "q": "Un apoderado pide por escrito saber qué datos de su hijo guarda el colegio. Según la Ley 21.719, ¿en qué plazo debe responder el responsable?", "o": ["En 24 horas", "En seis meses", "No está obligado a responder", "A más tardar en 30 días corridos, prorrogables una vez"], "c": 3, "e": "La ley fija un máximo de 30 días corridos, prorrogable por una vez.", "s": [["l21719", "art. 11"]]},
+  {"n": 2, "et": 4, "q": "Se pierde un pendrive con las fichas de salud de estudiantes de 1° básico. Además de reportarlo a la Agencia, ¿qué exige la Ley 21.719?", "o": ["Nada más, si el pendrive era personal", "Comunicarlo a los titulares, porque afecta datos sensibles y de menores de 14 años", "Esperar a ver si alguien usa los datos", "Pedir a los apoderados que firmen una renuncia"], "c": 1, "e": "Si la vulneración afecta datos sensibles o de menores de 14 años, también se comunica a los titulares.", "s": [["l21719", "art. 14 sexies"]]},
+  {"n": 2, "et": 4, "q": "En un establecimiento de un Servicio Local, una asistente agredida recibe como «protección» la orden de irse a otro local sin que la consulten. Según la Ley 21.109, modificada por la Ley 21.809:", "o": ["Debe aceptarlo porque es por su bien", "El sostenedor puede trasladarla sin límite", "Las medidas de protección no pueden menoscabar sus derechos laborales y un cambio de destinación requiere su acuerdo", "Solo puede reclamar ante el Consejo Escolar"], "c": 2, "e": "La protección no puede perjudicar sus derechos laborales y el cambio de destinación necesita su acuerdo.", "s": [["l21809", "art. 6 (modifica Ley 21.109)"], ["l21109"]]}
+ ],
+ "casos": [
+  {
+   "n": 1, "et": 3,
+   "titulo": "Fotos del acto en redes",
+   "intro": "Tras el acto de Fiestas Patrias, una colega quiere subir a su Facebook personal fotos de los estudiantes de 2° básico bailando, con sus nombres, «porque quedaron preciosos».",
+   "pasos": [
+    {"q": "¿Qué le dices?", "o": [
+     {"t": "Que las suba sin los nombres.", "p": 1, "f": "Reduce el riesgo, pero las imágenes de niños siguen siendo datos personales que requieren consentimiento."},
+     {"t": "Que mejor no: son datos personales de niños menores de 14 años y, como regla, su uso requiere el consentimiento de sus padres.", "p": 2, "f": "Así lo dispone la Ley 21.719 para niños y niñas."},
+     {"t": "Que las suba, porque fue un acto público.", "p": 0, "f": "Que el acto sea público no autoriza difundir datos de los niños."}
+    ]},
+    {"q": "Ella responde que «todos lo hacen». ¿Cómo sigues?", "o": [
+     {"t": "La denuncias de inmediato a la Agencia de Protección de Datos.", "p": 1, "f": "Antes conviene conversar y, si persiste, informar a la dirección."},
+     {"t": "Le dices que haga lo que quiera.", "p": 0, "f": "Callar deja expuestos a los niños."},
+     {"t": "Le explicas con respeto que los datos se usan solo para la finalidad con que se recogieron y que el colegio tiene sus propios canales y autorizaciones.", "p": 2, "f": "Principio de finalidad y buen trato entre colegas."}
+    ]},
+    {"q": "El colegio quiere publicar algunas fotos en su sitio oficial. ¿Qué se revisa?", "o": [
+     {"t": "Que haya consentimiento de los padres o representantes de cada niño fotografiado, y usar solo las fotos necesarias.", "p": 2, "f": "Consentimiento y proporcionalidad."},
+     {"t": "Nada, porque el colegio es responsable de los estudiantes.", "p": 0, "f": "Ser responsable de los datos obliga a cumplir la ley, no exime de ella."},
+     {"t": "Que la directora las apruebe.", "p": 1, "f": "La aprobación interna no reemplaza el consentimiento de las familias."}
+    ]}
+   ],
+   "claves": ["Las fotos de niños son datos personales.", "Menores de 14: consentimiento de padres.", "Finalidad y proporcionalidad.", "Conversar con respeto antes de escalar."],
+   "s": [["l21719", "arts. 3 y 16 quáter"]]
+  },
+  {
+   "n": 2, "et": 4,
+   "titulo": "El rumor sobre el auxiliar",
+   "intro": "Circula entre funcionarios el rumor de que un auxiliar recién contratado tendría una condena por delito sexual. Un colega te pide que consultes el registro de inhabilidades con su RUN y compartas el resultado en el grupo de WhatsApp del personal.",
+   "pasos": [
+    {"q": "¿Qué haces?", "o": [
+     {"t": "Haces la consulta, pero solo le cuentas a tu colega.", "p": 1, "f": "Usar esa información fuera de la contratación o del ámbito interno autorizado puede ser sancionado."},
+     {"t": "Haces la consulta y publicas el resultado en el grupo.", "p": 0, "f": "El mal uso de esa información se sanciona con multa y daña la honra de una persona."},
+     {"t": "No lo difundes e informas tu inquietud a la dirección, que es quien consulta el registro para contratar.", "p": 2, "f": "La consulta corresponde a quien contrata."}
+    ]},
+    {"q": "La dirección confirma que consultó antes de contratar y no hubo inhabilidad. El rumor sigue. ¿Qué haces?", "o": [
+     {"t": "Le pides al auxiliar que muestre su certificado a todos.", "p": 0, "f": "Exponerlo así es humillante y no corresponde."},
+     {"t": "Evitas propagarlo y pides a tu colega que no lo difunda.", "p": 2, "f": "Difundir rumores sobre un compañero puede ser hostigamiento."},
+     {"t": "No comentas, pero dejas que el rumor siga.", "p": 1, "f": "No sumarse está bien, pero puedes ayudar a frenarlo."}
+    ]},
+    {"q": "Un apoderado pregunta en portería si el colegio revisa los antecedentes de quienes trabajan con niños. ¿Qué respondes?", "o": [
+     {"t": "Le das el nombre del funcionario que generó dudas.", "p": 0, "f": "Entregas un dato personal y alimentas un rumor sin fundamento."},
+     {"t": "Que la ley obliga a consultar el registro de inhabilidades antes de contratar a quien trabajará con menores, sin entregar datos de nadie.", "p": 2, "f": "Informas el deber general y resguardas a las personas."},
+     {"t": "Que no sabes y que pregunte en otro lugar.", "p": 1, "f": "Puedes informar el deber general sin entregar datos personales."}
+    ]}
+   ],
+   "claves": ["La consulta la hace quien contrata.", "Mal uso del registro: multa de 2 a 10 UTM.", "No difundir rumores sobre colegas.", "Informar el deber general sin datos personales."],
+   "s": [["l20594"], ["etica_inhab"]]
+  },
+  {
+   "n": 1, "et": 3,
+   "titulo": "Mensajes insinuantes",
+   "intro": "En un colegio particular subvencionado, una asistente de la educación te cuenta que un compañero de inspectoría le hace comentarios sexuales y le envía mensajes insinuantes, aunque ella ya le pidió que pare.",
+   "pasos": [
+    {"q": "¿Cómo la recibes?", "o": [
+     {"t": "Le dices que es solo coqueteo y que no exagere.", "p": 0, "f": "Minimizar desconoce que pueden ser requerimientos sexuales no consentidos."},
+     {"t": "Le sugieres que lo arregle hablando de nuevo con él.", "p": 1, "f": "Ella ya le pidió que pare; corresponde orientarla a denunciar."},
+     {"t": "La escuchas con respeto, le crees y le explicas que podría ser acoso sexual según la Ley Karin.", "p": 2, "f": "Acoger e informar sus derechos."}
+    ]},
+    {"q": "¿Qué opciones tiene ella?", "o": [
+     {"t": "Denunciar por escrito o verbalmente al empleador o a la Inspección del Trabajo, según el protocolo del sostenedor.", "p": 2, "f": "Son los canales que fija la Ley Karin."},
+     {"t": "Publicar los mensajes en redes para exponerlo.", "p": 0, "f": "Exponerlo en redes no la protege y puede perjudicarla."},
+     {"t": "Esperar a que se repita varias veces para tener más pruebas.", "p": 1, "f": "Guardar los mensajes sirve, pero no necesita esperar para denunciar."}
+    ]},
+    {"q": "Ella denuncia. ¿Qué se espera del empleador?", "o": [
+     {"t": "Que no cambie nada hasta el final de la investigación.", "p": 0, "f": "La ley exige resguardo inmediato."},
+     {"t": "Que la cambie a ella de turno sin consultarla.", "p": 1, "f": "Separar es una medida posible, pero el resguardo busca protegerla, no castigarla."},
+     {"t": "Medidas de resguardo inmediatas, como separar espacios o redistribuir jornadas, y una investigación que concluya en 30 días.", "p": 2, "f": "Resguardo inmediato e investigación con plazo."}
+    ]}
+   ],
+   "claves": ["Creer y acoger.", "Acoso sexual: requerimientos no consentidos.", "Denuncia al empleador o a la Inspección del Trabajo.", "Resguardo inmediato e investigación en 30 días."],
+   "s": [["l21643", "arts. 2, 211-B bis y 211-C Código del Trabajo"]]
+  },
+  {
+   "n": 1, "et": 3,
+   "titulo": "Quiere ver los registros de su hijo",
+   "intro": "La apoderada de un estudiante de 6° básico pide en inspectoría una copia de todos los registros de convivencia de su hijo. Algunas anotaciones mencionan a otros estudiantes involucrados.",
+   "pasos": [
+    {"q": "¿Qué le respondes?", "o": [
+     {"t": "Que los registros son internos y no puede verlos.", "p": 0, "f": "Tiene derecho de acceso a los datos de su hijo."},
+     {"t": "Le pasas el libro para que lo lea en ese momento.", "p": 1, "f": "Tiene derecho a acceder, pero el libro contiene datos de otros estudiantes."},
+     {"t": "Que tiene derecho a acceder a los datos de su hijo y que canalizarás su solicitud por la vía formal del colegio.", "p": 2, "f": "Derecho de acceso, gestionado por el responsable."}
+    ]},
+    {"q": "¿Qué cuidado se toma al entregar la información?", "o": [
+     {"t": "Se entregan los datos de su hijo, resguardando los de terceros, como los nombres de otros estudiantes.", "p": 2, "f": "Se cumple el acceso sin vulnerar la confidencialidad de otros."},
+     {"t": "Se entrega todo tal cual, con los nombres de los demás.", "p": 0, "f": "Expone datos de otros niños sin justificación."},
+     {"t": "Se entrega solo un resumen general sin detalles.", "p": 1, "f": "Resguardar está bien, pero el acceso debe ser completo respecto de los datos de su hijo."}
+    ]},
+    {"q": "Pasan 20 días y la apoderada vuelve molesta porque no ha recibido respuesta. ¿Qué le explicas?", "o": [
+     {"t": "Que le pasarás tú una copia informal para salir del paso.", "p": 1, "f": "Entiendes la urgencia, pero la respuesta debe darla el responsable por la vía formal."},
+     {"t": "Que el colegio tiene hasta 30 días corridos para responder, prorrogables una vez, y que consultarás el estado de su solicitud.", "p": 2, "f": "Informas el plazo legal y haces seguimiento."},
+     {"t": "Que no hay plazo y debe esperar.", "p": 0, "f": "La ley sí fija un plazo de respuesta."}
+    ]}
+   ],
+   "claves": ["Derecho de acceso a los datos del hijo.", "Resguardar datos de terceros.", "Respuesta en 30 días corridos, prorrogables.", "Usar la vía formal."],
+   "s": [["l21719", "arts. 3, 5 y 11"]]
+  },
+  {
+   "n": 2, "et": 4,
+   "titulo": "El pendrive perdido",
+   "intro": "Al volver de una salida pedagógica, te das cuenta de que perdiste el pendrive donde llevabas la nómina de 4° básico, con teléfonos de apoderados y diagnósticos de estudiantes del PIE.",
+   "pasos": [
+    {"q": "¿Qué haces?", "o": [
+     {"t": "Vuelves a buscarlo y, si no aparece, avisas la próxima semana.", "p": 1, "f": "Buscarlo es razonable, pero el aviso no puede esperar."},
+     {"t": "Avisas de inmediato a la dirección para que el colegio evalúe el riesgo y cumpla sus deberes de reporte.", "p": 2, "f": "Honestidad y rapidez permiten proteger a las familias."},
+     {"t": "No dices nada y esperas que nadie lo encuentre.", "p": 0, "f": "Ocultarlo impide proteger a los afectados."}
+    ]},
+    {"q": "¿Qué debe hacer el colegio según la Ley 21.719?", "o": [
+     {"t": "Nada, si nadie ha reclamado.", "p": 0, "f": "El deber de reporte no depende de un reclamo."},
+     {"t": "Reportar solo a la Agencia, sin avisar a las familias.", "p": 1, "f": "Con datos sensibles y de menores de 14, también se comunica a los titulares."},
+     {"t": "Reportar a la Agencia sin dilaciones indebidas y comunicarlo a las familias, porque hay datos sensibles y de menores de 14 años.", "p": 2, "f": "Así lo exige la ley ante una vulneración de seguridad."}
+    ]},
+    {"q": "¿Qué aprendizaje te deja para el futuro?", "o": [
+     {"t": "Usar un pendrive más grande y mejor marcado.", "p": 1, "f": "No basta: hay que limitarse a los datos necesarios."},
+     {"t": "Llevar todo impreso en una carpeta abierta.", "p": 0, "f": "Cambiar el soporte no resuelve el exceso de datos ni su seguridad."},
+     {"t": "Llevar solo los datos necesarios para la salida: los diagnósticos no hacían falta.", "p": 2, "f": "El principio de proporcionalidad pide usar solo lo necesario."}
+    ]}
+   ],
+   "claves": ["Avisar de inmediato a la dirección.", "Reporte a la Agencia sin dilaciones indebidas.", "Comunicar a las familias si hay datos sensibles o de menores de 14.", "Llevar solo los datos necesarios."],
+   "s": [["l21719", "arts. 3 y 14 sexies"]]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+  "fuentes": {
+    "d830": { "n": "Decreto 830 de 1990, promulga la Convención sobre los Derechos del Niño", "org": "BCN · Ley Chile", "u": "https://www.bcn.cl/leychile/navegar?idNorma=15824" },
+    "der_parvprot": { "n": "Orientaciones para elaborar «Protocolos de Vulneración de Derechos»", "org": "Subsecretaría de Educación Parvularia", "u": "https://parvularia.mineduc.cl/wp-content/uploads/2023/05/Orientaciones-Protocolos-2025.pdf" },
+    "der_folleto": { "n": "Folleto sobre abuso sexual infantil, campaña «Chile lo protegemos todos»", "org": "Ministerio de Desarrollo Social y Familia (publicado en mineduc.cl)", "u": "https://www.mineduc.cl/wp-content/uploads/sites/19/2019/05/FolletoDigital_ElPeorAbuso.pdf" },
+    "der_defvuln": { "n": "¿Qué hago en caso de vulneración de los derechos de los niños?", "org": "Defensoría de la Niñez", "u": "https://www.defensorianinez.cl/home-adulto/que-hago-en-caso-de-vulneracion-de-los-derechos-de-los-ninos/" },
+    "der_defeduc": { "n": "Educación: derechos y canales de denuncia", "org": "Defensoría de la Niñez", "u": "https://www.defensorianinez.cl/home-adulto/educacion/" },
+    "der_defque": { "n": "¿Qué es la Defensoría de la Niñez?", "org": "Defensoría de la Niñez", "u": "https://www.defensorianinez.cl/home-adulto/que-es-la-defensoria-de-la-ninez/" },
+    "der_opd": { "n": "Oficinas de Protección de Derechos de la Infancia y Adolescencia (OPD)", "org": "Ventanilla Única Social · Gobierno de Chile", "u": "https://www.ventanillaunicasocial.gob.cl/ficha/137/oficinas-proteccion-derechos-infancia-adolescencia" }
+  },
+  "fichas": [
+    { "t": "Formas de maltrato infantil", "r": "Físico: acción no accidental que causa daño físico. Psicológico: humillaciones, hostigamiento verbal, rechazo o ser testigo de violencia familiar. Negligencia: no dar, pudiendo hacerlo, el cuidado y la protección necesarios. Abuso sexual: involucrar a un niño en actividades sexuales.", "s": [["der_parvprot"]] },
+    { "t": "Indicadores de alerta", "r": "Cambios de ánimo o conducta, retrocesos, alteraciones del sueño o la alimentación, higiene o alimentación deficientes, lesiones sin explicación o conductas sexuales no acordes a la edad. Las señales físicas aparecen en pocos casos: importa que haya varios indicadores juntos.", "s": [["der_parvprot"], ["der_folleto"]] },
+    { "t": "¿Delito o vulneración?", "r": "Si los hechos pueden ser delito, se denuncia ante Fiscalía, Carabineros o PDI. Si es una vulneración que no es delito, se acude a los Tribunales de Familia o a la oficina local de protección de la comuna. En temas escolares, la Superintendencia de Educación recibe denuncias.", "s": [["der_defvuln"], ["der_defeduc"]] },
+    { "t": "Principios de la Convención y la Ley 21.430", "r": "El interés superior del niño es un derecho, un principio y una norma de procedimiento. Niños, niñas y adolescentes tienen derecho a ser oídos y a que su opinión se considere según su edad y madurez (autonomía progresiva).", "s": [["d830", "arts. 3 y 12"], ["l21430", "arts. 7, 11 y 28"]] }
+  ],
+  "preguntas": [
+    { "n": 1, "q": "Un niño llega seguido sin colación, con higiene muy deficiente y una herida sin curar. ¿Qué tipo de maltrato podría indicar?", "o": ["Maltrato psicológico", "Acoso escolar", "Negligencia", "Ninguno, es un asunto privado de la familia"], "c": 2, "e": "La negligencia es no brindar, pudiendo hacerlo, el cuidado y la protección que el niño necesita.", "s": [["der_parvprot"]] },
+    { "n": 2, "q": "¿Qué hace la Defensoría de la Niñez ante un caso individual?", "o": ["Investiga penalmente al agresor", "Dicta medidas de protección como un tribunal", "Reemplaza a la Superintendencia en temas escolares", "Recibe peticiones, las deriva al órgano competente y hace seguimiento"], "c": 3, "e": "La Defensoría, creada por la Ley 21.067, recibe peticiones, las deriva al órgano competente y puede actuar como facilitadora.", "s": [["der_defque"], ["der_defeduc"]] },
+    { "n": 1, "q": "Hay señales de una vulneración que no parece delito. ¿A dónde se acude en el área de familia?", "o": ["Solo a la Fiscalía", "A los Tribunales de Familia o a la oficina local de protección de derechos", "A la Defensoría de la Niñez antes que a nadie", "A ninguna parte, el colegio lo resuelve solo"], "c": 1, "e": "La Defensoría orienta acudir a los Tribunales de Familia o a la oficina local de protección de la comuna.", "s": [["der_defvuln"], ["der_opd"]] },
+    { "n": 2, "q": "Según la Ley 21.430, ¿quién es niño o niña y quién es adolescente?", "o": ["Niño hasta los 12 años; adolescente de 12 a 18", "Niño hasta los 14 años; adolescente de 14 a menos de 18", "Niño hasta los 10 años; adolescente de 10 a 21", "No distingue: todos son menores de edad"], "c": 1, "e": "El art. 1 de la Ley 21.430 considera niño o niña a quien tiene hasta 14 años y adolescente a quien tiene entre 14 y menos de 18.", "s": [["l21430", "art. 1"]] },
+    { "n": 2, "q": "La Ley 21.057 indica que el funcionario que recibe la denuncia de un niño, niña o adolescente:", "o": ["Debe pedirle que repita el relato para confirmarlo", "Debe confrontarlo con el presunto agresor", "Puede hacerle preguntas para establecer qué pasó", "Se limita a registrar íntegramente sus manifestaciones verbales y conductuales"], "c": 3, "e": "La ley prohíbe exponerlo a preguntas que busquen establecer los hechos o sus partícipes.", "s": [["l21057", "art. 4"]] },
+    { "n": 1, "q": "Ante una sospecha de maltrato por parte de un funcionario, ¿qué se hace con la identidad de las personas involucradas?", "o": ["Se informa al curso para prevenir", "Se protege la identidad del niño y también la del adulto señalado hasta que se aclaren los hechos", "Solo se protege la del niño", "Se publica en el diario mural"], "c": 1, "e": "La información se maneja en forma restringida para evitar estigmatización y victimización secundaria.", "s": [["der_parvprot"]] }
+  ],
+  "casos": [
+    {
+      "n": 1,
+      "titulo": "Siempre con hambre",
+      "intro": "Notas que un estudiante de 3° básico llega varios días sin colación, con ropa muy sucia y una herida en el brazo que nadie ha curado. Se ve cansado y retraído.",
+      "pasos": [
+        {
+          "q": "¿Qué haces primero?",
+          "o": [
+            { "t": "Lo acoges con discreción, le preguntas cómo está sin interrogarlo y observas con atención.", "p": 2, "f": "La detección empieza por acoger y observar, sin exponerlo ni presionarlo." },
+            { "t": "Comentas su higiene frente al curso para que la familia reaccione.", "p": 0, "f": "Exponerlo lo humilla y vulnera su derecho a la honra y la intimidad." },
+            { "t": "Llamas a la mamá para retarla por descuidarlo.", "p": 1, "f": "Te preocupas, pero no te corresponde enfrentar a la familia: debes informar a la dirección." }
+          ]
+        },
+        {
+          "q": "Las señales se repiten. ¿Qué haces con lo que observaste?",
+          "o": [
+            { "t": "Registras por escrito hechos concretos (fechas, lo que viste) e informas a la dirección dentro de 24 horas.", "p": 2, "f": "Un registro objetivo, sin opiniones, y la comunicación oportuna a la dirección activan el protocolo." },
+            { "t": "Lo comentas con colegas en la sala de profesores.", "p": 0, "f": "La información debe manejarse en forma restringida para no estigmatizar al niño." },
+            { "t": "Esperas a juntar más señales durante el semestre.", "p": 1, "f": "Observar es útil, pero el protocolo pide informar a la dirección en un plazo de hasta 24 horas." }
+          ]
+        },
+        {
+          "q": "La dirección evalúa que hay una posible vulneración que no es delito. ¿Qué corresponde?",
+          "o": [
+            { "t": "La dirección o el sostenedor informa al Tribunal de Familia u oficina de protección, y el colegio acompaña al estudiante.", "p": 2, "f": "Las vulneraciones que no son delito se canalizan a Tribunales de Familia u oficinas locales de protección." },
+            { "t": "Tú presentas una denuncia penal por tu cuenta.", "p": 1, "f": "La denuncia penal es para hechos que pueden ser delito, y la coordina la dirección." },
+            { "t": "No se hace nada porque es un tema privado de la familia.", "p": 0, "f": "Toda vulneración de derechos es grave, aunque no sea delito." }
+          ]
+        }
+      ],
+      "claves": ["Acoger y observar sin exponer al niño", "Registrar hechos objetivos e informar a la dirección dentro de 24 horas", "Vulneración no constitutiva de delito: Tribunal de Familia u oficina local de protección", "Manejar la información en forma restringida"],
+      "s": [["der_parvprot"], ["der_defvuln"], ["l21430", "art. 34"]]
+    }
+  ],
+  "vf": [
+    { "a": "La Convención sobre los Derechos del Niño define como niño a todo ser humano menor de 18 años.", "v": true, "e": "Así lo dice su art. 1, salvo que la ley aplicable fije antes la mayoría de edad.", "s": [["d830", "art. 1"]] },
+    { "a": "Toda vulneración de derechos de un niño es un delito.", "v": false, "e": "Toda vulneración es grave, pero solo algunas son delito según la ley.", "s": [["der_parvprot"]] },
+    { "a": "Las señales físicas aparecen solo en una parte pequeña de los casos confirmados, por eso importa que haya varios indicadores juntos.", "v": true, "e": "Las orientaciones advierten que un solo indicador no basta y que se deben considerar en conjunto.", "s": [["der_parvprot"]] },
+    { "a": "Ante la sospecha de abuso, el colegio debe investigar y reunir pruebas antes de denunciar.", "v": false, "e": "Investigar corresponde al fiscal; el colegio no recaba pruebas.", "s": [["der_parvprot"]] },
+    { "a": "Se puede hacer un careo entre el niño y el presunto agresor para aclarar los hechos.", "v": false, "e": "No se hacen careos ni enfrentamientos: generan victimización secundaria.", "s": [["der_parvprot"], ["l21057", "art. 3 letra d"]] },
+    { "a": "La mayoría de los abusos sexuales contra niños son cometidos por personas conocidas.", "v": true, "e": "El material oficial señala que el 80% de los casos los cometen conocidos del niño, como familiares, vecinos o docentes.", "s": [["der_folleto"]] },
+    { "a": "Ante una vulneración en un colegio, lo primero es acudir a la Defensoría de la Niñez, antes que a la institución competente.", "v": false, "e": "Primero se acude a la institucionalidad competente, como la Superintendencia de Educación; la Defensoría actúa si no responden.", "s": [["der_defeduc"]] },
+    { "a": "La Ley 21.430 reconoce el derecho de niños, niñas y adolescentes a que sus opiniones sean oídas y debidamente consideradas.", "v": true, "e": "Su art. 28 lo establece, según su edad, madurez y desarrollo.", "s": [["l21430", "art. 28"]] }
+  ],
+  "orden": [
+    { "t": "Ordena los pasos del protocolo ante una sospecha de vulneración de derechos.", "pasos": ["Detectar las señales de alerta", "Acoger al niño sin interrogarlo ni pedirle que repita su relato", "Informar a la dirección en un plazo de hasta 24 horas", "Resguardar su identidad y procurar que esté acompañado por un adulto responsable", "La dirección o el sostenedor informa al Tribunal de Familia u oficina de protección, o denuncia si hay delito"], "e": "Primero se detecta y acoge; luego se activa la dirección, se protege al niño y se comunica a la red que corresponde.", "s": [["der_parvprot"], ["der_defvuln"]] },
+    { "t": "Ordena qué hacer cuando un estudiante te revela un posible abuso.", "pasos": ["Escuchar con calma, sin interrogar ni dudar del relato", "Explicarle que no puedes guardar el secreto y que pedirás ayuda para protegerlo", "Registrar por escrito sus palabras textuales", "Informar de inmediato a la dirección", "La dirección denuncia ante Fiscalía, Carabineros o PDI dentro de 24 horas"], "e": "La acogida va primero; el registro fiel evita que deba repetir su relato, y la denuncia oportuna cumple la obligación legal.", "s": [["cpp", "arts. 175 y 176"], ["l21057", "art. 4"], ["der_parvprot"]] }
+  ]
+}

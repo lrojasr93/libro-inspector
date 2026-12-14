@@ -1,0 +1,193 @@
+{
+ "fuentes": {
+  "ley_20248": { "n": "Ley 20.248, Ley de Subvención Escolar Preferencial (SEP)", "org": "BCN · Ley Chile", "u": "https://www.bcn.cl/leychile/navegar?idNorma=269001" },
+  "ley_20536": { "n": "Ley 20.536 sobre violencia escolar (2011), que incorporó la convivencia escolar a la LGE", "org": "BCN · Ley Chile", "u": "https://www.bcn.cl/leychile/navegar?idNorma=1030087" }
+ },
+ "fichas": [
+  { "et": 1, "t": "Cómo se ordenan las normas", "r": "Arriba están las leyes, como la LGE (DFL 2 de 2009). Los decretos las reglamentan, como el Decreto 67 sobre evaluación. La Superintendencia dicta instrucciones generales, las circulares, obligatorias desde su publicación. Abajo está el reglamento interno, que debe ajustarse a todo lo anterior.", "s": [["l20529", "arts. 48 y 49 letra m"], ["l21809", "art. 2"]] },
+  { "et": 1, "t": "Hasta dónde llega la Superintendencia", "r": "Fiscaliza que los sostenedores se ajusten a las leyes, reglamentos e instrucciones que ella dicta, y la legalidad del uso de los recursos en los colegios subvencionados. A los particulares pagados los fiscaliza solo cuando recibe una denuncia.", "s": [["l20529", "art. 48"]] },
+  { "et": 1, "t": "La comunidad educativa", "r": "La LGE la define como una agrupación de personas que integran estudiantes, padres, madres y apoderados, profesionales de la educación, asistentes de la educación, equipos docentes directivos y sostenedores. El/la inspector/a, como asistente, forma parte de ella.", "s": [["lge", "art. 9"]] },
+  { "et": 2, "t": "Ley SEP: alumnos prioritarios", "r": "La Ley 20.248 crea una subvención para mejorar la calidad de la educación de alumnos prioritarios y preferentes. El Mineduc define cada año quién es prioritario y lo informa a la familia. El colegio en convenio no puede cobrarles nada que condicione su ingreso o permanencia.", "s": [["ley_20248", "arts. 1, 2 y 6 letra a"]] },
+  { "et": 2, "t": "Celulares en el colegio", "r": "La LGE prohíbe usar celulares en parvularia, básica y media. Excepciones: ayuda técnica por NEE, emergencias, condición médica que requiere monitoreo, actividades pedagógicas y uso temporal pedido con justificación por el apoderado por seguridad. El reglamento fija las consecuencias.", "s": [["lge", "art. 10 bis"]] },
+  { "et": 2, "t": "¿Qué estatuto rige al asistente?", "r": "Depende de quién administra el colegio. La Ley 19.464 rige en establecimientos municipales, de corporaciones municipales y particulares subvencionados. La Ley 21.109 rige a los asistentes de los Servicios Locales de Educación Pública, con el Código del Trabajo como norma supletoria.", "s": [["l19464", "art. 2"], ["l21109", "arts. 1 y 3"]] },
+  { "et": 3, "t": "Solo sanciones del reglamento", "r": "Un colegio subvencionado solo puede aplicar las sanciones o medidas disciplinarias que contiene su reglamento interno, con proporcionalidad y sin discriminación arbitraria. Si una conducta no está en el reglamento, el/la inspector/a no inventa una sanción: registra y reporta.", "s": [["dfl2_98", "art. 6 letra d"]] },
+  { "et": 3, "t": "Reclamo ante la Superintendencia", "r": "Una denuncia puede ser oral o escrita, de personas interesadas e identificadas. La Superintendencia puede pedir que antes se activen los protocolos del reglamento interno. En convivencia prioriza la gestión colaborativa, salvo hechos que puedan ser delito o afectar derechos fundamentales.", "s": [["l20529", "arts. 57 y 58"], ["l21809", "art. 4"], ["l21827", "art. 2"]] },
+  { "et": 3, "t": "Agresión: qué norma aplica", "r": "Entre estudiantes: Ley 21.809 y reglamento interno. De un adulto del colegio a un estudiante: violencia de especial gravedad. De un estudiante o apoderado a un trabajador: violencia en el trabajo ejercida por terceros, que se aborda con los protocolos del reglamento y de Ley Karin.", "s": [["lge", "art. 16 B"], ["l21643"]] },
+  { "et": 4, "t": "Plazos de la Ley 21.809", "r": "Publicada el 1 de abril de 2026, rige desde el 1 de julio. Los arts. 16 D a 16 H de la LGE (plan de gestión, reglamento, difusión y actualización) se implementan dentro de nueve meses. Los encargados de convivencia de jornada completa fueron homologados a coordinador.", "s": [["l21809", "arts. primero, cuarto y quinto transitorios"]] },
+  { "et": 4, "t": "¿Y la Ley 20.536?", "r": "La Ley 20.536 de 2011 no tenía normas propias: agregó la convivencia escolar a la LGE (arts. 15 y 16 A a 16 E, entre otros). Desde el 1 de julio de 2026, el párrafo de convivencia de la LGE tiene el texto que le dio la Ley 21.809.", "s": [["ley_20536", "artículo único"], ["lge", "arts. 16 A a 16 I"]] },
+  { "et": 4, "t": "Después de una expulsión", "r": "El Mineduc, por medio de la Seremi, vela por reubicar al estudiante en un establecimiento con apoyo psicosocial y, si es menor de edad, informa la expulsión a la Defensoría de la Niñez. Además, no se expulsa en una época del año que impida matricularse en otro colegio.", "s": [["dfl2_98", "art. 6 letra d"]] }
+ ],
+ "lecturas": [
+  {
+   "et": 1,
+   "t": "El mapa: de la ley al reglamento interno",
+   "p": [
+    "Un inspector o inspectora aplica normas todos los días, aunque no lo note. Registra un atraso, acompaña una revisión de mochila o recibe a un apoderado molesto. Cada una de esas acciones descansa en una norma. Conocer el mapa sirve para actuar con seguridad y saber a quién derivar.",
+    "Arriba están las leyes. La Ley General de Educación (DFL 2 de 2009) define la comunidad educativa: estudiantes, familias, profesionales y asistentes de la educación, directivos y sostenedores. Otras leyes regulan temas específicos: la Ley 21.809 la convivencia, la Ley 21.827 la seguridad y el orden, la Ley 21.545 el autismo y la Ley 21.643 el acoso laboral. Bajo las leyes están los decretos, que las reglamentan. Por ejemplo, el Decreto 67 de 2018 fija normas de evaluación, calificación y promoción.",
+    "La Superintendencia de Educación fiscaliza que los sostenedores se ajusten a las leyes, a los reglamentos y a las instrucciones que ella dicta. También interpreta la normativa que fiscaliza. Sus instrucciones generales, las circulares, obligan desde su publicación. La Circular 482 sobre reglamentos internos sigue vigente en 2026. La Agencia de Calidad, en cambio, evalúa y ordena a los establecimientos según su desempeño.",
+    "En la base está el reglamento interno de cada colegio. Debe mantenerse actualizado con la normativa educacional, y solo pueden aplicarse las sanciones que contiene. Por eso el/la inspector/a lo conoce a fondo: es la norma que aplica en el patio, y debe calzar con todo lo que está arriba."
+   ],
+   "s": [["lge", "art. 9"], ["l20529", "arts. 48 y 49 letra m"], ["c482"], ["asis_d67"], ["l21809", "art. 2"], ["dfl2_98", "art. 6 letra d"]],
+   "preguntas": [
+    { "n": 1, "et": 1, "q": "Según la lectura, ¿para qué le sirve al inspector/a conocer el mapa de normas?", "o": ["Para actuar con seguridad y saber a quién derivar", "Para reemplazar al abogado del sostenedor", "Para redactar nuevas leyes educacionales", "Para decidir solo las sanciones de cada caso"], "c": 0, "e": "La lectura dice que conocer el mapa permite actuar con seguridad y derivar bien.", "s": [["l20529", "art. 48"]] },
+    { "n": 1, "et": 1, "q": "Según la lectura, ¿qué tipo de norma es el Decreto 67 de 2018?", "o": ["Una ley aprobada por el Congreso", "Un decreto que reglamenta la evaluación, calificación y promoción", "Una circular de la Superintendencia", "Un modelo de reglamento interno"], "c": 1, "e": "Los decretos reglamentan las leyes; el Decreto 67 fija normas de evaluación, calificación y promoción.", "s": [["asis_d67"]] },
+    { "n": 1, "et": 1, "q": "Según la lectura, además de fiscalizar, ¿qué hace la Superintendencia con la normativa educacional?", "o": ["La deroga cuando está antigua", "La aprueba en el Congreso", "La interpreta y dicta instrucciones generales", "La traduce a cada reglamento interno"], "c": 2, "e": "La Ley 20.529 le encarga interpretar la normativa que fiscaliza e impartir instrucciones de carácter general.", "s": [["l20529", "art. 49 letra m"]] },
+    { "n": 1, "et": 1, "q": "Según la lectura, ¿dónde se ubica el reglamento interno en el mapa de normas?", "o": ["Sobre las circulares, porque es más específico", "Al mismo nivel que la LGE", "Fuera del mapa, porque es un documento privado", "En la base: debe calzar con leyes, decretos y circulares"], "c": 3, "e": "El reglamento interno debe mantenerse actualizado y ajustado a la normativa educacional.", "s": [["l21809", "art. 2"]] }
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Qué norma aplicar y qué pasos exige",
+   "p": [
+    "Ante un problema, la primera pregunta es qué norma lo regula. Recién después viene el paso a paso. Así el/la inspector/a sabe qué hace, qué no hace y a quién deriva. Tres situaciones típicas lo muestran.",
+    "Un estudiante usa el celular en clases. La LGE prohíbe usar dispositivos móviles en parvularia, básica y media. Hay excepciones, como la ayuda técnica por necesidades educativas especiales o una condición médica que requiere monitoreo, y varias necesitan autorización expresa del director. Si no hay excepción, las consecuencias las fija el reglamento interno: el/la inspector/a aplica lo que dice y registra.",
+    "Un apoderado golpea a una asistente de la educación en la entrada. Para la LGE es violencia en el trabajo ejercida por terceros, y se activa el protocolo del reglamento interno. En la educación pública, la Ley 21.109 obliga al director a denunciar según el art. 175 del Código Procesal Penal, y al sostenedor a apoyar y orientar a la asistente al menos hasta que se presente la denuncia. La Ley 21.827 permite que el reglamento suspenda el ingreso de ese apoderado.",
+    "Un apoderado quiere reclamar ante la Superintendencia por un conflicto de convivencia. Tiene derecho: la denuncia puede ser oral o escrita, si se identifica. La Superintendencia puede pedir que primero se activen los protocolos del reglamento interno, y en convivencia prioriza la gestión colaborativa del conflicto. El/la inspector/a orienta sobre los conductos formales, pero no frena el reclamo."
+   ],
+   "s": [["lge", "arts. 10 bis y 16 B"], ["l21809", "art. 6"], ["l21827", "art. 2"], ["l20529", "arts. 57 y 58"]],
+   "preguntas": [
+    { "n": 1, "et": 3, "q": "Según la lectura, ¿qué pregunta va primero ante un problema en el colegio?", "o": ["Quién tiene la culpa", "Qué sanción es más ejemplar", "Qué norma lo regula", "Cuánto tiempo tomará"], "c": 2, "e": "Primero se identifica la norma; después se siguen los pasos que exige.", "s": [["l20529", "art. 48"]] },
+    { "n": 1, "et": 3, "q": "Según la lectura, si un estudiante usa el celular sin estar en una excepción, ¿quién fija las consecuencias?", "o": ["El/la inspector/a, según su criterio", "El reglamento interno del establecimiento", "La Superintendencia, caso a caso", "El apoderado del estudiante"], "c": 1, "e": "La LGE pide que el reglamento interno disponga las medidas y consecuencias del uso indebido.", "s": [["lge", "art. 10 bis"]] },
+    { "n": 2, "et": 3, "q": "Según la lectura, un apoderado golpea a una asistente de la educación pública. ¿Qué deber tiene el sostenedor?", "o": ["Ninguno, porque es un asunto entre adultos", "Trasladar de inmediato a la asistente a otro colegio", "Esperar el resultado del juicio antes de actuar", "Apoyarla y orientarla al menos hasta que se presente la denuncia"], "c": 3, "e": "La Ley 21.109, modificada por la Ley 21.809, obliga al sostenedor a dar ese apoyo; el director, a denunciar.", "s": [["l21809", "art. 6"]] },
+    { "n": 1, "et": 3, "q": "Según la lectura, ¿cómo puede presentarse una denuncia ante la Superintendencia de Educación?", "o": ["En forma oral o escrita, identificándose", "Solo por escrito y con patrocinio de abogado", "Solo a través del director del colegio", "Solo en forma anónima, para proteger al denunciante"], "c": 0, "e": "La Ley 20.529 define la denuncia como un acto escrito u oral de personas interesadas e identificadas.", "s": [["l20529", "art. 58"]] }
+   ]
+  }
+ ],
+ "preguntas": [
+  { "n": 1, "et": 1, "q": "¿Desde cuándo obligan las instrucciones de carácter general que dicta la Superintendencia de Educación?", "o": ["Desde su publicación", "Desde que el Mineduc las aprueba por decreto", "Solo cuando el colegio las incorpora a su reglamento", "Desde el año escolar siguiente"], "c": 0, "e": "La Ley 20.529 dice que esas instrucciones son obligatorias desde su publicación.", "s": [["l20529", "art. 49 letra m"]] },
+  { "n": 1, "et": 1, "q": "Un colegio particular pagado no recibe subvención. ¿Cuándo revisa la Superintendencia la legalidad de su funcionamiento?", "o": ["En una visita anual obligatoria", "Nunca, porque no recibe recursos del Estado", "Cuando recibe una denuncia", "Solo si lo pide la Agencia de Calidad"], "c": 2, "e": "La ley limita la fiscalización de los particulares pagados a los casos en que hay denuncia.", "s": [["l20529", "arts. 48 y 60"]] },
+  { "n": 1, "et": 1, "q": "Según la LGE, ¿quiénes integran la comunidad educativa?", "o": ["Solo docentes y estudiantes", "Estudiantes, familias, profesionales y asistentes de la educación, directivos y sostenedores", "Estudiantes, docentes y directivos, sin los asistentes", "Todas las personas que viven en la comuna"], "c": 1, "e": "El art. 9 de la LGE nombra a todos esos grupos, incluidos los asistentes de la educación.", "s": [["lge", "art. 9"]] },
+  { "n": 1, "et": 1, "q": "¿Qué institución ordena a los establecimientos en las categorías de desempeño Alto, Medio, Medio-Bajo e Insuficiente?", "o": ["La Superintendencia de Educación", "La Seremi de Educación", "La Defensoría de la Niñez", "La Agencia de Calidad de la Educación"], "c": 3, "e": "La Ley 20.529 encarga esa ordenación a la Agencia de Calidad.", "s": [["l20529", "art. 17"]] },
+  { "n": 1, "et": 1, "q": "Una norma del reglamento interno contradice una ley. ¿Qué corresponde?", "o": ["Prima la ley: el sostenedor debe ajustarse a las leyes, reglamentos e instrucciones", "Prima el reglamento, porque es más específico", "Se aplica la que más le convenga al estudiante", "Decide el/la inspector/a en cada caso"], "c": 0, "e": "La Superintendencia fiscaliza que los sostenedores se ajusten a la normativa, y el reglamento debe mantenerse actualizado con ella.", "s": [["l20529", "art. 48"], ["l21809", "art. 2"]] },
+
+  { "n": 1, "et": 2, "q": "¿Qué crea la Ley 20.248 (Ley SEP)?", "o": ["Las reglas de convivencia educativa", "La Superintendencia de Educación", "Una subvención para mejorar la calidad de la educación de alumnos prioritarios y preferentes", "La jornada escolar completa"], "c": 2, "e": "La Ley SEP crea la subvención preferencial, destinada al mejoramiento de la calidad de la educación.", "s": [["ley_20248", "art. 1"]] },
+  { "n": 1, "et": 2, "q": "¿Quién determina cada año que un estudiante es alumno prioritario?", "o": ["El director del colegio", "El Ministerio de Educación, que lo informa a la familia", "El profesor jefe junto al equipo de convivencia", "La Superintendencia de Educación"], "c": 1, "e": "La Ley SEP encarga al Mineduc determinar esa calidad e informarla anualmente a la familia.", "s": [["ley_20248", "art. 2"]] },
+  { "n": 1, "et": 2, "q": "En la Ley SEP, ¿quiénes son los alumnos preferentes?", "o": ["Los que tienen mejor rendimiento", "Los hijos de funcionarios del colegio", "Los que viven más cerca del establecimiento", "Los que no son prioritarios y cuyas familias están dentro del 80% más vulnerable"], "c": 3, "e": "El art. 2 bis los define así, según el instrumento de caracterización social vigente.", "s": [["ley_20248", "art. 2 bis"]] },
+  { "n": 1, "et": 2, "q": "Según la LGE, ¿en qué niveles rige la prohibición de usar celulares en el establecimiento?", "o": ["Educación parvularia, básica y media", "Solo en básica", "Solo en enseñanza media", "Solo en educación de adultos"], "c": 0, "e": "El art. 10 bis de la LGE la aplica a parvularia, básica y media.", "s": [["lge", "art. 10 bis"]] },
+  { "n": 1, "et": 2, "q": "¿Cuál de estas situaciones es una excepción a la prohibición de celulares de la LGE?", "o": ["Escuchar música en el recreo", "Revisar redes sociales al terminar una prueba", "Una condición médica que requiere monitoreo con el dispositivo, acreditada con certificado", "Grabar una pelea como evidencia"], "c": 2, "e": "La ley exceptúa la condición médica diagnosticada que requiere monitoreo, con certificado médico.", "s": [["lge", "art. 10 bis"]] },
+  { "n": 1, "et": 2, "q": "Trabajas como inspector/a en un colegio particular subvencionado. ¿Qué ley regula tu función de asistente de la educación?", "o": ["La Ley 21.109", "La Ley 19.464", "El Estatuto Docente", "La Ley 20.248"], "c": 1, "e": "La Ley 19.464 rige a los asistentes de colegios municipales y particulares subvencionados; la 21.109, a los de los Servicios Locales.", "s": [["l19464", "art. 2"], ["l21109", "art. 1"]] },
+  { "n": 1, "et": 2, "q": "¿Cómo describe la Ley 21.109 la categoría técnica de los asistentes de la educación pública?", "o": ["Labores de cuidado, mantención y limpieza", "Funciones de profesionales con título de ocho semestres", "Funciones exclusivamente administrativas de oficina", "Tareas de apoyo al proceso educativo o de administración, dentro o fuera del aula"], "c": 3, "e": "El art. 7 de la Ley 21.109 la define así, junto con otras funciones que requieren título técnico.", "s": [["l21109", "art. 7"]] },
+  { "n": 1, "et": 2, "q": "Según la Ley de Inclusión, ¿pueden los colegios que reciben aportes del Estado aplicar pruebas de admisión?", "o": ["No, no pueden someter la admisión a procesos de selección", "Sí, si son pruebas de conocimientos", "Sí, solo en enseñanza media", "Sí, si la familia lo acepta por escrito"], "c": 0, "e": "La Ley 20.845 prohíbe someter la admisión a selección y exigir pruebas de admisión.", "s": [["l20845"]] },
+  { "n": 1, "et": 2, "q": "Según la Ley de Subvenciones, modificada por Aula Segura, ¿quiénes pueden cometer actos que afectan gravemente la convivencia escolar?", "o": ["Solo los estudiantes", "Solo los estudiantes mayores de 14 años", "Cualquier miembro de la comunidad: profesores, apoderados, estudiantes, asistentes, entre otros", "Solo los adultos del establecimiento"], "c": 2, "e": "La ley habla de actos cometidos por cualquier miembro de la comunidad educativa.", "s": [["dfl2_98", "art. 6 letra d"], ["l21128", "art. 1"]] },
+
+  { "n": 2, "et": 3, "q": "Un estudiante de básica dice que usa el celular como ayuda técnica por sus NEE. ¿Qué verificas?", "o": ["Que exista certificación de un profesional competente y autorización expresa del director", "Que el apoderado lo diga por teléfono", "Que el estudiante lo use solo en los recreos", "Nada: basta su palabra"], "c": 0, "e": "La LGE exige certificación profesional y autorización expresa del director para esa excepción.", "s": [["lge", "art. 10 bis"]] },
+  { "n": 1, "et": 3, "q": "Un apoderado pide que su hijo use el celular por un tiempo, por un motivo de seguridad familiar que justifica. ¿Quién lo autoriza?", "o": ["El/la inspector/a de turno", "El profesor jefe", "La Superintendencia de Educación", "El director del establecimiento, de forma expresa"], "c": 3, "e": "La LGE exige autorización expresa del director para el uso temporal pedido por el apoderado.", "s": [["lge", "art. 10 bis"]] },
+  { "n": 2, "et": 3, "q": "Un apoderado reclama ante la Superintendencia por un conflicto de convivencia. ¿Qué puede hacer la Superintendencia antes de iniciar un procedimiento?", "o": ["Sancionar de inmediato al colegio", "Pedir que primero se activen los protocolos del reglamento interno", "Derivar el caso a Carabineros", "Archivarlo, porque la convivencia no es de su competencia"], "c": 1, "e": "La Ley 20.529 le permite orientar a activar primero los protocolos del reglamento interno.", "s": [["l20529", "art. 57"]] },
+  { "n": 2, "et": 3, "q": "Para proteger a una asistente de la educación pública agredida, el sostenedor quiere cambiarla a otro colegio. ¿Qué necesita?", "o": ["Solo una resolución del director", "La autorización de la Superintendencia", "El acuerdo de la asistente", "Nada: puede hacerlo como medida de protección"], "c": 2, "e": "La Ley 21.809 modificó la Ley 21.109: el traslado a otro establecimiento debe contar con su acuerdo.", "s": [["l21809", "art. 6"]] },
+  { "n": 1, "et": 3, "q": "Un estudiante de 6° básico empuja y golpea a un compañero en el recreo. ¿Qué normas orientan principalmente tu actuación?", "o": ["La Ley 21.809 y los protocolos del reglamento interno", "La Ley Karin", "La Ley SEP", "El Código del Trabajo"], "c": 0, "e": "La violencia entre estudiantes se aborda con la LGE modificada por la Ley 21.809 y el reglamento interno.", "s": [["lge", "arts. 16 B y 16 E"]] },
+  { "n": 1, "et": 3, "q": "Un inspector es hostigado de forma reiterada por su jefatura. ¿Qué norma aplica a esta situación?", "o": ["La Ley 21.128 Aula Segura", "La Ley 21.643 (Ley Karin) y el protocolo del empleador", "La Ley 20.248", "El Decreto 67"], "c": 1, "e": "El acoso laboral entre trabajadores se aborda con la Ley Karin y el protocolo que el sostenedor debe tener.", "s": [["l21643"], ["l21809", "art. 6"]] },
+  { "n": 2, "et": 3, "q": "Un apoderado quiere que sancionen a un estudiante por una conducta que el reglamento interno no describe como falta. ¿Qué corresponde?", "o": ["Aplicar la sanción que parezca justa", "Pedir permiso a la Superintendencia para sancionar", "Explicar que solo se aplican las sanciones del reglamento, y registrar y reportar lo ocurrido", "Suspender al estudiante mientras se reforma el reglamento"], "c": 2, "e": "La Ley de Subvenciones dice que solo pueden aplicarse las sanciones contenidas en el reglamento interno.", "s": [["dfl2_98", "art. 6 letra d"]] },
+  { "n": 2, "et": 3, "q": "La familia de un alumno prioritario dice que el colegio en convenio SEP le cobra una cuota para seguir matriculado. ¿Qué la orientas?", "o": ["Que pague, porque el cobro es voluntario", "Que la Ley SEP exime a los prioritarios de cobros que condicionen su permanencia, y que puede reclamar ante la Superintendencia", "Que pida una beca al centro de padres", "Que cambie a su hijo de colegio"], "c": 1, "e": "La Ley SEP prohíbe esos cobros, y la Superintendencia recibe denuncias de la comunidad educativa.", "s": [["ley_20248", "art. 6 letra a"], ["l20529", "art. 57"]] },
+
+  { "n": 2, "et": 4, "q": "¿Qué plazo dio la Ley 21.809 para implementar los arts. 16 D a 16 H de la LGE (plan de gestión, reglamento, difusión y actualización)?", "o": ["Un mes desde su publicación", "Nueve meses desde su entrada en vigencia", "Cuatro años", "Ninguno: rigen sin plazo de implementación"], "c": 1, "e": "Su artículo quinto transitorio fija nueve meses desde la entrada en vigencia.", "s": [["l21809", "art. quinto transitorio"]] },
+  { "n": 2, "et": 4, "q": "Un colegio tenía un encargado de convivencia con jornada completa y dedicación exclusiva. ¿Qué pasó con ese cargo con la Ley 21.809?", "o": ["Se eliminó", "Pasó a ser inspector general", "Debió concursar de nuevo", "Fue homologado al cargo de coordinador de convivencia"], "c": 3, "e": "El artículo cuarto transitorio lo homologa al nuevo cargo de coordinador.", "s": [["l21809", "art. cuarto transitorio"]] },
+  { "n": 2, "et": 4, "q": "En 2026, alguien cita la «Ley 20.536 de violencia escolar» como si fuera una ley aparte para definir el acoso. ¿Qué precisión corresponde?", "o": ["Esa ley agregó la convivencia a la LGE, y hoy esos artículos tienen el texto que les dio la Ley 21.809", "Esa ley sigue siendo la única que define el acoso escolar", "Esa ley fue reemplazada por la Ley Karin", "Esa ley solo rige en colegios particulares pagados"], "c": 0, "e": "La Ley 20.536 modificó la LGE; su párrafo de convivencia hoy tiene el texto vigente desde el 1 de julio de 2026.", "s": [["ley_20536", "artículo único"], ["lge", "arts. 16 A a 16 I"]] },
+  { "n": 2, "et": 4, "q": "Tras la expulsión de un estudiante menor de edad, ¿qué hace el Mineduc por medio de la Seremi?", "o": ["Revisa si el director cobró multas", "Aplica una sanción al colegio", "Vela por reubicarlo en un establecimiento con apoyo psicosocial e informa la expulsión a la Defensoría de la Niñez", "Nada: la expulsión termina la relación con el sistema"], "c": 2, "e": "Así lo dispone el art. 6 letra d de la Ley de Subvenciones.", "s": [["dfl2_98", "art. 6 letra d"]] },
+  { "n": 2, "et": 4, "q": "¿Qué agregó la Ley 21.827 sobre las denuncias que recibe la Superintendencia?", "o": ["Que toda denuncia debe ir con abogado", "Que puede desestimar fundadamente las denuncias manifiestamente carentes de antecedentes", "Que las denuncias deben ser anónimas", "Que solo los directores pueden denunciar"], "c": 1, "e": "La Ley 21.827 agregó esa facultad al art. 61 de la Ley 20.529.", "s": [["l21827", "art. 2"]] },
+  { "n": 2, "et": 4, "q": "Un apoderado alega que no conocía el reglamento interno para evitar una medida. Según la LGE, ¿puede hacerlo?", "o": ["Sí, siempre que no lo haya firmado", "Sí, si es su primer año en el colegio", "No, en ningún caso", "No, salvo que el establecimiento no haya cumplido su deber de informarlo"], "c": 3, "e": "El art. 16 G impide alegar desconocimiento, salvo incumplimiento del deber de información del colegio.", "s": [["lge", "art. 16 G"]] },
+  { "n": 2, "et": 4, "q": "En enseñanza media, ¿qué flexibilidad permite la LGE respecto de los celulares?", "o": ["Que el reglamento defina espacios, horarios o actividades en que se permite su uso, por la autonomía progresiva", "Que cada estudiante decida cuándo usarlo", "Que no exista ninguna prohibición", "Que el profesor de cada asignatura cambie las reglas a diario"], "c": 0, "e": "El art. 10 bis permite esa flexibilidad en media, con procedimientos y consecuencias en el reglamento.", "s": [["lge", "art. 10 bis"]] },
+  { "n": 2, "et": 4, "q": "¿Cuánto dura, como mínimo, el Convenio de Igualdad de Oportunidades de la Ley SEP?", "o": ["Un año", "Cuatro años, renovables por períodos iguales", "Hasta que el colegio deje de tener alumnos prioritarios", "Seis meses"], "c": 1, "e": "El art. 7 de la Ley SEP fija un período mínimo de cuatro años, renovable.", "s": [["ley_20248", "art. 7"]] }
+ ],
+ "refuerzo": [
+  { "tipo": "vf", "et": 1, "a": "Las circulares de la Superintendencia son recomendaciones que el colegio puede seguir o no.", "v": false, "e": "Son instrucciones de carácter general, obligatorias desde su publicación.", "s": [["l20529", "art. 49 letra m"]] },
+  { "tipo": "vf", "et": 1, "a": "La Superintendencia puede investigar a un colegio particular pagado cuando recibe una denuncia.", "v": true, "e": "Con los particulares pagados, la fiscalización procede cuando hay denuncia.", "s": [["l20529", "arts. 48 y 60"]] },
+  { "tipo": "vf", "et": 2, "a": "La prohibición de usar celulares de la LGE también rige en educación parvularia.", "v": true, "e": "El art. 10 bis incluye parvularia, básica y media.", "s": [["lge", "art. 10 bis"]] },
+  { "tipo": "vf", "et": 2, "a": "En la Ley SEP, el director decide qué estudiantes son prioritarios.", "v": false, "e": "Lo determina cada año el Ministerio de Educación, que lo informa a la familia.", "s": [["ley_20248", "art. 2"]] },
+  { "tipo": "vf", "et": 2, "a": "La Ley 21.109 rige a los asistentes de la educación de los colegios particulares subvencionados.", "v": false, "e": "La Ley 21.109 rige en los Servicios Locales de Educación Pública; en los particulares subvencionados rige la Ley 19.464.", "s": [["l21109", "art. 1"], ["l19464", "art. 2"]] },
+  { "tipo": "vf", "et": 2, "a": "Para la Ley de Subvenciones, también un apoderado o un asistente puede cometer actos que afectan gravemente la convivencia escolar.", "v": true, "e": "La ley habla de actos de cualquier miembro de la comunidad educativa.", "s": [["dfl2_98", "art. 6 letra d"]] },
+  { "tipo": "vf", "et": 4, "a": "El sostenedor puede trasladar a otro colegio a una asistente de la educación pública agredida, sin su acuerdo, como medida de protección.", "v": false, "e": "Las medidas de protección no pueden mermar sus derechos laborales, y el traslado requiere su acuerdo.", "s": [["l21809", "art. 6"]] },
+  { "tipo": "vf", "et": 4, "a": "La Ley 21.809 mantuvo vigente la Política Nacional de Convivencia Educativa de 2024 hasta mayo de 2030.", "v": true, "e": "Así lo dispone su artículo tercero transitorio.", "s": [["l21809", "art. tercero transitorio"]] },
+  { "tipo": "orden", "et": 3, "t": "Ordena los pasos ante un estudiante que usa el celular en clases.", "pasos": [
+    "Verificar si tiene una excepción autorizada por el director, como ayuda técnica o condición médica",
+    "Si no la tiene, aplicar la medida que fija el reglamento interno para el uso indebido",
+    "Registrar el hecho de forma objetiva",
+    "Informar al apoderado según lo indique el reglamento interno"
+   ], "e": "Primero se revisa si la ley lo permite; después se aplica solo lo que dice el reglamento, con registro.", "s": [["lge", "art. 10 bis"], ["dfl2_98", "art. 6 letra d"]] },
+  { "tipo": "orden", "et": 3, "t": "Ordena cómo orientar a un apoderado que quiere reclamar por un conflicto de convivencia.", "pasos": [
+    "Escucharlo con calma y registrar su inquietud",
+    "Informarle el conducto formal y el protocolo del reglamento interno",
+    "Derivarlo al equipo de convivencia o directivo que corresponda",
+    "Si sigue disconforme, informarle que puede denunciar ante la Superintendencia, en forma oral o escrita"
+   ], "e": "Los conductos internos van primero, pero el apoderado conserva su derecho a recurrir a la Superintendencia.", "s": [["l21809", "art. 16 A LGE"], ["l20529", "arts. 57 y 58"]] }
+ ],
+ "casos": [
+  {
+   "n": 1,
+   "titulo": "Agresión a una asistente en la entrada",
+   "intro": "En la entrada de un liceo de un Servicio Local de Educación Pública, un apoderado molesto empuja y golpea a una asistente de la educación que le pidió esperar. Ella queda con un golpe en el brazo. Hay estudiantes mirando.",
+   "pasos": [
+    {
+     "q": "¿Qué haces primero?",
+     "o": [
+      { "t": "Me interpongo con calma, pido apoyo de otro adulto, alejo a los estudiantes y acompaño a la asistente a que la atiendan.", "p": 2, "f": "Primero se detiene la agresión y se protege a la persona afectada." },
+      { "t": "Discuto con el apoderado para que reconozca su error.", "p": 0, "f": "Discutir puede escalar la violencia y deja a la afectada sin atención." },
+      { "t": "Le pido a la asistente que siga trabajando y lo conversamos después.", "p": 0, "f": "La persona agredida necesita protección y atención, no seguir en su puesto." }
+     ]
+    },
+    {
+     "q": "¿Qué norma aplica a este hecho?",
+     "o": [
+      { "t": "Es violencia en el trabajo ejercida por terceros: se activa el protocolo del reglamento interno y el director debe denunciar según el art. 175 del Código Procesal Penal.", "p": 2, "f": "Así lo establecen la LGE y la Ley 21.109 modificada por la Ley 21.809." },
+      { "t": "Solo la Ley Karin, porque es un tema laboral y no del colegio.", "p": 1, "f": "Ley Karin aporta el protocolo laboral, pero también aplican el reglamento interno y el deber de denunciar." },
+      { "t": "Ninguna: es un conflicto privado entre adultos.", "p": 0, "f": "La ley lo considera violencia contra trabajadores de la educación." }
+     ]
+    },
+    {
+     "q": "El sostenedor propone trasladar a la asistente a otro liceo «por su seguridad». ¿Qué corresponde?",
+     "o": [
+      { "t": "Es posible solo con el acuerdo de la asistente, y el sostenedor debe apoyarla y orientarla al menos hasta que se presente la denuncia.", "p": 2, "f": "Las medidas de protección no pueden mermar sus derechos laborales." },
+      { "t": "Se hace de inmediato: la protección justifica cualquier cambio.", "p": 0, "f": "El traslado a otro establecimiento requiere su acuerdo." },
+      { "t": "Se evalúa también restringir el ingreso del apoderado, si el reglamento interno lo regula.", "p": 1, "f": "Es una medida posible por la Ley 21.827, pero no resuelve por sí sola el traslado sin acuerdo." }
+     ]
+    }
+   ],
+   "claves": [
+    "Primero proteger y atender a la persona agredida.",
+    "Es violencia en el trabajo ejercida por terceros.",
+    "El director denuncia; el sostenedor apoya a la víctima.",
+    "Traslado solo con acuerdo de la asistente."
+   ],
+   "s": [["lge", "art. 16 B"], ["l21809", "art. 6"], ["l21827"], ["cpp", "art. 175"]],
+   "et": 3
+  },
+  {
+   "n": 2,
+   "titulo": "El celular y el reclamo",
+   "intro": "En 2° medio, un profesor te avisa que un estudiante usa el celular en clases. El estudiante dice que lo necesita para monitorear su diabetes. No hay registro de autorización. Al día siguiente, su apoderada llega molesta y dice que irá a la Superintendencia.",
+   "pasos": [
+    {
+     "q": "En la sala, ¿cómo procedes?",
+     "o": [
+      { "t": "Reviso con el equipo directivo si existe autorización y, mientras tanto, no le impido monitorear su salud.", "p": 2, "f": "La condición médica que requiere monitoreo es una excepción de la ley; la salud va primero." },
+      { "t": "Le quito el celular porque no hay autorización registrada.", "p": 0, "f": "Podría afectar su salud; primero se verifica la excepción." },
+      { "t": "Le digo que puede usarlo para todo mientras se aclara.", "p": 1, "f": "La excepción cubre el monitoreo, no cualquier uso." }
+     ]
+    },
+    {
+     "q": "No hay autorización. ¿Qué le informas a la apoderada?",
+     "o": [
+      { "t": "Que presente el certificado médico y pida la autorización expresa del director, como exige la ley.", "p": 2, "f": "Esa excepción requiere certificado médico y autorización del director." },
+      { "t": "Que el colegio no permite excepciones de ningún tipo.", "p": 0, "f": "La LGE contempla excepciones expresas." },
+      { "t": "Que basta con que avise al profesor jefe.", "p": 1, "f": "Avisar ayuda, pero la autorización la da el director." }
+     ]
+    },
+    {
+     "q": "La apoderada insiste en reclamar ante la Superintendencia. ¿Qué haces?",
+     "o": [
+      { "t": "Le explico el conducto formal del colegio y le confirmo que puede denunciar ante la Superintendencia, en forma oral o escrita.", "p": 2, "f": "Orientar no es frenar: los conductos internos no impiden su derecho a reclamar." },
+      { "t": "Le digo que no puede reclamar sin pasar antes por el director.", "p": 0, "f": "La Superintendencia puede pedir activar los protocolos internos, pero el derecho a denunciar es de la apoderada." },
+      { "t": "Le sugiero que espere a fin de año para ver si se resuelve solo.", "p": 0, "f": "Dilatar no protege al estudiante ni respeta el derecho de la familia." }
+     ]
+    }
+   ],
+   "claves": [
+    "La LGE prohíbe el celular, con excepciones expresas.",
+    "La condición médica requiere certificado y autorización del director.",
+    "La salud del estudiante va primero.",
+    "Orientar sobre conductos formales sin frenar el reclamo."
+   ],
+   "s": [["lge", "art. 10 bis"], ["l20529", "arts. 57 y 58"]],
+   "et": 4
+  }
+ ]
+}

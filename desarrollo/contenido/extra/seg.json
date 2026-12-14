@@ -1,0 +1,407 @@
+{
+ "fichas": [
+  {
+   "et": 2,
+   "t": "Qué paga el seguro escolar",
+   "r": "Es gratuito hasta la curación completa o mientras haya secuelas: atención médica, quirúrgica y dental, hospitalización si se necesita, medicamentos, prótesis y aparatos ortopédicos, rehabilitación y gastos de traslado.",
+   "s": [
+    [
+     "ds313",
+     "art. 7"
+    ]
+   ]
+  },
+  {
+   "et": 4,
+   "t": "Lo que el seguro excluye",
+   "r": "Cubre también la práctica educacional o profesional. No cubre accidentes por fuerza mayor extraña sin relación con los estudios ni los producidos intencionalmente por la víctima. Probar la excepción le corresponde al organismo administrador, no al colegio.",
+   "s": [
+    [
+     "ds313",
+     "art. 3"
+    ]
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Evacuar sin dejar a nadie",
+   "r": "Docentes o líderes de evacuación guían por las vías definidas y sin ascensores. En una evacuación externa, un encargado revisa salas, baños y oficinas. En el punto de encuentro se verifica que estén todos los niveles.",
+   "s": [
+    [
+     "seg_pise25",
+     "p. 59, ítems 2.4 a 2.14"
+    ]
+   ]
+  },
+  {
+   "et": 4,
+   "t": "Extintores y puertas en tu ronda",
+   "r": "Revisa que los extintores tengan carga vigente, estén a la vista, sin obstáculos y con la base a no más de 1,30 m del suelo. Las puertas de salida no deben tener llave ni candado durante la jornada y deben abrir hacia afuera.",
+   "s": [
+    [
+     "seg_listas",
+     "secciones 12 y 13"
+    ]
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Colegio en borde costero",
+   "r": "Si el colegio está en la costa y el sismo hace difícil mantenerse en pie, se evacúa de inmediato hacia la zona de seguridad o punto de encuentro, sin esperar otro aviso. El PISE de estos colegios debe considerar la amenaza de tsunami.",
+   "s": [
+    [
+     "seg_senapred_sismo"
+    ],
+    [
+     "seg_pise25",
+     "p. 15 y 25"
+    ]
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Un estudiante de 3° medio técnico-profesional se lesiona en su lugar de práctica. ¿Lo cubre el seguro escolar?",
+   "o": [
+    "No, solo cubre lo que pasa dentro del liceo",
+    "Sí, el seguro incluye la práctica educacional o profesional",
+    "Solo si la empresa firma la declaración",
+    "Solo si el accidente ocurre en horario de clases"
+   ],
+   "c": 1,
+   "e": "El DS 313 incluye los accidentes durante la práctica educacional o profesional.",
+   "s": [
+    [
+     "ds313",
+     "art. 3"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Una estudiante se fracturó en educación física. Su madre pregunta si deberá pagar el traslado al hospital. ¿Qué le respondes?",
+   "o": [
+    "No, el seguro escolar incluye los gastos de traslado",
+    "Sí, el seguro solo cubre la atención médica",
+    "Depende de su previsión de salud",
+    "Sí, salvo que viaje en ambulancia del SAMU"
+   ],
+   "c": 0,
+   "e": "Entre las prestaciones gratuitas del seguro están los gastos de traslado.",
+   "s": [
+    [
+     "ds313",
+     "art. 7"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Suena la alarma y se ordena evacuación externa. Ya bajaste con tu curso. Según el PISE 2025, ¿qué debe ocurrir para no dejar a nadie atrás?",
+   "o": [
+    "Que cada estudiante vuelva a buscar a quien falte",
+    "Que se use el ascensor para revisar rápido los pisos",
+    "Que un encargado revise salas, baños y oficinas",
+    "Que se espere a Bomberos para contar a los estudiantes"
+   ],
+   "c": 2,
+   "e": "El PISE prevé un encargado de revisar salas, baños y oficinas en la evacuación externa.",
+   "s": [
+    [
+     "seg_pise25",
+     "p. 59, ítem 2.8"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "En tu ronda de la mañana ves cuatro situaciones. ¿Cuál incumple la lista de verificación de Mineduc?",
+   "o": [
+    "Un extintor con carga vigente y su base a 1,20 m del suelo",
+    "La puerta de salida del pabellón cerrada con candado durante la jornada",
+    "La vía de evacuación señalizada y despejada",
+    "Un extintor en un lugar visible y sin obstáculos"
+   ],
+   "c": 1,
+   "e": "Las puertas de salida deben estar sin llave, candado ni otro medio que impida abrirlas con facilidad.",
+   "s": [
+    [
+     "seg_listas",
+     "sección 13"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Un apoderado insulta y empuja a un asistente en la portería. El reglamento interno ya incorporó el art. 7 de la Ley 21.827. ¿Qué permite la ley?",
+   "o": [
+    "Cancelar la matrícula de su hijo",
+    "Prohibirle el ingreso de por vida",
+    "Nada más que una anotación en la hoja de vida del estudiante",
+    "Suspender su ingreso de inmediato y por un período fijado, garantizando el derecho a la educación del estudiante"
+   ],
+   "c": 3,
+   "e": "El art. 7 permite suspender el ingreso del adulto agresor por un período fijado, sin afectar la educación del pupilo y sin perjuicio de acciones legales.",
+   "s": [
+    [
+     "l21827",
+     "art. 7 y art. transitorio"
+    ]
+   ]
+  }
+ ],
+ "casos": [
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "Olor a gas en el casino",
+   "intro": "A la hora de almuerzo, en el casino de básica se siente un fuerte olor a gas. Hay unos 80 estudiantes de 1° a 4° básico comiendo y dos asistentes a cargo.",
+   "pasos": [
+    {
+     "q": "¿Qué haces primero?",
+     "o": [
+      {
+       "t": "Busco el origen del olor con un encendedor para ver de dónde sale.",
+       "p": 0,
+       "f": "Una llama cerca de una fuga es un riesgo grave: nunca se usan fósforos ni encendedores."
+      },
+      {
+       "t": "Doy la alarma según el PISE y evacúo a los estudiantes por la vía señalada hacia la zona de seguridad.",
+       "p": 2,
+       "f": "Ante una emanación de gas se activa la evacuación hacia zonas seguras."
+      },
+      {
+       "t": "Abro las ventanas y dejo que los estudiantes terminen de almorzar.",
+       "p": 1,
+       "f": "Ventilar ayuda, pero los estudiantes no pueden seguir expuestos: primero se evacúa."
+      }
+     ]
+    },
+    {
+     "q": "En la zona de seguridad, una asistente dice que dos estudiantes fueron al baño antes de la alarma. ¿Qué haces?",
+     "o": [
+      {
+       "t": "Aviso al encargado de revisar salas y baños y sigo contando a los cursos en el punto de encuentro.",
+       "p": 2,
+       "f": "El PISE prevé un encargado que revisa salas, baños y oficinas y la verificación de todos en el punto de encuentro."
+      },
+      {
+       "t": "Mando a dos compañeros a buscarlos.",
+       "p": 0,
+       "f": "Ningún estudiante vuelve a una zona con riesgo."
+      },
+      {
+       "t": "Espero a que lleguen solos.",
+       "p": 1,
+       "f": "Esperar sin activar a nadie puede dejar estudiantes atrás."
+      }
+     ]
+    },
+    {
+     "q": "Bomberos controla la fuga. ¿Qué sigue?",
+     "o": [
+      {
+       "t": "Doy por cerrado el tema, porque nadie resultó herido.",
+       "p": 0,
+       "f": "Sin registro no se aprende del evento."
+      },
+      {
+       "t": "Pido a los estudiantes que no cuenten nada en sus casas para no alarmar.",
+       "p": 0,
+       "f": "Las familias tienen derecho a ser informadas por canales claros."
+      },
+      {
+       "t": "Registro lo ocurrido e informo al coordinador o coordinadora de seguridad para revisar el PISE y avisar a las familias.",
+       "p": 2,
+       "f": "Los eventos y sus observaciones sirven para actualizar el PISE, y se informa a las familias por canales claros."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Ante olor a gas: alarma y evacuación, sin llamas.",
+    "Nadie vuelve a buscar a otros: actúa el encargado de revisión.",
+    "Verificar a todos en el punto de encuentro.",
+    "Registrar y actualizar el PISE."
+   ],
+   "s": [
+    [
+     "seg_pise25",
+     "p. 11, 18, 26 y 59"
+    ],
+    [
+     "seg_senapred_sismo"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "titulo": "Sismo fuerte en un liceo costero",
+   "intro": "Tu liceo está a cuatro cuadras del mar. A las 10:30 hay un sismo tan fuerte que cuesta mantenerse en pie. Cuando termina, aún no llega ningún aviso oficial.",
+   "pasos": [
+    {
+     "q": "Terminó el movimiento. ¿Qué haces?",
+     "o": [
+      {
+       "t": "Espero en la sala hasta recibir una alerta oficial de tsunami.",
+       "p": 0,
+       "f": "En la costa, si el sismo impide mantenerse en pie, se evacúa sin esperar otro aviso."
+      },
+      {
+       "t": "Evacúo a los estudiantes en forma inmediata hacia la zona de seguridad o punto de encuentro definido para tsunami.",
+       "p": 2,
+       "f": "Así lo indica SENAPRED para la costa."
+      },
+      {
+       "t": "Llevo a los estudiantes al patio y espero ahí instrucciones.",
+       "p": 1,
+       "f": "Salir del edificio sirve, pero el patio a cuatro cuadras del mar no es la zona de seguridad ante tsunami."
+      }
+     ]
+    },
+    {
+     "q": "Un estudiante en silla de ruedas está en el segundo piso. ¿Cómo procedes?",
+     "o": [
+      {
+       "t": "Aplico lo previsto en el PISE: el equipo de apoyo y los dispositivos definidos para evacuar a personas con discapacidad.",
+       "p": 2,
+       "f": "El PISE debe registrar a los estudiantes con discapacidad y prever apoyos para su evacuación."
+      },
+      {
+       "t": "Uso el ascensor porque es más rápido.",
+       "p": 0,
+       "f": "Se descarta el uso de ascensores durante la evacuación."
+      },
+      {
+       "t": "Le pido que espere en la sala mientras evacúo al resto.",
+       "p": 0,
+       "f": "Nadie se queda atrás: su evacuación debe estar planificada."
+      }
+     ]
+    },
+    {
+     "q": "Ya en la zona de seguridad, un docente quiere volver al liceo a buscar celulares y mochilas. ¿Qué haces?",
+     "o": [
+      {
+       "t": "Lo dejo ir si vuelve rápido.",
+       "p": 0,
+       "f": "Volver a la zona de riesgo expone a la persona sin necesidad."
+      },
+      {
+       "t": "Le pido que no vuelva y lo informo al coordinador o coordinadora de seguridad.",
+       "p": 2,
+       "f": "Se permanece en la zona de seguridad hasta que la coordinación indique otra cosa."
+      },
+      {
+       "t": "Le sugiero que mande a un estudiante más rápido.",
+       "p": 0,
+       "f": "Nunca se expone a un estudiante a volver a la zona de riesgo."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "En la costa, sismo que impide mantenerse en pie: evacuar de inmediato.",
+    "La evacuación de estudiantes con discapacidad se planifica en el PISE.",
+    "Sin ascensores.",
+    "Nadie vuelve a la zona de riesgo."
+   ],
+   "s": [
+    [
+     "seg_senapred_sismo"
+    ],
+    [
+     "seg_pise25",
+     "p. 59 y 61"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "titulo": "Apoderado agresivo en la portería",
+   "intro": "Un apoderado llega molesto por una anotación de su hijo de 6° básico. En la portería grita, insulta y empuja al asistente que controla el acceso. Hay estudiantes mirando.",
+   "pasos": [
+    {
+     "q": "¿Qué haces primero?",
+     "o": [
+      {
+       "t": "Le respondo con firmeza en el mismo tono para que se calme.",
+       "p": 0,
+       "f": "Responder la agresión la escala."
+      },
+      {
+       "t": "Me pongo entre ambos, alejo a los estudiantes, pido apoyo a dirección y, si la agresión sigue, llamo a Carabineros.",
+       "p": 2,
+       "f": "Primero se protege a las personas y se pide apoyo."
+      },
+      {
+       "t": "Lo dejo pasar a la sala para que hable con el profesor.",
+       "p": 0,
+       "f": "Un adulto agresivo no entra a la zona de estudiantes."
+      }
+     ]
+    },
+    {
+     "q": "El apoderado se retira. ¿Qué sigue?",
+     "o": [
+      {
+       "t": "Registro los hechos con testigos y hora, e informo a dirección y al equipo de convivencia.",
+       "p": 2,
+       "f": "El registro permite aplicar el reglamento y las acciones legales."
+      },
+      {
+       "t": "Lo comento en el grupo de WhatsApp de funcionarios.",
+       "p": 0,
+       "f": "La información se canaliza por vías formales."
+      },
+      {
+       "t": "Espero que el asistente decida si quiere hacer algo.",
+       "p": 1,
+       "f": "El asistente puede ejercer acciones, pero el establecimiento igual debe registrar e informar."
+      }
+     ]
+    },
+    {
+     "q": "Dirección revisa el caso. ¿Qué medida es coherente con la Ley 21.827?",
+     "o": [
+      {
+       "t": "Dejar al hijo sin entrar a clases hasta que el padre se disculpe.",
+       "p": 0,
+       "f": "La medida no puede afectar el derecho a la educación del estudiante."
+      },
+      {
+       "t": "Aplicar la suspensión de ingreso del apoderado por un período fijado, si el reglamento interno ya la incorporó, y seguir atendiendo normalmente al estudiante.",
+       "p": 2,
+       "f": "El art. 7 lo permite, garantizando el derecho a la educación del pupilo."
+      },
+      {
+       "t": "Cancelar la matrícula del estudiante.",
+       "p": 0,
+       "f": "La falta es del adulto, no del estudiante."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Proteger y pedir apoyo, sin responder la agresión.",
+    "Registrar e informar por canales formales.",
+    "La suspensión de ingreso exige que el reglamento interno la contemple.",
+    "El estudiante no paga la falta del adulto."
+   ],
+   "s": [
+    [
+     "l21827",
+     "art. 7 y art. transitorio"
+    ]
+   ]
+  }
+ ]
+}

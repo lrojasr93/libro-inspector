@@ -1,0 +1,603 @@
+{
+ "fuentes": {
+  "l19628": {
+   "n": "Ley 19.628 sobre protección de la vida privada (datos personales)",
+   "org": "BCN · Ley Chile",
+   "u": "https://www.bcn.cl/leychile/navegar?idNorma=141599"
+  },
+  "l21719": {
+   "n": "Ley 21.719, regula la protección y el tratamiento de los datos personales y crea la Agencia de Protección de Datos Personales (publicada el 13 de diciembre de 2024; rige desde el 1 de diciembre de 2026)",
+   "org": "BCN · Ley Chile",
+   "u": "https://www.bcn.cl/leychile/navegar?idNorma=1209272"
+  },
+  "adm_ede": {
+   "n": "Preguntas frecuentes sobre el libro de clases digital (Estándar de Datos para la Educación)",
+   "org": "Mineduc",
+   "u": "https://www.ede.mineduc.cl/faq"
+  },
+  "adm_rex30": {
+   "n": "Resolución Exenta 30 de 2021, aprueba la Circular sobre registros de información que deben mantener los establecimientos con reconocimiento oficial",
+   "org": "Superintendencia de Educación · BCN Ley Chile",
+   "u": "https://www.bcn.cl/leychile/navegar?idNorma=1157769"
+  },
+  "adm_rex432": {
+   "n": "Resolución Exenta 432 de 2023, modifica la Circular de registros de información (bajas en el Registro de Matrícula)",
+   "org": "Superintendencia de Educación · Diario Oficial",
+   "u": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/10/28/43687/01/2396727.pdf"
+  },
+  "adm_crit": {
+   "n": "Orientaciones para la prevención y el manejo de emergencias ante situaciones críticas que impactan gravemente el bienestar de las comunidades educativas (2024)",
+   "org": "Mineduc · Cultura Educativa",
+   "u": "https://culturaeducativa.mineduc.gob.cl/wp-content/uploads/2024/05/Orientaciones-Prevencion-y-Manejo-Situaciones-Criticas-MINEDUC-2024.pdf"
+  }
+ },
+ "fichas": [
+  {
+   "t": "Circular de registros de información",
+   "r": "La Superintendencia regula, mediante la Circular aprobada por la Res. Ex. 30 de 2021, los registros que deben llevar los establecimientos con reconocimiento oficial. Reemplazó las reglas antiguas sobre libro de clases, asistencia y registro de salida de estudiantes.",
+   "s": [
+    [
+     "adm_rex30"
+    ]
+   ]
+  },
+  {
+   "t": "Libro de clases digital",
+   "r": "Usarlo es opcional, pero Mineduc lo recomienda. Para la fiscalización el colegio debe elegir un formato, papel o digital, y no ambos. Se puede cambiar a digital durante el año, traspasando antes lo registrado en papel.",
+   "s": [
+    [
+     "adm_ede"
+    ]
+   ]
+  },
+  {
+   "t": "Qué debe tener el libro",
+   "r": "El libro digital contiene los mismos registros que el de papel: datos de los estudiantes, control de asignaturas, control de asistencia, evaluaciones y anotaciones de convivencia por estudiante, entre otros.",
+   "s": [
+    [
+     "adm_ede"
+    ]
+   ]
+  },
+  {
+   "t": "Trazabilidad",
+   "r": "El software del libro digital debe registrar todas las acciones que se hagan en él, incluidas modificaciones y eliminaciones, y respaldar la información por al menos cinco años para la fiscalización. Nada se borra sin dejar huella.",
+   "s": [
+    [
+     "adm_ede"
+    ]
+   ]
+  },
+  {
+   "t": "Firma digital del docente",
+   "r": "En el libro digital no se firma a mano: se usa un verificador de identidad que genera un código dinámico personal. Para obtenerlo se necesita Clave Única.",
+   "s": [
+    [
+     "adm_ede"
+    ]
+   ]
+  },
+  {
+   "t": "Datos personales y secreto",
+   "r": "Quienes trabajan con datos personales deben guardar secreto sobre ellos, y los datos solo se usan para los fines con que se recolectaron. Lo rige la Ley 19.628.",
+   "s": [
+    [
+     "l19628",
+     "arts. 7 y 9"
+    ]
+   ]
+  },
+  {
+   "t": "Datos sensibles",
+   "r": "Son los que se refieren a características físicas o morales de las personas, como estado de salud. Por regla general no pueden tratarse, salvo las excepciones que fija la ley. Por eso se manejan con máxima reserva.",
+   "s": [
+    [
+     "l19628",
+     "arts. 2 g y 10"
+    ]
+   ]
+  },
+  {
+   "t": "Nueva ley de datos: Ley 21.719",
+   "r": "Publicada en diciembre de 2024, rige desde el 1 de diciembre de 2026. Exige tratar datos de niños, niñas y adolescentes según su interés superior y autonomía progresiva, y mantener confidencialidad sobre los datos.",
+   "s": [
+    [
+     "l21719",
+     "art. 1° transitorio; arts. 14 bis y 16 quáter"
+    ]
+   ]
+  },
+  {
+   "t": "Canal confidencial de denuncias",
+   "r": "El reglamento interno debe incluir un canal seguro y confidencial para recibir denuncias con reserva de identidad, que evite la revictimización. Quien registra o recibe una denuncia cuida esa reserva.",
+   "s": [
+    [
+     "l21809",
+     "art. 16 E letra e) LGE"
+    ]
+   ]
+  },
+  {
+   "t": "Actas y constancia",
+   "r": "Las reuniones y acuerdos sobre seguridad deben quedar en actas formales. Tras un evento crítico se documentan todos los antecedentes para ajustar el protocolo.",
+   "s": [
+    [
+     "adm_crit",
+     "pp. 11 y 27"
+    ]
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "q": "¿Es obligatorio usar libro de clases digital?",
+   "o": [
+    "Sí, desde 2021 para todos los colegios",
+    "Solo en colegios particulares pagados",
+    "No, es opcional pero recomendado por Mineduc",
+    "Está prohibido mientras no lo apruebe la Superintendencia"
+   ],
+   "c": 2,
+   "e": "Mineduc indica que su uso es opcional pero altamente recomendado.",
+   "s": [
+    [
+     "adm_ede"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "q": "Un colegio quiere usar libro de papel y libro digital a la vez para fiscalizaciones. ¿Es posible?",
+   "o": [
+    "Sí, siempre que coincidan",
+    "No, debe elegir uno de los dos formatos",
+    "Sí, pero solo en enseñanza media",
+    "Solo con autorización del sostenedor"
+   ],
+   "c": 1,
+   "e": "Para la fiscalización se debe escoger uno de los dos formatos, no ambos.",
+   "s": [
+    [
+     "adm_ede"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "q": "¿Qué significa que el libro digital tenga trazabilidad?",
+   "o": [
+    "Que registra todas las acciones, incluidas modificaciones y eliminaciones",
+    "Que se puede imprimir en cualquier momento",
+    "Que los apoderados pueden editarlo",
+    "Que se borra solo cada año"
+   ],
+   "c": 0,
+   "e": "El software debe generar registros de todas las acciones realizadas en él.",
+   "s": [
+    [
+     "adm_ede"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "q": "¿Por cuánto tiempo debe respaldar la información el software del libro digital?",
+   "o": [
+    "Un año escolar",
+    "Dos años",
+    "Hasta que el estudiante egrese",
+    "Al menos cinco años"
+   ],
+   "c": 3,
+   "e": "Debe asegurar el respaldo durante al menos cinco años para la fiscalización.",
+   "s": [
+    [
+     "adm_ede"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "q": "Según la Ley 19.628, los datos personales de los estudiantes:",
+   "o": [
+    "Pueden compartirse con cualquier apoderado que los pida",
+    "Solo deben usarse para los fines con que fueron recolectados",
+    "Son públicos si el colegio es subvencionado",
+    "Pueden publicarse en redes sociales del colegio sin restricción"
+   ],
+   "c": 1,
+   "e": "La ley limita el uso de los datos a la finalidad para la que se recolectaron.",
+   "s": [
+    [
+     "l19628",
+     "art. 9"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "q": "Un diagnóstico de salud de un estudiante es, según la Ley 19.628:",
+   "o": [
+    "Un dato sensible",
+    "Un dato público",
+    "Un dato estadístico",
+    "Un dato sin protección legal"
+   ],
+   "c": 0,
+   "e": "Los datos de salud son datos sensibles.",
+   "s": [
+    [
+     "l19628",
+     "art. 2 g"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "q": "Quienes trabajan con datos personales en un colegio:",
+   "o": [
+    "Pueden comentarlos con su familia si no dan nombres completos",
+    "Solo guardan reserva durante el horario de trabajo",
+    "Están obligados a guardar secreto sobre ellos",
+    "Pueden compartirlos con otros apoderados si es para ayudar"
+   ],
+   "c": 2,
+   "e": "La Ley 19.628 obliga a guardar secreto a quienes trabajan en el tratamiento de datos.",
+   "s": [
+    [
+     "l19628",
+     "art. 7"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "q": "¿Desde cuándo rige la Ley 21.719 de protección de datos personales?",
+   "o": [
+    "Desde su publicación en diciembre de 2024",
+    "Desde el 1 de julio de 2026",
+    "Desde el 1 de diciembre de 2026",
+    "Desde marzo de 2027"
+   ],
+   "c": 2,
+   "e": "Rige el primer día del mes 24 posterior a su publicación, es decir, el 1 de diciembre de 2026.",
+   "s": [
+    [
+     "l21719",
+     "art. 1° transitorio"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "q": "La Ley 21.719 exige que el tratamiento de datos de niños, niñas y adolescentes atienda a:",
+   "o": [
+    "La conveniencia administrativa del colegio",
+    "Su interés superior y su autonomía progresiva",
+    "Solo la opinión del sostenedor",
+    "Lo que decida el Consejo Escolar"
+   ],
+   "c": 1,
+   "e": "Así lo establece el art. 16 quáter.",
+   "s": [
+    [
+     "l21719",
+     "art. 16 quáter"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "q": "La Res. Ex. 432 de 2023 de la Superintendencia permite dar de baja del Registro de Matrícula a un estudiante cuando:",
+   "o": [
+    "Tiene muchas anotaciones negativas",
+    "Su apoderado no paga la escolaridad",
+    "Falta a clases de forma continua y no es posible ubicar a sus responsables, según procedimiento del reglamento interno",
+    "Repite de curso"
+   ],
+   "c": 2,
+   "e": "Creó esa causal, sujeta a un procedimiento administrativo fijado en el reglamento interno.",
+   "s": [
+    [
+     "adm_rex432"
+    ]
+   ]
+  }
+ ],
+ "casos": [
+  {
+   "n": 1,
+   "titulo": "Un pedido por WhatsApp",
+   "intro": "Una apoderada te escribe por WhatsApp. Pide que le mandes una foto de la hoja de anotaciones del compañero que, según ella, molesta a su hija.",
+   "pasos": [
+    {
+     "q": "¿Qué respondes?",
+     "o": [
+      {
+       "t": "Le explicas con amabilidad que no puedes compartir información de otro estudiante.",
+       "p": 2,
+       "f": "Correcto: los datos personales solo se usan para su fin y se guardan en secreto."
+      },
+      {
+       "t": "Le mandas la foto tapando el nombre.",
+       "p": 0,
+       "f": "Sigue siendo información personal de un niño, usada fuera de su finalidad."
+      },
+      {
+       "t": "No respondes el mensaje.",
+       "p": 1,
+       "f": "No entregas datos, pero dejas a la apoderada sin orientación."
+      }
+     ]
+    },
+    {
+     "q": "Ella insiste en que su hija lo pasa mal. ¿Qué haces?",
+     "o": [
+      {
+       "t": "Le prometes que vas a retar al compañero.",
+       "p": 1,
+       "f": "Te comprometes a algo que no corresponde y saltas el procedimiento."
+      },
+      {
+       "t": "Le indicas el conducto formal: pedir entrevista o usar el canal de denuncias del reglamento.",
+       "p": 2,
+       "f": "Bien: su preocupación se canaliza por la vía formal y confidencial."
+      },
+      {
+       "t": "Le dices que no es tu tema.",
+       "p": 0,
+       "f": "Una posible situación de acoso debe reportarse y orientarse."
+      }
+     ]
+    },
+    {
+     "q": "¿Qué haces tú con lo que te contó?",
+     "o": [
+      {
+       "t": "Lo comentas en el grupo de WhatsApp de inspectores con nombres.",
+       "p": 0,
+       "f": "Expone datos de niños en un canal no formal."
+      },
+      {
+       "t": "Lo anotas en tu cuaderno personal.",
+       "p": 1,
+       "f": "Dejar constancia ayuda, pero debe llegar a quien corresponde por la vía formal."
+      },
+      {
+       "t": "Reportas la información al equipo directivo o a quien indique el reglamento interno.",
+       "p": 2,
+       "f": "Correcto: es un deber legal reportar posibles hechos de acoso."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "No compartir datos de otros estudiantes",
+    "Orientar al conducto formal o al canal de denuncias",
+    "Reportar posibles hechos de acoso",
+    "Evitar canales informales con datos personales"
+   ],
+   "s": [
+    [
+     "l19628",
+     "arts. 7 y 9"
+    ],
+    [
+     "l21809",
+     "art. 16 E LGE"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "titulo": "La anotación que hay que cambiar",
+   "intro": "Un docente te pide que borres del libro de clases digital una anotación que registró en el estudiante equivocado. Al día siguiente, un apoderado reclama porque su hijo aparece ausente un día que sí asistió.",
+   "pasos": [
+    {
+     "q": "¿Qué consideras antes de actuar?",
+     "o": [
+      {
+       "t": "Que el sistema registra toda modificación o eliminación, así que todo cambio debe ser formal y justificado.",
+       "p": 2,
+       "f": "Correcto: el libro digital exige trazabilidad de todas las acciones."
+      },
+      {
+       "t": "Que se puede borrar sin problema porque nadie lo notará.",
+       "p": 0,
+       "f": "Falso: toda acción queda registrada y el libro es un documento fiscalizable."
+      },
+      {
+       "t": "Que es mejor no tocar nada aunque haya un error.",
+       "p": 1,
+       "f": "Dejar un error a sabiendas tampoco protege la calidad del registro."
+      }
+     ]
+    },
+    {
+     "q": "¿Cómo abordas el error de asistencia?",
+     "o": [
+      {
+       "t": "Le pides al estudiante que confirme y cambias tú el dato.",
+       "p": 1,
+       "f": "Revisas el hecho, pero sin respaldo ni autorización."
+      },
+      {
+       "t": "Reúnes los antecedentes y lo informas a quien el colegio designe para corregir registros.",
+       "p": 2,
+       "f": "Bien: la corrección debe quedar respaldada y hecha por quien corresponde."
+      },
+      {
+       "t": "Le dices al apoderado que la asistencia nunca se corrige.",
+       "p": 0,
+       "f": "Cierra el reclamo sin revisar si hubo error."
+      }
+     ]
+    },
+    {
+     "q": "¿Cómo respondes al apoderado?",
+     "o": [
+      {
+       "t": "Le respondes por mensaje personal desde tu celular.",
+       "p": 1,
+       "f": "Respondes, pero fuera de los canales formales del establecimiento."
+      },
+      {
+       "t": "Le dices que reclame a la Superintendencia.",
+       "p": 0,
+       "f": "Primero el colegio debe gestionar el reclamo por sus conductos formales."
+      },
+      {
+       "t": "Le informas que su reclamo quedó registrado y cómo y cuándo recibirá respuesta.",
+       "p": 2,
+       "f": "Correcto: comunicación formal y seguimiento del caso."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "El libro digital registra todas las acciones",
+    "Las correcciones se hacen por la vía formal y con respaldo",
+    "Registrar y dar seguimiento a los reclamos",
+    "Usar canales formales con las familias"
+   ],
+   "s": [
+    [
+     "adm_ede"
+    ],
+    [
+     "adm_rex30"
+    ],
+    [
+     "l21809",
+     "art. 16 A LGE"
+    ]
+   ]
+  }
+ ],
+ "vf": [
+  {
+   "a": "El software del libro de clases digital debe registrar también las eliminaciones de datos.",
+   "v": true,
+   "e": "Debe generar registros de todas las acciones, incluidas modificaciones y eliminaciones.",
+   "s": [
+    [
+     "adm_ede"
+    ]
+   ]
+  },
+  {
+   "a": "En el libro de clases digital los docentes firman escaneando su firma manuscrita.",
+   "v": false,
+   "e": "Se usa un verificador de identidad con un código dinámico personal.",
+   "s": [
+    [
+     "adm_ede"
+    ]
+   ]
+  },
+  {
+   "a": "Mineduc lleva un registro oficial de libros digitales aprobados y recomienda marcas.",
+   "v": false,
+   "e": "Cada colegio elige su software; Mineduc no lleva un registro ni respalda productos.",
+   "s": [
+    [
+     "adm_ede"
+    ]
+   ]
+  },
+  {
+   "a": "Las anotaciones de convivencia por estudiante son parte del contenido mínimo del libro de clases.",
+   "v": true,
+   "e": "Se incluyen entre los registros exigidos, igual que en el libro de papel.",
+   "s": [
+    [
+     "adm_ede"
+    ]
+   ]
+  },
+  {
+   "a": "En octubre de 2026 la Ley 21.719 ya está plenamente vigente.",
+   "v": false,
+   "e": "Rige desde el 1 de diciembre de 2026; antes de esa fecha se aplica la Ley 19.628 sin esas modificaciones.",
+   "s": [
+    [
+     "l21719",
+     "art. 1° transitorio"
+    ]
+   ]
+  },
+  {
+   "a": "La obligación de guardar secreto sobre datos personales alcanza a quienes trabajan en organismos públicos y privados.",
+   "v": true,
+   "e": "La Ley 19.628 obliga a ambos.",
+   "s": [
+    [
+     "l19628",
+     "art. 7"
+    ]
+   ]
+  },
+  {
+   "a": "Al recibir el reglamento interno en la matrícula, debe quedar constancia de su recepción.",
+   "v": true,
+   "e": "Lo exige el nuevo art. 16 G de la LGE.",
+   "s": [
+    [
+     "l21809",
+     "art. 16 G LGE"
+    ]
+   ]
+  },
+  {
+   "a": "Una revisión excepcional de pertenencias en privado puede hacerse sin acta si no se encontró nada.",
+   "v": false,
+   "e": "Siempre se levanta un acta escrita y firmada, con copia al estudiante y al apoderado.",
+   "s": [
+    [
+     "l21827",
+     "art. 16 J LGE"
+    ]
+   ]
+  }
+ ],
+ "orden": [
+  {
+   "t": "Ordena los pasos para dejar constancia de un incidente.",
+   "pasos": [
+    "Atender primero la seguridad de las personas",
+    "Anotar fecha, hora y lugar",
+    "Identificar a las personas involucradas y testigos",
+    "Describir lo observado y lo dicho con sus palabras, sin opiniones",
+    "Entregar el registro por la vía formal a quien indique el reglamento interno"
+   ],
+   "e": "Primero se protege; luego se registra con hechos y se canaliza formalmente para el procedimiento.",
+   "s": [
+    [
+     "l21809",
+     "art. 16 E LGE"
+    ],
+    [
+     "adm_crit",
+     "p. 27"
+    ]
+   ]
+  },
+  {
+   "t": "Ordena los pasos ante una solicitud de información sobre un estudiante.",
+   "pasos": [
+    "Verificar quién pide la información y para qué",
+    "Confirmar si es el apoderado de ese estudiante o tiene derecho a recibirla",
+    "Entregar solo lo necesario para ese fin, por canal formal",
+    "Si no corresponde, explicar la negativa con respeto y orientar al conducto formal"
+   ],
+   "e": "Los datos se usan solo para su finalidad y quien los maneja debe guardar secreto.",
+   "s": [
+    [
+     "l19628",
+     "arts. 7 y 9"
+    ]
+   ]
+  }
+ ]
+}

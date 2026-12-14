@@ -1,0 +1,96 @@
+{
+  "fuentes": {
+    "tdah_guia": { "n": "Déficit atencional con y sin hiperactividad: guía para su comprensión y desarrollo de estrategias de apoyo, desde un enfoque inclusivo, en Educación Básica (2009)", "org": "Mineduc · Educación Especial", "u": "https://especial.mineduc.cl/wp-content/uploads/sites/31/2016/08/201305151612430.Deficit_Atencional.pdf" },
+    "tdah_parv": { "n": "Guía de apoyo técnico-pedagógico: NEE asociadas a problemas de atención y concentración (Educación Parvularia, 2008)", "org": "Mineduc · Educación Especial", "u": "https://especial.mineduc.cl/wp-content/uploads/sites/31/2016/08/GuiaAtencion.pdf" },
+    "tdah_minsal": { "n": "Guía Clínica: Atención integral de niñas, niños y adolescentes con trastorno hipercinético / trastorno de la atención (2008)", "org": "Minsal", "u": "https://diprece.minsal.cl/wrdprss_minsal/wp-content/uploads/2016/02/8.-MINSAL_TRASTORNOS-HIPERCIN%C3%89TICOS-2008.pdf" }
+  },
+  "fichas": [
+    { "t": "Qué es el déficit atencional", "r": "Es un trastorno de inicio temprano, que surge en los primeros 7 años de vida. Se expresa en inatención, impulsividad y/o hiperactividad, en más de un contexto: hogar, escuela o actividades sociales.", "s": [["d170", "art. 40"], ["tdah_guia"]] },
+    { "t": "Con y sin hiperactividad", "r": "Con hiperactividad, se suma inquietud e impulsividad. Sin hiperactividad, el estudiante suele ser tranquilo y parece «estar en la luna», por lo que pasa inadvertido. En las niñas predomina la inatención y puede haber subdiagnóstico.", "s": [["tdah_guia"]] },
+    { "t": "Funciones ejecutivas", "r": "El Decreto 170 señala que el déficit atencional puede alterar el funcionamiento ejecutivo: planificación, organización y memoria de trabajo. Por eso cuesta iniciar, priorizar o «frenar» una respuesta ya activada.", "s": [["d170", "art. 41"], ["tdah_guia"]] },
+    { "t": "Quién diagnostica", "r": "La confirmación diagnóstica la hace el médico, con información de varias fuentes, incluido el informe escolar. El/la inspector/a puede aportar observaciones al equipo, pero no diagnostica ni etiqueta al estudiante.", "s": [["tdah_minsal"], ["d170", "arts. 44 y 45"]] },
+    { "t": "Instrucciones por partes", "r": "Entrega las instrucciones de forma parcelada y marca los pasos de la tarea. Antes de que empiece, comprueba que entendió lo que se le pidió.", "s": [["tdah_guia"], ["tdah_parv"]] },
+    { "t": "Rutinas claras y cambios avisados", "r": "Las rutinas claras, reforzadas con juegos e imágenes, dan seguridad. Avisa con tiempo los cambios. Un cartel con las tareas y su duración ayuda a organizarse.", "s": [["tdah_guia"], ["tdah_parv"]] },
+    { "t": "Refuerzo antes que castigo", "r": "La guía Mineduc pide priorizar los refuerzos por sobre los castigos y recriminaciones. Reconoce cada logro, por ejemplo, cuando logra mantenerse en su puesto. La crítica y la sobreexigencia no modifican la conducta.", "s": [["tdah_guia"], ["tdah_parv"]] },
+    { "t": "Nada de retos en público", "r": "Evita los llamados de atención en público. Recupera primero el clima del grupo y conversa después a solas. No tomes los comentarios impulsivos como algo personal: pregunta con calma qué quiso decir.", "s": [["tdah_guia"]] },
+    { "t": "Ubicación y movimiento", "r": "Conviene sentarlo cerca del docente. Se le puede permitir levantarse o darle tareas con movimiento, como ayudar a repartir materiales. Las actividades con tiempo límite pueden aumentar su impulsividad y desorganización.", "s": [["tdah_guia"], ["tdah_parv"]] },
+    { "t": "Recreos y patio", "r": "Los conflictos suelen concentrarse en recreos y momentos poco estructurados, y las acciones precipitadas aumentan el riesgo de accidentes. La guía sugiere un «contrato de convivencia de patio» trabajado con el Centro de Alumnos.", "s": [["tdah_guia"]] },
+    { "t": "Familia, equipo y privacidad", "r": "El apoyo funciona con la triada familia, profesor y especialista. La información de evaluaciones y medicación es privada: no se comenta ni se usa para etiquetar al estudiante.", "s": [["tdah_guia"]] }
+  ],
+  "preguntas": [
+    { "n": 1, "q": "Según el Decreto 170, el déficit atencional es un trastorno que surge:", "o": ["En la adolescencia, con el cambio de ciclo", "En los primeros 7 años de vida", "Solo cuando el estudiante entra a la escuela", "Después de una situación traumática"], "c": 1, "e": "El Decreto 170 lo define como un trastorno de inicio temprano, en los primeros 7 años de vida.", "s": [["d170", "art. 40"]] },
+    { "n": 1, "q": "¿Cuáles son las tres manifestaciones típicas del déficit atencional?", "o": ["Inatención, impulsividad e hiperactividad", "Agresividad, aislamiento y tristeza", "Dislexia, discalculia y disgrafía", "Timidez, ansiedad y mutismo"], "c": 0, "e": "Las guías Mineduc describen la triada inatención, impulsividad e hiperactividad.", "s": [["tdah_parv"], ["tdah_guia"]] },
+    { "n": 1, "q": "¿Cómo conviene dar una instrucción a un estudiante con déficit atencional?", "o": ["Todas juntas al inicio, para que se organice solo", "Escritas en la pizarra, sin explicarlas", "Por partes, marcando los pasos y comprobando que entendió", "En voz alta, desde el fondo de la sala"], "c": 2, "e": "La guía recomienda instrucciones parceladas y comprobar la comprensión antes de empezar.", "s": [["tdah_guia"]] },
+    { "n": 1, "q": "Un estudiante con déficit atencional se levanta seguido de su puesto. ¿Qué sugiere la guía Mineduc?", "o": ["Dejarlo sin recreo", "Anotarlo cada vez en el libro de clases", "Enviarlo a inspectoría", "Darle tareas con movimiento, como ayudar a repartir materiales"], "c": 3, "e": "La guía propone permitir el movimiento o asignar tareas de movilidad en vez de castigar.", "s": [["tdah_guia"]] },
+    { "n": 1, "q": "¿Qué recomienda la guía Mineduc sobre los llamados de atención?", "o": ["Evitarlos en público y conversar después a solas", "Hacerlos frente al curso para que sirvan de ejemplo", "Hacerlos solo por escrito a la familia", "Repetirlos varias veces hasta que obedezca"], "c": 0, "e": "Se recomienda evitar los llamados de atención en público y hablar luego con el estudiante.", "s": [["tdah_guia"]] },
+    { "n": 1, "q": "Un estudiante con déficit atencional te responde de forma impulsiva. ¿Qué haces?", "o": ["Le respondes en el mismo tono", "No lo tomas como algo personal y le preguntas con calma qué quiso decir", "Lo ignoras el resto del día", "Le aplicas de inmediato una suspensión"], "c": 1, "e": "La guía aconseja no personalizar los comentarios impulsivos y señalarlos con calma.", "s": [["tdah_guia"]] },
+    { "n": 2, "q": "Según el Decreto 170, ¿qué funciones puede alterar el déficit atencional?", "o": ["La visión y la audición", "La motricidad fina y gruesa", "La planificación, la organización y la memoria de trabajo", "Solo la lectura y la escritura"], "c": 2, "e": "El artículo 41 menciona alteraciones del funcionamiento ejecutivo: planificación, organización y memoria de trabajo.", "s": [["d170", "art. 41"]] },
+    { "n": 2, "q": "¿Qué requisito exige el Decreto 170 para el diagnóstico de déficit atencional?", "o": ["Que las conductas aparezcan solo en la sala de clases", "Que lo informe el/la inspector/a", "Que el estudiante tenga bajas notas en todas las asignaturas", "Que las conductas se presenten en más de un contexto, como hogar y escuela"], "c": 3, "e": "El decreto exige que las conductas se presenten en más de un contexto y afecten el desempeño.", "s": [["d170", "arts. 40 y 43"]] },
+    { "n": 2, "q": "¿Por qué la guía Mineduc desaconseja las actividades con tiempo límite para estos estudiantes?", "o": ["Porque pueden aumentar su impulsividad y desorganización", "Porque el reglamento interno las prohíbe", "Porque el estudiante no sabe leer la hora", "Porque bajan el promedio del curso"], "c": 0, "e": "La presión de tiempo aumenta la impulsividad y la desorganización.", "s": [["tdah_parv"], ["tdah_guia"]] },
+    { "n": 2, "q": "Un apoderado te pregunta si su hijo «tiene TDAH», porque lo ves inquieto en los recreos. ¿Qué respondes?", "o": ["Se lo confirmas según lo que has observado", "Le dices que es solo mala conducta", "No diagnosticas: compartes con cautela lo observado y lo orientas a conversar con el profesor jefe y el equipo", "Le recomiendas un medicamento"], "c": 2, "e": "El diagnóstico es médico; las sospechas se comunican con cautela y sin expresiones absolutas.", "s": [["tdah_guia"], ["tdah_minsal"]] }
+  ],
+  "casos": [
+    {
+      "n": 1,
+      "titulo": "Empujones en la fila del comedor",
+      "intro": "Mateo, de 3° básico, tiene diagnóstico de déficit atencional con hiperactividad. En la fila del almuerzo empuja y se cuela. Sus compañeros reclaman y tú estás de turno en el comedor.",
+      "pasos": [
+        { "q": "¿Qué haces primero?", "o": [
+          { "t": "Te acercas con calma y le das una instrucción corta: «Mateo, vuelve a tu lugar en la fila».", "p": 2, "f": "Bien: una instrucción breve y cercana es la que mejor funciona." },
+          { "t": "Le explicas una por una todas las normas del comedor.", "p": 1, "f": "La intención es buena, pero muchas instrucciones juntas le cuestan; mejor una a la vez." },
+          { "t": "Lo retas frente a todos y lo mandas al final de la fila como castigo.", "p": 0, "f": "Los llamados de atención en público y el castigo no modifican la conducta." }
+        ] },
+        { "q": "Mateo vuelve a su lugar y espera su turno. ¿Qué haces?", "o": [
+          { "t": "No dices nada: solo cumplió lo esperado.", "p": 1, "f": "Pierdes la ocasión de reforzar lo que hizo bien." },
+          { "t": "Le dices que siempre se porta mal y que ojalá aprenda.", "p": 0, "f": "La crítica daña su autoestima y no mejora la conducta." },
+          { "t": "Le reconoces en el momento que esperó su turno.", "p": 2, "f": "Correcto: el refuerzo inmediato del logro es la estrategia prioritaria." }
+        ] },
+        { "q": "Esto se repite casi todos los días. ¿Qué propones?", "o": [
+          { "t": "Lo anotas cada día en el libro de clases y nada más.", "p": 1, "f": "Registrar sirve, pero sin un plan de apoyo la conducta seguirá igual." },
+          { "t": "Informas al profesor jefe y al equipo de apoyo para acordar una rutina anticipada, por ejemplo, asignarle una tarea al llegar al comedor.", "p": 2, "f": "Bien: anticipar la rutina y coordinar con el equipo y la familia es lo recomendado." },
+          { "t": "Pides que almuerce separado del curso.", "p": 0, "f": "Aislarlo es una medida excluyente y no le enseña a esperar su turno." }
+        ] }
+      ],
+      "claves": ["Instrucción corta, de cerca y con calma", "Reforzar de inmediato el logro", "Evitar retos y castigos en público", "Coordinar con profesor jefe, equipo y familia"],
+      "s": [["tdah_guia"], ["tdah_parv"]]
+    },
+    {
+      "n": 2,
+      "titulo": "Pelotazo en el recreo",
+      "intro": "Sofía, de 7° básico, tiene diagnóstico de TDAH. Pierde un partido en el recreo, se enoja y lanza la pelota con fuerza contra un compañero. Está muy alterada y grita.",
+      "pasos": [
+        { "q": "¿Qué haces primero?", "o": [
+          { "t": "Detienes la situación, verificas que nadie esté herido y acompañas a Sofía a un lugar más tranquilo.", "p": 2, "f": "Correcto: primero la seguridad y bajar la intensidad." },
+          { "t": "Atiendes al compañero y dejas sola a Sofía en el patio.", "p": 1, "f": "Atender al afectado es necesario, pero Sofía también necesita un adulto que la acompañe." },
+          { "t": "Le exiges a gritos que pida perdón de inmediato.", "p": 0, "f": "Exigir en plena crisis aumenta la tensión y la frustración." }
+        ] },
+        { "q": "Ya están calmados. ¿Cómo abordas el conflicto?", "o": [
+          { "t": "Hablas solo con Sofía y le explicas lo que hizo mal.", "p": 1, "f": "Falta escuchar a ambas partes y llegar a acuerdos." },
+          { "t": "Das el tema por cerrado sin conversar.", "p": 0, "f": "Sin reparación ni acuerdos, el conflicto puede repetirse." },
+          { "t": "Reúnes a ambos, cada uno relata, describen los hechos, buscan puntos en común y acuerdan cómo actuar a futuro.", "p": 2, "f": "Bien: es el procedimiento de resolución de conflictos que propone la guía Mineduc." }
+        ] },
+        { "q": "¿Qué haces después?", "o": [
+          { "t": "Registras y comunicas el hecho según el reglamento interno, y luego cierras el conflicto y partes de cero con Sofía.", "p": 2, "f": "Correcto: se aplica el reglamento y se evita cargar a la estudiante con el episodio." },
+          { "t": "Registras el hecho, pero desde ahora vigilas solo a Sofía en cada recreo.", "p": 1, "f": "Registrar está bien, pero centrar la vigilancia en ella la etiqueta." },
+          { "t": "Comentas el diagnóstico de Sofía con otros apoderados para que entiendan.", "p": 0, "f": "La información de diagnóstico y tratamiento es privada." }
+        ] }
+      ],
+      "claves": ["Seguridad primero y bajar la intensidad", "Mediar con hechos, escuchando a ambas partes", "Aplicar el reglamento interno", "Cerrar el conflicto, partir de cero y resguardar la privacidad"],
+      "s": [["tdah_guia"], ["c482"]]
+    }
+  ],
+  "vf": [
+    { "a": "El déficit atencional sin hiperactividad puede pasar inadvertido, porque el estudiante suele ser tranquilo.", "v": true, "e": "La guía Mineduc describe a estos estudiantes como tranquilos, que parecen «estar en la luna».", "s": [["tdah_guia"]] },
+    { "a": "El déficit atencional es solo un problema de mala conducta o de desafío a la autoridad.", "v": false, "e": "Las conductas responden a dificultades para controlar impulsos, no a mala voluntad.", "s": [["tdah_guia"]] },
+    { "a": "Basta con pedirle al estudiante que se esfuerce más para que cambie su conducta.", "v": false, "e": "La guía indica que solo pedirle que se esfuerce no asegura el cambio.", "s": [["tdah_guia"]] },
+    { "a": "El medicamento es la única vía de solución para el déficit atencional.", "v": false, "e": "La guía señala que no es en ningún caso la única vía; se combinan apoyos educativos y psicosociales.", "s": [["tdah_guia"], ["tdah_minsal"]] },
+    { "a": "Para el Decreto 170, las conductas del déficit atencional deben presentarse en más de un contexto.", "v": true, "e": "El decreto exige que aparezcan en más de un contexto, como el hogar y la escuela.", "s": [["d170", "art. 40"]] },
+    { "a": "La causa principal del déficit atencional es la dieta y los aditivos alimentarios.", "v": false, "e": "Las causas principales son neurobiológicas, con un factor genético predominante.", "s": [["tdah_guia"]] },
+    { "a": "La Guía Clínica del Minsal recomienda que la intervención se coordine entre el equipo de salud, la escuela y el hogar.", "v": true, "e": "La guía pide coordinar las intervenciones con el establecimiento y vincularlas con la familia.", "s": [["tdah_minsal"]] },
+    { "a": "Avisar con anticipación los cambios de rutina ayuda a los estudiantes con dificultades de atención.", "v": true, "e": "La guía recomienda una rutina diaria y avisar con tiempo los cambios.", "s": [["tdah_parv"]] }
+  ],
+  "orden": [
+    { "t": "Ordena los pasos para dar una instrucción a un estudiante con déficit atencional.", "pasos": ["Acercarte y llamar su atención hacia la tarea", "Dar la primera parte de la instrucción, breve y clara", "Comprobar que entendió", "Esperar que la cumpla y reconocer el logro", "Dar el siguiente paso"], "e": "Primero se asegura la atención, luego se entrega la instrucción por partes, se comprueba la comprensión y se refuerza cada logro.", "s": [["tdah_guia"], ["tdah_parv"]] },
+    { "t": "Ordena los pasos para resolver un conflicto entre estudiantes, según la guía Mineduc.", "pasos": ["Reunir a los involucrados", "Escuchar a cada uno por turnos", "Describir los hechos sin juicios", "Buscar puntos en común y evaluar los errores", "Acordar cómo actuar en el futuro", "Cerrar el conflicto y partir de cero"], "e": "Escuchar y describir hechos permite llegar a acuerdos; cerrar el conflicto evita que el estudiante quede marcado.", "s": [["tdah_guia"]] }
+  ]
+}

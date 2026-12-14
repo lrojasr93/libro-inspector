@@ -1,0 +1,438 @@
+{
+ "fuentes": {},
+ "etapas": {
+  "f79": 1,
+  "f215": 1,
+  "f218": 1,
+  "f69": 2,
+  "f216": 2,
+  "f217": 2,
+  "f220": 2,
+  "f70": 3,
+  "f222": 3,
+  "f223": 3,
+  "f219": 4,
+  "f221": 4,
+  "p66": 1,
+  "p222": 1,
+  "p218": 2,
+  "p219": 2,
+  "p220": 2,
+  "p224": 2,
+  "p217": 3,
+  "p221": 3,
+  "p225": 3,
+  "p223": 4,
+  "p226": 4,
+  "c41": 3,
+  "c42": 4,
+  "r181": 1,
+  "r183": 2,
+  "r185": 2,
+  "r188": 2,
+  "r189": 3,
+  "r190": 3,
+  "r182": 4,
+  "r184": 4,
+  "r186": 4,
+  "r187": 4
+ },
+ "lecturas": [
+  {
+   "et": 1,
+   "t": "No discriminar: qué dice la ley y por qué importa",
+   "p": [
+    "En un colegio conviven estudiantes de distintos orígenes, lenguas, creencias, cuerpos e identidades. La Ley 20.609, conocida como Ley Zamudio, define la discriminación arbitraria como toda distinción, exclusión o restricción sin justificación razonable que prive, perturbe o amenace el ejercicio de derechos fundamentales. Entre los motivos que nombra están la raza o etnia, la nacionalidad, el idioma, la religión, el sexo, la orientación sexual, la identidad de género, la apariencia personal y la discapacidad.",
+    "Esa ley crea una acción judicial para restablecer el derecho cuando ocurre una discriminación arbitraria, y declara el 1 de marzo como Día de la Inclusión Social y la No Discriminación. Otras leyes protegen a grupos específicos. La Ley 19.253 señala que es deber de la sociedad y del Estado respetar, proteger y promover a los pueblos indígenas. Y los niños extranjeros tienen derecho a estudiar, sin importar la situación migratoria de su familia.",
+    "En la escuela, la Ley General de Educación pide reconocer y valorar a cada estudiante en su especificidad cultural y de origen. La Circular 812 de la Superintendencia pide usar el nombre social de los estudiantes trans en los espacios educativos. Y la ley de acoso escolar incluye el aislamiento injustificado y el ignorar deliberadamente a un compañero.",
+    "El/la inspector/a suele ser el primer adulto que ve una burla en el patio o una exclusión en la fila. Su tarea es detener la conducta, proteger al estudiante afectado, registrar según el reglamento interno e informar al coordinador/a de convivencia educativa. No minimiza lo ocurrido como «una broma». Las familias, además, pueden reclamar ante la Superintendencia de Educación."
+   ],
+   "s": [
+    [
+     "l20609",
+     "arts. 1 y 2"
+    ],
+    [
+     "l19253",
+     "art. 1"
+    ],
+    [
+     "lge"
+    ],
+    [
+     "div_c812"
+    ],
+    [
+     "l21809"
+    ]
+   ],
+   "preguntas": [
+    {
+     "n": 1,
+     "et": 1,
+     "q": "¿Qué día declaró la Ley 20.609 como Día de la Inclusión Social y la No Discriminación?",
+     "o": [
+      "El 18 de septiembre",
+      "El 1 de marzo",
+      "El 21 de mayo",
+      "El 12 de octubre"
+     ],
+     "c": 1,
+     "e": "El artículo 1 de la Ley 20.609 declara el 1 de marzo con ese nombre.",
+     "s": [
+      [
+       "l20609",
+       "art. 1"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la Ley 19.253, ¿qué deber tienen la sociedad y el Estado con los pueblos indígenas?",
+     "o": [
+      "Respetarlos, protegerlos y promoverlos",
+      "Asimilarlos a una sola cultura",
+      "Solo registrarlos en un censo",
+      "Ninguno en particular"
+     ],
+     "c": 0,
+     "e": "El artículo 1 establece el deber de respetar, proteger y promover a los pueblos indígenas y sus culturas.",
+     "s": [
+      [
+       "l19253",
+       "art. 1"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿qué busca la acción judicial que crea la Ley 20.609?",
+     "o": [
+      "Expulsar al estudiante que discrimina",
+      "Cobrar una indemnización al colegio en todos los casos",
+      "Restablecer el derecho cuando ocurre una discriminación arbitraria",
+      "Cambiar el reglamento interno"
+     ],
+     "c": 2,
+     "e": "La ley instaura un mecanismo judicial para restablecer el imperio del derecho ante una discriminación arbitraria.",
+     "s": [
+      [
+       "l20609",
+       "art. 1"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, después de detener una burla discriminatoria, ¿a quién informa el/la inspector/a?",
+     "o": [
+      "A los apoderados de todo el curso",
+      "A la prensa local",
+      "A nadie, si la burla terminó",
+      "Al coordinador/a de convivencia educativa"
+     ],
+     "c": 3,
+     "e": "Desde la Ley 21.809, el responsable del área es el/la coordinador/a de convivencia educativa.",
+     "s": [
+      [
+       "l21809"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Recibir a una familia extranjera sin RUN: paso a paso",
+   "p": [
+    "Una familia recién llegada al país pregunta en portería si su hijo puede estudiar. Lo primero es acogerla con calma y dejar claro que el niño tiene derecho a estudiar, aunque la familia esté en situación migratoria irregular. El/la inspector/a no pide papeles como condición para conversar: orienta y deriva a quien gestiona la matrícula en el colegio.",
+    "Si el estudiante no tiene RUN chileno, necesita el Identificador Provisorio Escolar (IPE), un número único que entrega el Mineduc para educación básica y media. En educación parvularia lo gestionan la JUNJI o Fundación Integra. El IPE se pide en línea o en una oficina de Ayuda Mineduc. Sirve el pasaporte, el DNI o el certificado de nacimiento del país de origen, y si el niño no tiene documento, igual puede pedirse.",
+    "Si no se han reconocido los estudios que el estudiante hizo en su país, junto con el IPE se solicita la autorización de matrícula provisoria. Al terminar el trámite se entrega un comprobante con el número asignado, que sigue vigente hasta que se regularice la situación migratoria. Si después cambia de colegio, usa el mismo IPE.",
+    "Una vez matriculado, el estudiante tiene los mismos derechos que cualquier estudiante chileno en alimentación, textos, seguro y pase escolar. La acogida no termina con el trámite: el/la inspector/a puede presentarle el colegio, explicarle las rutinas con palabras simples y estar atento a burlas por su acento o su origen."
+   ],
+   "s": [
+    [
+     "div_ipe"
+    ],
+    [
+     "div_ipe_ayuda"
+    ],
+    [
+     "div_politica"
+    ]
+   ],
+   "preguntas": [
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, ¿qué documento sirve para pedir el IPE de un niño?",
+     "o": [
+      "Solo la cédula chilena",
+      "Pasaporte, DNI o certificado de nacimiento del país de origen",
+      "Solo una visa vigente",
+      "Un certificado de antecedentes"
+     ],
+     "c": 1,
+     "e": "ChileAtiende acepta pasaporte, DNI o certificado de nacimiento, y permite pedirlo aunque no haya documento.",
+     "s": [
+      [
+       "div_ipe"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "¿Quién gestiona el identificador para niños extranjeros sin RUN en educación parvularia?",
+     "o": [
+      "La JUNJI o Fundación Integra",
+      "El Registro Civil",
+      "Carabineros",
+      "La municipalidad"
+     ],
+     "c": 0,
+     "e": "El Mineduc gestiona el IPE en básica y media; en parvularia lo hacen la JUNJI o Integra.",
+     "s": [
+      [
+       "div_ipe"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "¿Hasta cuándo sigue vigente el número IPE asignado?",
+     "o": [
+      "Solo un mes",
+      "Hasta fin de año",
+      "Hasta que se regularice la situación migratoria",
+      "Hasta que el estudiante cumpla 18 años"
+     ],
+     "c": 2,
+     "e": "El comprobante indica que el número sigue vigente hasta regularizar la situación migratoria.",
+     "s": [
+      [
+       "div_ipe"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Si los estudios hechos en el país de origen no están reconocidos, ¿qué se pide junto con el IPE?",
+     "o": [
+      "Una prueba de admisión",
+      "Un certificado de buena conducta",
+      "La firma del cónsul",
+      "La autorización de matrícula provisoria"
+     ],
+     "c": 3,
+     "e": "ChileAtiende indica pedir la matrícula provisoria junto con el IPE si no hay reconocimiento de estudios.",
+     "s": [
+      [
+       "div_ipe"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "et": 1,
+   "q": "Según la Ley 20.609, ¿qué deben hacer los órganos de la Administración del Estado?",
+   "o": [
+    "Elaborar e implementar políticas para garantizar los derechos sin discriminación arbitraria",
+    "Solo publicar el texto de la ley",
+    "Esperar que los tribunales actúen",
+    "Nada, la ley rige solo entre particulares"
+   ],
+   "c": 0,
+   "e": "El artículo 1 obliga a cada órgano del Estado a implementar políticas contra la discriminación arbitraria.",
+   "s": [
+    [
+     "l20609",
+     "art. 1"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 1,
+   "q": "Según la Ley 19.253, ¿qué debe desarrollar la CONADI junto con los organismos del Estado en zonas de alta densidad indígena?",
+   "o": [
+    "Colegios separados por pueblo",
+    "Pruebas de admisión en español",
+    "Un sistema de educación intercultural bilingüe",
+    "Clases solo en lengua indígena"
+   ],
+   "c": 2,
+   "e": "El artículo 32 manda desarrollar educación intercultural bilingüe en esas zonas.",
+   "s": [
+    [
+     "l19253",
+     "art. 32"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "¿Qué es el IPA?",
+   "o": [
+    "Un subsidio para útiles escolares",
+    "Un identificador para apoderados extranjeros sin RUN, que sirve para postular en el Sistema de Admisión Escolar",
+    "Un permiso de residencia",
+    "El número de matrícula del colegio"
+   ],
+   "c": 1,
+   "e": "El IPA vincula al apoderado con el IPE del estudiante y solo se usa para postular.",
+   "s": [
+    [
+     "div_ipe"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 3,
+   "q": "Una familia extranjera quiere postular por el Sistema de Admisión Escolar y aún no tiene IPE. ¿Qué plazo debe considerar?",
+   "o": [
+    "Puede pedirlo después de la matrícula",
+    "Debe pedirlo con un año de anticipación",
+    "Debe pedirlo en línea al menos cinco días hábiles antes de que termine la postulación",
+    "No hay plazo"
+   ],
+   "c": 2,
+   "e": "ChileAtiende indica pedirlo en línea al menos cinco días hábiles antes del cierre de la postulación.",
+   "s": [
+    [
+     "div_ipe"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Un estudiante con IPE se cambia a tu colegio. ¿Qué identificador usa?",
+   "o": [
+    "Uno nuevo, porque cambió de colegio",
+    "El RUN de su apoderado",
+    "Ninguno hasta tener RUN",
+    "El mismo IPE que ya tenía"
+   ],
+   "c": 3,
+   "e": "Quienes cambian de establecimiento pueden seguir usando el mismo IPE.",
+   "s": [
+    [
+     "div_ipe"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Una apoderada cree que el colegio discriminó a su hijo y te pregunta dónde reclamar por vía administrativa. ¿Qué la orientas?",
+   "o": [
+    "A la Superintendencia de Educación",
+    "Solo a Carabineros",
+    "Al Servicio de Impuestos Internos",
+    "A ningún lugar, solo puede hablar con el profesor"
+   ],
+   "c": 0,
+   "e": "La Superintendencia de Educación recibe denuncias contra establecimientos, además de las vías judiciales.",
+   "s": [
+    [
+     "l20529"
+    ],
+    [
+     "l20609"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "¿Qué ocurre si un tribunal establece que una denuncia por discriminación de la Ley 20.609 carecía de todo fundamento?",
+   "o": [
+    "Nada, no hay consecuencias",
+    "Se aplica al denunciante una multa de 2 a 20 UTM",
+    "Se cierra el colegio",
+    "El denunciado recibe una multa doble"
+   ],
+   "c": 1,
+   "e": "El artículo 12 sanciona al recurrente con multa de 2 a 20 UTM si la denuncia no tenía ningún fundamento.",
+   "s": [
+    [
+     "l20609",
+     "art. 12"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Un estudiante discriminado no puede presentar la acción de la Ley 20.609 y no tiene representante. ¿Quién puede presentarla?",
+   "o": [
+    "Solo un abogado del Estado",
+    "Nadie, el plazo se pierde",
+    "Cualquier persona, a su favor",
+    "Solo el director del colegio"
+   ],
+   "c": 2,
+   "e": "El artículo 4 permite que cualquier persona actúe a favor del afectado si él y sus representantes están impedidos.",
+   "s": [
+    [
+     "l20609",
+     "art. 4"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Además de la acción judicial, ¿qué agregó la Ley 20.609 al Código Penal?",
+   "o": [
+    "Una pena de cárcel para toda burla",
+    "La prohibición de la libertad de expresión",
+    "Un delito nuevo de acoso escolar",
+    "Una agravante cuando el delito se comete por motivos como la etnia, la orientación sexual o la identidad de género de la víctima"
+   ],
+   "c": 3,
+   "e": "La ley agregó el numeral 21 al artículo 12 del Código Penal como circunstancia agravante.",
+   "s": [
+    [
+     "l20609",
+     "art. 17"
+    ],
+    [
+     "cp"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Un apoderado dice que su religión le permite insultar a una familia de otra fe dentro del colegio. ¿Qué responde la Ley 20.609?",
+   "o": [
+    "Que los motivos de la ley no pueden invocarse para justificar conductas contrarias a la ley o al orden público",
+    "Que la religión justifica cualquier conducta",
+    "Que la ley no protege la religión",
+    "Que solo el sostenedor puede decidir"
+   ],
+   "c": 0,
+   "e": "El artículo 2 impide usar esas categorías para justificar conductas ilegales o contrarias al orden público.",
+   "s": [
+    [
+     "l20609",
+     "art. 2"
+    ]
+   ]
+  }
+ ],
+ "fichas": []
+}

@@ -1,0 +1,114 @@
+{
+ "fichas": [
+  {"et": 1, "t": "Canales de la Superintendencia", "r": "La Superintendencia de Educación recibe denuncias en denuncias.supereduc.cl y en sus oficinas regionales, y orienta en el 600 600 26 26. Se pueden denunciar, entre otras, discriminación, maltrato escolar, medidas disciplinarias, retención de documentos y agresiones sexuales.", "s": [["der_defeduc"]]},
+  {"et": 2, "t": "Derecho a permanecer", "r": "Según la LGE, el cambio de estado civil de los padres no puede ser motivo para que un estudiante deje el establecimiento. El rendimiento no impide renovar la matrícula, y se puede repetir una vez en básica y una vez en media sin perderla.", "s": [["lge", "art. 11"]]},
+  {"et": 3, "t": "Aviso interno en 24 horas", "r": "Según las orientaciones de Educación Parvularia, quien detecta señales de vulneración informa a la directora en un plazo de hasta 24 horas desde que observó el hecho. Luego se informa al sostenedor, se elabora el informe del caso y se contacta al tribunal de familia o a la oficina de protección.", "s": [["der_parvprot"]]},
+  {"et": 3, "t": "Deudas y documentos", "r": "Durante el año escolar no se puede cancelar la matrícula, suspender ni expulsar a un estudiante por deudas de sus padres. El no pago tampoco puede usarse para sancionarlo ni para retener su documentación académica, aunque el cobro siga su curso.", "s": [["lge", "art. 11"]]},
+  {"et": 4, "t": "Medicamentos no son requisito", "r": "La LGE prohíbe condicionar la incorporación, asistencia o permanencia de un estudiante a que consuma medicamentos para trastornos de conducta, como el déficit atencional. Si alguien dice «sin la pastilla no entra», esa exigencia va contra la ley.", "s": [["lge", "art. 11"]]}
+ ],
+ "preguntas": [
+  {"n": 1, "et": 1, "q": "Según la Defensoría de la Niñez, si un estudiante sufre una vulneración de sus derechos en salud, por ejemplo con su prestador, ¿ante quién se reclama?", "o": ["La Superintendencia de Educación", "La Superintendencia de Salud", "El Consejo Escolar", "La Agencia de Calidad"], "c": 1, "e": "La Defensoría indica que los derechos en salud se reclaman ante la Superintendencia de Salud.", "s": [["der_defvuln"]]},
+  {"n": 1, "et": 2, "q": "Una apoderada cuenta que se está divorciando y teme que el colegio le pida retirar a su hijo. Según la LGE:", "o": ["El colegio puede pedir el retiro si cambia el apoderado", "Debe matricularlo de nuevo a nombre del otro padre", "Depende de lo que diga el reglamento interno", "El cambio de estado civil de los padres no puede ser motivo para que el estudiante deje el establecimiento"], "c": 3, "e": "La LGE lo prohíbe expresamente en los establecimientos reconocidos oficialmente.", "s": [["lge", "art. 11"]]},
+  {"n": 1, "et": 3, "q": "Una técnica de párvulos nota señales de una posible vulneración en un niño de nivel medio. Según las orientaciones de Educación Parvularia, ¿en qué plazo informa a la directora?", "o": ["En hasta 24 horas desde que observó el hecho", "Al final del semestre", "Solo cuando tenga pruebas", "En 5 días hábiles"], "c": 0, "e": "El aviso a la dirección se hace en un plazo de hasta 24 horas desde que se observa el hecho.", "s": [["der_parvprot"]]},
+  {"n": 2, "et": 3, "q": "Un apoderado con mensualidades atrasadas pide el certificado de notas de su hija para cambiarla de colegio. ¿Qué corresponde?", "o": ["Retener el certificado hasta que pague", "Entregarlo solo si firma un pagaré", "Entregarlo: el no pago no puede usarse para retener la documentación académica", "Entregar una copia sin timbre"], "c": 2, "e": "La LGE prohíbe retener documentos académicos por deudas, sin perjuicio del cobro.", "s": [["lge", "art. 11"]]},
+  {"n": 2, "et": 4, "q": "Un profesor dice que un estudiante con déficit atencional «no entra a clases si no se tomó su medicamento». ¿Qué dice la LGE?", "o": ["Es válido si el reglamento lo contempla", "Prohíbe condicionar la asistencia o permanencia al consumo de medicamentos para trastornos de conducta", "Es válido si hay receta médica", "Lo decide el profesor jefe"], "c": 1, "e": "La ley prohíbe esa condición para la incorporación, asistencia o permanencia.", "s": [["lge", "art. 11"]]}
+ ],
+ "casos": [
+  {
+   "n": 1, "et": 3,
+   "titulo": "Marcas en el brazo",
+   "intro": "Al ayudar a un niño de kínder a sacarse el polerón, una técnica de párvulos ve marcas moradas en su brazo. El niño se queja de dolor y dice que «se portó mal». La técnica te pide ayuda.",
+   "pasos": [
+    {"q": "¿Qué hacen primero?", "o": [
+     {"t": "Le preguntan en detalle quién le hizo las marcas y cómo.", "p": 0, "f": "No se interroga ni se presiona al niño para que aclare lo ocurrido."},
+     {"t": "Registran lo observado y sus palabras textuales, y esperan al final del día para avisar.", "p": 1, "f": "Registrar es correcto, pero el aviso a la dirección no se posterga."},
+     {"t": "Lo acogen con calma, sin interrogarlo ni pedirle que repita lo que dijo, y avisan de inmediato a la directora.", "p": 2, "f": "Acoger sin interrogar e informar de inmediato a la dirección."}
+    ]},
+    {"q": "El niño sigue con dolor. ¿Cómo se procede?", "o": [
+     {"t": "Se le traslada al centro asistencial más cercano y se informa a la familia en paralelo.", "p": 2, "f": "Con dolor o señales físicas, se traslada al centro asistencial."},
+     {"t": "Se llama a la familia para pedir autorización antes de trasladarlo.", "p": 1, "f": "Se avisa a la familia, pero no se necesita su autorización para trasladarlo."},
+     {"t": "Se espera a que lo retire su apoderado para que lo lleve al médico.", "p": 0, "f": "Esperar retrasa la atención y la familia podría estar involucrada."}
+    ]},
+    {"q": "Durante la jornada, ¿cómo se resguarda al niño?", "o": [
+     {"t": "Se le deja descansando solo en enfermería, para que no lo vean sus compañeros.", "p": 1, "f": "Evitar exponerlo está bien, pero siempre debe estar acompañado por un adulto."},
+     {"t": "Permanece siempre acompañado por un adulto responsable y la información se maneja de forma restringida.", "p": 2, "f": "Resguardo de su integridad e intimidad."},
+     {"t": "Se comenta el caso en el grupo de apoderados del nivel para alertar a las familias.", "p": 0, "f": "Difundir el caso lo estigmatiza y puede revictimizarlo."}
+    ]}
+   ],
+   "claves": ["Acoger sin interrogar.", "Avisar de inmediato a la dirección.", "Trasladar si hay dolor, informando a la familia.", "Siempre acompañado y con reserva."],
+   "s": [["der_parvprot"]]
+  },
+  {
+   "n": 1, "et": 4,
+   "titulo": "Sin informe por la deuda",
+   "intro": "En un colegio particular pagado, un apoderado de 6° básico te cuenta en portería que administración le negó el informe de notas de su hijo porque debe tres meses. Además, le avisaron que si no paga el niño no podrá entrar a clases desde el lunes.",
+   "pasos": [
+    {"q": "¿Qué le respondes sobre el informe de notas?", "o": [
+     {"t": "Que es normal y que primero debe pagar.", "p": 0, "f": "La LGE prohíbe retener documentación académica por deudas."},
+     {"t": "Que el no pago no puede usarse para retener la documentación académica, y que lo acompañarás a plantearlo a la dirección.", "p": 2, "f": "Orientas según la ley y canalizas a quien decide."},
+     {"t": "Que lo vea directamente con administración.", "p": 1, "f": "Es un tema de gestión, pero puedes orientar sobre la norma y canalizarlo a la dirección."}
+    ]},
+    {"q": "¿Y sobre la advertencia de que el niño no podrá entrar a clases?", "o": [
+     {"t": "Le dices que no se preocupe, sin informar a nadie.", "p": 1, "f": "Tranquilizarlo ayuda, pero la situación debe llegar a la dirección."},
+     {"t": "Que es válido, porque el contrato lo permite.", "p": 0, "f": "Un contrato no puede pasar por encima de la LGE."},
+     {"t": "Que durante el año escolar no se puede suspender ni cancelar la matrícula por deudas de los padres, y lo informas a la dirección.", "p": 2, "f": "Así lo dispone el artículo 11 de la LGE."}
+    ]},
+    {"q": "Si la dirección no corrige la situación, ¿qué canal tiene el apoderado?", "o": [
+     {"t": "La Superintendencia de Educación, que recibe denuncias por retención de documentos y medidas disciplinarias.", "p": 2, "f": "Es la institución competente en temas educacionales."},
+     {"t": "Carabineros, porque es un delito.", "p": 0, "f": "Es un reclamo educacional, no una denuncia penal."},
+     {"t": "La Defensoría de la Niñez, como primer paso.", "p": 1, "f": "La Defensoría orienta, pero recomienda acudir primero a la institución competente."}
+    ]}
+   ],
+   "claves": ["No se retienen documentos por deudas.", "No se suspende ni expulsa por deudas durante el año.", "Canalizar a la dirección.", "Reclamo ante la Superintendencia de Educación."],
+   "s": [["lge", "art. 11"], ["der_defeduc"]]
+  },
+  {
+   "n": 1, "et": 3,
+   "titulo": "Embarazada en 3° medio",
+   "intro": "Una estudiante de 3° medio te cuenta en voz baja que está embarazada. Le preocupa faltar por sus controles médicos y un profesor le dijo que «mejor se cambie a la nocturna».",
+   "pasos": [
+    {"q": "¿Cómo la recibes?", "o": [
+     {"t": "La escuchas en privado y le explicas que el embarazo no le impide seguir en el liceo y que el colegio debe darle facilidades.", "p": 2, "f": "Acoger e informar su derecho a permanecer."},
+     {"t": "Le dices que el profesor tiene razón, porque le será más cómodo.", "p": 0, "f": "El embarazo no puede ser un impedimento para permanecer."},
+     {"t": "La felicitas y le recomiendas hablar con su profesor jefe cuando pueda.", "p": 1, "f": "Es un buen gesto, pero conviene informar su derecho y canalizar los apoyos."}
+    ]},
+    {"q": "¿Qué haces con la información sobre su embarazo?", "o": [
+     {"t": "No se lo cuentas a nadie, aunque necesite permisos para sus controles.", "p": 1, "f": "Resguardar es bueno, pero sin informar al equipo no se activan las facilidades."},
+     {"t": "La compartes solo con quienes deben gestionar sus apoyos según el protocolo, porque es un dato de salud.", "p": 2, "f": "Los datos de salud son sensibles y se manejan con reserva."},
+     {"t": "Lo comentas en la sala de profesores para que todos la cuiden.", "p": 0, "f": "Difundir un dato sensible expone a la estudiante."}
+    ]},
+    {"q": "¿Qué responde el colegio al comentario del profesor?", "o": [
+     {"t": "Que puede sugerirlo si el reglamento lo permite.", "p": 0, "f": "Ningún reglamento puede contradecir la LGE."},
+     {"t": "Que se verá cuando nazca el bebé.", "p": 1, "f": "Las facilidades se dan durante el embarazo y la maternidad, no después."},
+     {"t": "Que la estudiante tiene derecho a permanecer y a recibir facilidades académicas y administrativas, y se activa el protocolo de estudiantes embarazadas.", "p": 2, "f": "Así lo exige la LGE y la Circular 482."}
+    ]}
+   ],
+   "claves": ["El embarazo no impide permanecer.", "Facilidades académicas y administrativas.", "Su información de salud es sensible.", "Activar el protocolo correspondiente."],
+   "s": [["lge", "art. 11"], ["c482"], ["l21719", "art. 2 letra g"]]
+  },
+  {
+   "n": 2, "et": 4,
+   "titulo": "Lo que pasó en el baño",
+   "intro": "Un niño de 2° básico te cuenta que un estudiante de 1° medio lo encerró en el baño y lo tocó. Está asustado y te pide que no le cuentes a nadie.",
+   "pasos": [
+    {"q": "¿Cómo respondes?", "o": [
+     {"t": "Le prometes que será un secreto para que siga hablando.", "p": 0, "f": "No se promete secreto: tienes la obligación de informar y denunciar."},
+     {"t": "Lo escuchas y le dices que lo hablarás solo con su profesora jefe.", "p": 1, "f": "Bien no prometer secreto, pero se debe informar a la dirección para denunciar."},
+     {"t": "Lo escuchas con calma, le crees, no lo interrogas y le explicas que debes contárselo a adultos que lo van a proteger.", "p": 2, "f": "Acoger sin interrogar y explicar con honestidad lo que harás."}
+    ]},
+    {"q": "¿Qué sigue?", "o": [
+     {"t": "Registras sus palabras textuales e informas de inmediato a la dirección para hacer la denuncia dentro de 24 horas.", "p": 2, "f": "Inspectores y profesores deben denunciar dentro de 24 horas."},
+     {"t": "Llamas primero a la familia para que ella decida si se denuncia.", "p": 1, "f": "La familia debe ser informada, pero la denuncia es obligación de los funcionarios."},
+     {"t": "Reúnes al niño con el estudiante de 1° medio para aclarar qué pasó.", "p": 0, "f": "Nunca se hace un careo: revictimiza al niño."}
+    ]},
+    {"q": "Mientras se tramita, ¿qué medidas de resguardo corresponden?", "o": [
+     {"t": "Suspender al estudiante de 1° medio hasta fin de año.", "p": 1, "f": "Puede haber medidas de protección, pero la suspensión como protección tiene un máximo de 15 días hábiles."},
+     {"t": "Evitar el contacto entre ambos, que el niño esté acompañado y que la información se maneje con reserva.", "p": 2, "f": "Medidas de protección desde que se conocen los hechos, con resguardo de su identidad."},
+     {"t": "Avisar a todos los cursos para que estén alertas.", "p": 0, "f": "Difundir el caso expone al niño y lo revictimiza."}
+    ]}
+   ],
+   "claves": ["No prometer secreto ni interrogar.", "Registrar textual e informar de inmediato.", "Denuncia dentro de 24 horas.", "Sin careo y con medidas de resguardo."],
+   "s": [["cpp", "arts. 175 y 176"], ["viol_cart10", "pp. 23-24"], ["der_parvprot"], ["l21809", "art. 16 E letra j LGE"]]
+  }
+ ]
+}

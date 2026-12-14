@@ -1,0 +1,630 @@
+{
+  "fuentes": {
+    "asis_plan22": {
+      "n": "Plan de trabajo para la promoción de la asistencia y permanencia escolar (2022)",
+      "org": "Mineduc",
+      "u": "https://www.mineduc.cl/plan-de-trabajo-para-la-promocion-de-la-asistencia-y-permanencia-escolar/"
+    },
+    "asis_subeduc22": {
+      "n": "Mineduc presenta el Plan de Promoción de Asistencia y Permanencia a sostenedores (2022)",
+      "org": "Subsecretaría de Educación · Mineduc",
+      "u": "https://subeduc.mineduc.cl/mineduc-presenta-el-plan-de-promocion-de-asistencia-y-permanencia-a-sostenedores-publicos-y-particulares-subvencionados/"
+    },
+    "asis_equipos23": {
+      "n": "Mineduc inicia despliegue de Equipos de Revinculación (2023)",
+      "org": "Mineduc",
+      "u": "https://www.mineduc.cl/mineduc-inicia-despliegue-de-equipos-de-revinculacion-para-reintegrar-estudiantes-al-sistema-mas-de-1-400-profesionales-haran-puerta-a-puerta-por-todo-chile/"
+    },
+    "asis_cdc": {
+      "n": "Cada Día Cuenta: recursos para la retención escolar",
+      "org": "Mineduc · Cada Día Cuenta",
+      "u": "https://cadadiacuenta.mineduc.cl/"
+    },
+    "asis_ret20": {
+      "n": "Orientaciones pedagógicas para la promoción de la retención escolar (2020)",
+      "org": "Mineduc · Cada Día Cuenta",
+      "u": "https://cadadiacuenta.mineduc.cl/assets/pdf/Orientaciones%20para%20promover%20la%20retencion%20escolar.pdf"
+    },
+    "asis_idps_gestion": {
+      "n": "IDPS Asistencia Escolar: «Conociendo la situación de asistencia y ausentismo en nuestro establecimiento» (ficha para equipo de gestión)",
+      "org": "Mineduc · Currículum Nacional",
+      "u": "https://www.curriculumnacional.cl/614/articles-90159_galeria_00.pdf"
+    },
+    "asis_idps_consejo": {
+      "n": "IDPS Asistencia Escolar: «La asistencia es una prioridad pedagógica de la que todos somos responsables» (ficha para consejo de profesores)",
+      "org": "Mineduc · Currículum Nacional",
+      "u": "https://www.curriculumnacional.cl/614/articles-90159_galeria_01.pdf"
+    },
+    "asis_ede": {
+      "n": "Preguntas frecuentes del Libro de Clases Digital (Estándar de Datos para la Educación)",
+      "org": "Mineduc",
+      "u": "https://www.ede.mineduc.cl/faq"
+    }
+  },
+  "fichas": [
+    {
+      "t": "Ausentismo crónico",
+      "r": "Es faltar el 10% o más de los días del año escolar. Toda ausencia cuenta, sea justificada o no.",
+      "s": [
+        [
+          "asis_idps_gestion",
+          "pp. 2-4"
+        ]
+      ]
+    },
+    {
+      "t": "La inasistencia avisa",
+      "r": "La inasistencia es el principal predictor del retiro escolar. La deserción es el final de un proceso gradual de desvinculación, por eso conviene actuar temprano.",
+      "s": [
+        [
+          "asis_ret20",
+          "p. 19"
+        ],
+        [
+          "asis_cdc"
+        ]
+      ]
+    },
+    {
+      "t": "Barreras para asistir",
+      "r": "Hay factores familiares (cuidar hermanos, trabajar), escolares (normas rígidas, suspensiones, clima de convivencia) y del estudiante (salud física o mental, sobreedad, bajo desempeño).",
+      "s": [
+        [
+          "asis_ret20",
+          "pp. 15-17"
+        ]
+      ]
+    },
+    {
+      "t": "Señales de alerta",
+      "r": "Además de las faltas, conviene mirar atrasos, anotaciones, sanciones, retiros anticipados, notas bajas y dificultades en el cambio de ciclo.",
+      "s": [
+        [
+          "asis_ret20",
+          "pp. 16 y 32"
+        ]
+      ]
+    },
+    {
+      "t": "Registro de asistencia",
+      "r": "El libro de clases, físico o digital, debe tener el registro de control de asistencia. El libro digital deja constancia de cada ingreso, modificación o eliminación de datos.",
+      "s": [
+        [
+          "asis_ede"
+        ]
+      ]
+    },
+    {
+      "t": "Analizar los datos",
+      "r": "Calcula la asistencia acumulada de cada estudiante (registro interno o SIGE), sepárala por curso y ciclo, y repite el análisis cada mes. La nómina de ausentismo crónico es confidencial.",
+      "s": [
+        [
+          "asis_idps_gestion",
+          "pp. 4-6"
+        ]
+      ]
+    },
+    {
+      "t": "Hablar con las familias",
+      "r": "Muestra a los apoderados por qué importa asistir, sin presentarlo como una norma arbitraria. Pregunta qué dificulta la asistencia: puede haber razones válidas.",
+      "s": [
+        [
+          "asis_idps_consejo"
+        ],
+        [
+          "asis_ret20",
+          "p. 46"
+        ]
+      ]
+    },
+    {
+      "t": "Acompañar y revincular",
+      "r": "Mineduc propone tutorías con apoyo afectivo y académico, seguimiento de casos con apoyo psicosocial, comunicación frecuente con las familias y apoyo con vestuario o materiales.",
+      "s": [
+        [
+          "asis_ret20",
+          "p. 46"
+        ]
+      ]
+    },
+    {
+      "t": "Plan de asistencia y permanencia",
+      "r": "En 2022 Mineduc lanzó un plan para promover la asistencia y revincular estudiantes: reportes a sostenedores, mesas provinciales, tutorías y campañas para familias.",
+      "s": [
+        [
+          "asis_plan22"
+        ],
+        [
+          "asis_subeduc22"
+        ]
+      ]
+    },
+    {
+      "t": "Equipos de revinculación",
+      "r": "Desde 2023, Equipos Territoriales de Revinculación y Asistencia visitan hogares de estudiantes desmatriculados o con inasistencia grave, junto a municipios, SLEP y redes. Usan los registros de cada establecimiento.",
+      "s": [
+        [
+          "asis_equipos23"
+        ]
+      ]
+    }
+  ],
+  "preguntas": [
+    {
+      "n": 1,
+      "q": "¿Qué es el ausentismo crónico?",
+      "o": [
+        "Faltar tres días seguidos",
+        "Tener solo faltas injustificadas",
+        "Faltar el 10% o más de los días del año",
+        "Asistir menos de la mitad del año"
+      ],
+      "c": 2,
+      "e": "Es faltar el 10% o más de los días, con o sin justificación.",
+      "s": [
+        [
+          "asis_idps_gestion",
+          "p. 2"
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "q": "Para medir ausentismo crónico, ¿cuentan las ausencias con certificado médico?",
+      "o": [
+        "No, nunca",
+        "Sí, toda ausencia cuenta",
+        "Solo si son más de tres días",
+        "Solo en enseñanza media"
+      ],
+      "c": 1,
+      "e": "Toda ausencia cuenta como inasistencia, justificada o no.",
+      "s": [
+        [
+          "asis_idps_gestion",
+          "p. 4"
+        ]
+      ]
+    },
+    {
+      "n": 1,
+      "q": "Según Mineduc, ¿cuál es el principal predictor del retiro escolar?",
+      "o": [
+        "El uniforme",
+        "La edad del apoderado",
+        "El tamaño del curso",
+        "La inasistencia"
+      ],
+      "c": 3,
+      "e": "Las orientaciones de retención señalan la inasistencia como principal predictor.",
+      "s": [
+        [
+          "asis_ret20",
+          "p. 19"
+        ]
+      ]
+    },
+    {
+      "n": 1,
+      "q": "¿Cuál es un ejemplo de barrera familiar para asistir?",
+      "o": [
+        "Cuidar a hermanos menores o trabajar",
+        "Normas rígidas del establecimiento",
+        "Bajo desempeño académico",
+        "Suspensiones reiteradas"
+      ],
+      "c": 0,
+      "e": "Las responsabilidades tempranas de adulto son un factor familiar.",
+      "s": [
+        [
+          "asis_ret20",
+          "p. 15"
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "q": "¿Qué hacen los Equipos Territoriales de Revinculación y Asistencia?",
+      "o": [
+        "Sancionan a las familias",
+        "Visitan hogares de estudiantes desmatriculados o con inasistencia grave",
+        "Toman la asistencia en las salas",
+        "Reemplazan a docentes ausentes"
+      ],
+      "c": 1,
+      "e": "Salen a terreno y se coordinan con municipios, SLEP, servicios y organizaciones.",
+      "s": [
+        [
+          "asis_equipos23"
+        ]
+      ]
+    },
+    {
+      "n": 1,
+      "q": "¿Cada cuánto sugiere la ficha IDPS repetir el análisis de asistencia?",
+      "o": [
+        "Una vez al año",
+        "Cada cinco años",
+        "Cada mes",
+        "Solo cuando hay fiscalización"
+      ],
+      "c": 2,
+      "e": "Repetirlo mensualmente permite ver variaciones y ajustar estrategias.",
+      "s": [
+        [
+          "asis_idps_gestion",
+          "p. 5"
+        ]
+      ]
+    },
+    {
+      "n": 1,
+      "q": "Además de las faltas, ¿qué conviene monitorear como señal de alerta?",
+      "o": [
+        "Retiros anticipados reiterados",
+        "Una mochila nueva",
+        "Cambios de puesto en la sala",
+        "La preferencia por educación física"
+      ],
+      "c": 0,
+      "e": "Atrasos, anotaciones, sanciones y retiros anticipados son señales que se monitorean.",
+      "s": [
+        [
+          "asis_ret20",
+          "p. 32"
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "q": "Un apoderado cuenta que su hija falta porque cuida a su hermano menor. Como inspector/a, ¿qué haces?",
+      "o": [
+        "Sancionas a la estudiante",
+        "Le dices que es un problema familiar",
+        "Le adviertes que perderá la matrícula",
+        "Registras la barrera, la conversas con respeto y la derivas al equipo de apoyo o dirección"
+      ],
+      "c": 3,
+      "e": "Detectar barreras y derivarlas permite diseñar un acompañamiento; las medidas rígidas aumentan el riesgo de abandono.",
+      "s": [
+        [
+          "asis_ret20",
+          "pp. 15-16 y 46"
+        ]
+      ]
+    },
+    {
+      "n": 1,
+      "q": "En el libro de clases digital, ¿quedan registrados los cambios a los datos?",
+      "o": [
+        "No",
+        "Solo los cambios de notas",
+        "Sí: ingresos, modificaciones y eliminaciones",
+        "Solo si el director lo pide"
+      ],
+      "c": 2,
+      "e": "El software debe registrar todas las acciones sobre los datos.",
+      "s": [
+        [
+          "asis_ede"
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "q": "Según Mineduc, ¿qué parte de la matrícula tuvo inasistencia grave en 2022?",
+      "o": [
+        "38%",
+        "5%",
+        "15%",
+        "70%"
+      ],
+      "c": 0,
+      "e": "Fueron 1,2 millones de estudiantes, el 38% de la matrícula.",
+      "s": [
+        [
+          "asis_equipos23"
+        ]
+      ]
+    }
+  ],
+  "casos": [
+    {
+      "n": 1,
+      "titulo": "Los lunes vacíos",
+      "intro": "Revisando el registro notas que un estudiante de 4° básico faltó seis lunes en dos meses. Nadie lo ha comentado.",
+      "pasos": [
+        {
+          "q": "¿Qué haces primero?",
+          "o": [
+            {
+              "t": "Revisas su asistencia acumulada y el patrón de días, y lo compartes con el profesor jefe.",
+              "p": 2,
+              "f": "Analizar el registro y compartirlo con el profesor jefe permite actuar temprano."
+            },
+            {
+              "t": "Lo anotas en tu cuaderno, sin informar a nadie.",
+              "p": 1,
+              "f": "Detectaste la señal, pero sin compartirla nadie puede actuar."
+            },
+            {
+              "t": "Esperas a que termine el semestre para ver si mejora.",
+              "p": 0,
+              "f": "La desvinculación es gradual: esperar agrava el problema."
+            }
+          ]
+        },
+        {
+          "q": "¿Cómo contactas a la familia?",
+          "o": [
+            {
+              "t": "Llamas o citas al apoderado con respeto, explicas por qué importa asistir y preguntas qué dificulta venir.",
+              "p": 2,
+              "f": "Mostrar el sentido de la asistencia y buscar causas abre la colaboración."
+            },
+            {
+              "t": "Le avisas que el niño falta, sin preguntar por las causas.",
+              "p": 1,
+              "f": "Informar está bien, pero sin conocer la causa no se puede ayudar."
+            },
+            {
+              "t": "Le envías una nota advirtiendo que repetirá de curso.",
+              "p": 0,
+              "f": "Presentar la asistencia como amenaza o norma arbitraria no ayuda."
+            }
+          ]
+        },
+        {
+          "q": "La madre cuenta que los lunes trabaja de madrugada y no hay quien lo traiga. ¿Qué haces?",
+          "o": [
+            {
+              "t": "Registras la barrera, la derivas al equipo de apoyo o dirección para buscar alternativas y haces seguimiento mensual.",
+              "p": 2,
+              "f": "La barrera se aborda en equipo y el seguimiento muestra si el plan funciona."
+            },
+            {
+              "t": "Le sugieres que pida ayuda a un vecino, sin informar al equipo.",
+              "p": 1,
+              "f": "Buena intención, pero el caso necesita registro y apoyo del equipo."
+            },
+            {
+              "t": "Le dices que es su responsabilidad y cierras el tema.",
+              "p": 0,
+              "f": "Ignorar la barrera mantiene la inasistencia."
+            }
+          ]
+        }
+      ],
+      "claves": [
+        "Mirar el registro y detectar patrones temprano.",
+        "Compartir la alerta con el profesor jefe y el equipo.",
+        "Hablar con la familia buscando causas, sin amenazas.",
+        "Derivar las barreras y hacer seguimiento mensual."
+      ],
+      "s": [
+        [
+          "asis_idps_gestion"
+        ],
+        [
+          "asis_idps_consejo"
+        ],
+        [
+          "asis_ret20",
+          "pp. 15-19 y 46"
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "titulo": "Tres semanas sin venir",
+      "intro": "Una estudiante de 1° medio lleva tres semanas sin asistir. El teléfono registrado no contesta y sus compañeros dicen que «está trabajando».",
+      "pasos": [
+        {
+          "q": "¿Qué haces?",
+          "o": [
+            {
+              "t": "Informas a la dirección y al equipo, intentas todos los contactos registrados y dejas constancia de cada intento.",
+              "p": 2,
+              "f": "Los registros del establecimiento son la base para ubicar y apoyar a estudiantes con inasistencia grave."
+            },
+            {
+              "t": "Sigues marcándola ausente sin avisar a nadie.",
+              "p": 1,
+              "f": "El registro es correcto, pero la alerta debe llegar al equipo."
+            },
+            {
+              "t": "La sacas de la lista del curso.",
+              "p": 0,
+              "f": "Retirar a una estudiante no es atribución del inspector/a."
+            }
+          ]
+        },
+        {
+          "q": "Nadie responde. ¿Cuál es el siguiente paso?",
+          "o": [
+            {
+              "t": "La dirección coordina con el equipo psicosocial y, si corresponde, con el Equipo Territorial de Revinculación o la red comunal para una visita.",
+              "p": 2,
+              "f": "Estos equipos visitan hogares de estudiantes con inasistencia grave, en coordinación con el establecimiento."
+            },
+            {
+              "t": "Envías una carta y esperas.",
+              "p": 1,
+              "f": "Ayuda, pero ante tres semanas de ausencia hay que coordinar acciones más activas."
+            },
+            {
+              "t": "Preguntas por ella en el grupo de WhatsApp de apoderados.",
+              "p": 0,
+              "f": "La información de ausentismo es confidencial; exponerla daña el vínculo."
+            }
+          ]
+        },
+        {
+          "q": "La estudiante vuelve un mes después. ¿Cómo la recibes?",
+          "o": [
+            {
+              "t": "La acoges sin exponerla y se activa un acompañamiento: tutoría, apoyo psicosocial y seguimiento de su asistencia.",
+              "p": 2,
+              "f": "Tutorías, apoyo biopsicosocial y seguimiento son estrategias de retención."
+            },
+            {
+              "t": "La reintegras a clases sin plan de seguimiento.",
+              "p": 1,
+              "f": "Volver es un logro, pero sin acompañamiento el riesgo de abandono sigue."
+            },
+            {
+              "t": "La dejas toda la mañana en inspectoría hasta que traiga un justificativo.",
+              "p": 0,
+              "f": "Las normas rígidas aumentan la probabilidad de abandono."
+            }
+          ]
+        }
+      ],
+      "claves": [
+        "Informar a dirección y registrar cada intento de contacto.",
+        "Coordinar con el equipo psicosocial y los equipos de revinculación.",
+        "Cuidar la confidencialidad.",
+        "Recibir con acogida y un plan de acompañamiento."
+      ],
+      "s": [
+        [
+          "asis_equipos23"
+        ],
+        [
+          "asis_ret20",
+          "pp. 15-16 y 46"
+        ],
+        [
+          "asis_idps_gestion",
+          "p. 6"
+        ]
+      ]
+    }
+  ],
+  "vf": [
+    {
+      "a": "Ausentismo crónico es faltar el 10% o más de los días del año.",
+      "v": true,
+      "e": "Así lo define la ficha IDPS de asistencia.",
+      "s": [
+        [
+          "asis_idps_gestion",
+          "p. 2"
+        ]
+      ]
+    },
+    {
+      "a": "Las ausencias con certificado médico no cuentan como inasistencia.",
+      "v": false,
+      "e": "Toda ausencia cuenta, justificada o no.",
+      "s": [
+        [
+          "asis_idps_gestion",
+          "p. 4"
+        ]
+      ]
+    },
+    {
+      "a": "La deserción escolar suele ser el final de un proceso gradual de desvinculación.",
+      "v": true,
+      "e": "Por eso importa detectar las señales temprano.",
+      "s": [
+        [
+          "asis_cdc"
+        ]
+      ]
+    },
+    {
+      "a": "Las suspensiones y las normas rígidas pueden aumentar la probabilidad de abandono escolar.",
+      "v": true,
+      "e": "Son factores de riesgo del establecimiento.",
+      "s": [
+        [
+          "asis_ret20",
+          "pp. 15-16"
+        ]
+      ]
+    },
+    {
+      "a": "Los Equipos Territoriales de Revinculación solo trabajan con colegios particulares pagados.",
+      "v": false,
+      "e": "Trabajan con establecimientos municipales, SLEP, particulares subvencionados y de administración delegada.",
+      "s": [
+        [
+          "asis_equipos23"
+        ]
+      ]
+    },
+    {
+      "a": "La nómina de estudiantes con ausentismo crónico se publica en el diario mural para motivar al curso.",
+      "v": false,
+      "e": "Es una nómina confidencial para los profesores jefes.",
+      "s": [
+        [
+          "asis_idps_gestion",
+          "p. 6"
+        ]
+      ]
+    },
+    {
+      "a": "Se recomienda repetir cada mes el análisis de asistencia.",
+      "v": true,
+      "e": "Así se ven las variaciones y se ajustan las estrategias.",
+      "s": [
+        [
+          "asis_idps_gestion",
+          "p. 5"
+        ]
+      ]
+    },
+    {
+      "a": "Con los apoderados conviene presentar la asistencia como una norma que se cumple sin más explicación.",
+      "v": false,
+      "e": "La ficha IDPS pide mostrar su relevancia y no presentarla como norma arbitraria.",
+      "s": [
+        [
+          "asis_idps_consejo"
+        ]
+      ]
+    }
+  ],
+  "orden": [
+    {
+      "t": "Ordena el seguimiento de un estudiante con inasistencia reiterada.",
+      "pasos": [
+        "Detectar la inasistencia en el registro y calcular su asistencia acumulada",
+        "Informar al profesor jefe y al equipo",
+        "Contactar al apoderado para conocer las causas",
+        "Derivar las barreras detectadas al equipo de apoyo o dirección",
+        "Hacer seguimiento mensual y ajustar el plan"
+      ],
+      "e": "Primero se detecta con datos, luego se comparte, se buscan causas, se deriva y se monitorea.",
+      "s": [
+        [
+          "asis_idps_gestion"
+        ],
+        [
+          "asis_ret20",
+          "pp. 32 y 46"
+        ]
+      ]
+    },
+    {
+      "t": "Ordena las etapas que propone Mineduc para promover la retención escolar.",
+      "pasos": [
+        "Organización y preparación",
+        "Análisis de la comunidad y definición de lineamientos",
+        "Diseño o actualización de iniciativas",
+        "Implementación y monitoreo",
+        "Evaluación"
+      ],
+      "e": "Se arma el equipo, se analiza, se diseña, se ejecuta con monitoreo y al cierre se evalúa.",
+      "s": [
+        [
+          "asis_ret20",
+          "pp. 24-25"
+        ]
+      ]
+    }
+  ]
+}

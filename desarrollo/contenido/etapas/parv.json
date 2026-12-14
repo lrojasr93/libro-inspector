@@ -1,0 +1,417 @@
+{
+ "fuentes": {},
+ "etapas": {
+  "f163": 1,
+  "f165": 1,
+  "f174": 1,
+  "f164": 2,
+  "f166": 2,
+  "f168": 2,
+  "f172": 2,
+  "f169": 3,
+  "f171": 3,
+  "f173": 3,
+  "f167": 4,
+  "f170": 4,
+  "p167": 1,
+  "p174": 1,
+  "p170": 2,
+  "p175": 2,
+  "p176": 2,
+  "p177": 2,
+  "p168": 3,
+  "p171": 3,
+  "p173": 3,
+  "p169": 4,
+  "p172": 4,
+  "c31": 3,
+  "c32": 4,
+  "r138": 1,
+  "r131": 2,
+  "r133": 2,
+  "r137": 2,
+  "r134": 3,
+  "r135": 3,
+  "r136": 3,
+  "r139": 3,
+  "r140": 3,
+  "r132": 4
+ },
+ "lecturas": [
+  {
+   "et": 1,
+   "t": "La educación parvularia: marco y sentido",
+   "p": [
+    "La educación parvularia atiende a niños y niñas desde su nacimiento hasta su ingreso a la educación básica. Su referente son las Bases Curriculares de 2018, que definen qué y para qué deben aprender los párvulos. Organizan tres niveles de dos años cada uno: Sala Cuna, Medio y Transición. Estos niveles son referencias flexibles: cada niño o niña avanza a su propio ritmo.",
+    "Las Bases reconocen a niños y niñas como sujetos de derecho: participan activamente en su educación y no son receptores pasivos. Proponen ocho principios pedagógicos: bienestar, unidad, singularidad, actividad, juego, relación, significado y potenciación. El juego es un concepto central en todas ellas. La familia es reconocida como la primera educadora de sus hijos e hijas.",
+    "La convivencia y la seguridad se regulan en el reglamento interno, que es requisito para obtener el Reconocimiento Oficial y la Autorización de Funcionamiento. La Circular 860 de la Superintendencia de Educación indica cómo deben ser estos reglamentos y sigue vigente en 2026. El reglamento debe ser de fácil acceso para las familias, que reciben una copia, y se deja constancia de esa recepción. También se publica en la web del establecimiento o queda disponible en el recinto.",
+    "Para el/la inspector/a que trabaja con párvulos, esto cambia la mirada. Los conflictos entre niños y niñas no se sancionan: se abordan con medidas pedagógicas o formativas. La supervisión es constante, porque los menores de 5 años deben estar vigilados todo el tiempo. Las rutinas de llegada, alimentación, higiene y retiro también son oportunidades de aprendizaje."
+   ],
+   "s": [
+    [
+     "parv_bcep"
+    ],
+    [
+     "parv_ori_ri"
+    ],
+    [
+     "parv_r324"
+    ],
+    [
+     "parv_chcc_seg"
+    ]
+   ],
+   "preguntas": [
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿cuántos años abarca cada nivel de las Bases Curriculares?",
+     "o": [
+      "Uno",
+      "Dos",
+      "Tres",
+      "Cuatro"
+     ],
+     "c": 1,
+     "e": "Las Bases organizan tres niveles que abarcan tramos de dos años cada uno.",
+     "s": [
+      [
+       "parv_bcep"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "¿Cómo reconocen las Bases Curriculares a niños y niñas?",
+     "o": [
+      "Como receptores pasivos de la enseñanza",
+      "Como futuros estudiantes sin derechos propios",
+      "Como sujetos de derecho que participan activamente en su educación",
+      "Como responsabilidad exclusiva del jardín"
+     ],
+     "c": 2,
+     "e": "Las Bases los reconocen como sujetos de derecho y sujetos activos de su educación.",
+     "s": [
+      [
+       "parv_bcep"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿a quién reconocen las Bases como primera educadora de niños y niñas?",
+     "o": [
+      "A la educadora de párvulos",
+      "A la Superintendencia",
+      "Al inspector",
+      "A la familia"
+     ],
+     "c": 3,
+     "e": "Las Bases reconocen a la familia como primera educadora de sus hijos e hijas.",
+     "s": [
+      [
+       "parv_bcep"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, el reglamento interno en educación parvularia es requisito para:",
+     "o": [
+      "Obtener el Reconocimiento Oficial y la Autorización de Funcionamiento",
+      "Recibir donaciones privadas",
+      "Contratar a la educadora",
+      "Postular al Simce"
+     ],
+     "c": 0,
+     "e": "Las orientaciones indican que es requisito para el Reconocimiento Oficial y la Autorización de Funcionamiento.",
+     "s": [
+      [
+       "parv_ori_ri"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Accidentes y retiros en el jardín: cómo actuar",
+   "p": [
+    "Todo reglamento interno de educación parvularia debe incluir un protocolo de accidentes. Según las orientaciones de la Subsecretaría de Educación Parvularia, ese protocolo indica, al menos, en qué casos se deriva a un centro asistencial y quién avisa a la familia. Además, el plan considera medidas preventivas, acciones ante el accidente, medidas posteriores y un responsable para cada acción.",
+    "Para avisar rápido, el establecimiento mantiene un registro actualizado con los datos de contacto de madres, padres o apoderados. Las mismas orientaciones recuerdan que los niños y niñas que asisten a establecimientos con Reconocimiento Oficial están protegidos por un seguro del Estado ante accidentes ocurridos con ocasión de sus estudios.",
+    "La prevención es diaria. Chile Crece Contigo recuerda que los menores de 5 años deben estar vigilados todo el tiempo, y que en los más pequeños son comunes las caídas, las quemaduras y los envenenamientos. Revisa los juguetes para detectar partes rotas o peligrosas, y guarda los juguetes de los mayores fuera del alcance de los más pequeños.",
+    "Los retiros también tienen un procedimiento. Si un niño o niña se va antes del término de la jornada, se registra el horario, el motivo y la persona adulta a cargo. Así el equipo sabe siempre quién está en el jardín y con quién se fue cada párvulo. Ante cualquier duda sobre quién retira, consulta antes a la educadora o a la dirección."
+   ],
+   "s": [
+    [
+     "parv_ori_ri"
+    ],
+    [
+     "parv_chcc_seg"
+    ],
+    [
+     "parv_chcc_les"
+    ]
+   ],
+   "preguntas": [
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, ¿qué debe indicar, como mínimo, el protocolo de accidentes?",
+     "o": [
+      "En qué casos se deriva a un centro asistencial y quién avisa a la familia",
+      "El castigo para el niño que causó el accidente",
+      "Solo el teléfono del jardín",
+      "Qué medicamento dar en cada caso"
+     ],
+     "c": 0,
+     "e": "Las orientaciones piden señalar al menos cuándo derivar a un centro asistencial y quién avisa a la familia.",
+     "s": [
+      [
+       "parv_ori_ri"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Para avisar rápido a la familia ante un accidente, ¿qué mantiene el establecimiento?",
+     "o": [
+      "Un grupo de WhatsApp con todos los apoderados",
+      "Un registro actualizado de los datos de contacto de madres, padres o apoderados",
+      "La dirección de cada familia en el diario mural",
+      "Nada, la familia llama al jardín"
+     ],
+     "c": 1,
+     "e": "Las orientaciones piden mantener actualizado el registro de contactos para emergencias.",
+     "s": [
+      [
+       "parv_ori_ri"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, ¿qué protección tienen los párvulos de establecimientos con Reconocimiento Oficial ante accidentes en sus estudios?",
+     "o": [
+      "Ninguna, el jardín no responde",
+      "Solo la que contrate cada familia",
+      "Un seguro del Estado",
+      "Un bono municipal"
+     ],
+     "c": 2,
+     "e": "Las orientaciones señalan que están protegidos por un seguro del Estado.",
+     "s": [
+      [
+       "parv_ori_ri"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Una niña se retira a media mañana. Según la lectura, ¿qué se registra?",
+     "o": [
+      "Solo su nombre",
+      "La ropa que llevaba",
+      "La opinión de la educadora sobre la familia",
+      "El horario, el motivo y la persona adulta a cargo"
+     ],
+     "c": 3,
+     "e": "En los retiros anticipados se registra horario, motivo y persona adulta a cargo.",
+     "s": [
+      [
+       "parv_ori_ri"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "et": 1,
+   "q": "¿A quiénes atiende la educación parvularia según las Bases Curriculares?",
+   "o": [
+    "Solo a niños y niñas de 4 a 6 años",
+    "A niños y niñas desde su nacimiento hasta su ingreso a la educación básica",
+    "A estudiantes de 1° a 4° básico",
+    "Solo a niños y niñas con necesidades educativas especiales"
+   ],
+   "c": 1,
+   "e": "Las Bases señalan que atiende desde el nacimiento hasta el ingreso a la educación básica.",
+   "s": [
+    [
+     "parv_bcep"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 1,
+   "q": "¿Qué definen principalmente las Bases Curriculares de la Educación Parvularia?",
+   "o": [
+    "Qué y para qué deben aprender los párvulos",
+    "El horario de cada jardín",
+    "El valor de la mensualidad",
+    "Las sanciones para las familias"
+   ],
+   "c": 0,
+   "e": "Las Bases son el referente que define qué y para qué deben aprender los párvulos.",
+   "s": [
+    [
+     "parv_bcep"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "¿Cuál de estos es uno de los ocho principios pedagógicos de las Bases Curriculares?",
+   "o": [
+    "Competencia",
+    "Rendimiento",
+    "Singularidad",
+    "Disciplina"
+   ],
+   "c": 2,
+   "e": "Los principios son bienestar, unidad, singularidad, actividad, juego, relación, significado y potenciación.",
+   "s": [
+    [
+     "parv_bcep"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Según las orientaciones para el reglamento interno en educación parvularia, ¿cómo se da a conocer el reglamento a las familias?",
+   "o": [
+    "Se lee una vez en la primera reunión y no se entrega",
+    "Solo se muestra si alguien lo pide por escrito",
+    "Se envía a la Superintendencia, no a las familias",
+    "Se entrega una copia y se deja constancia de su recepción"
+   ],
+   "c": 3,
+   "e": "Las orientaciones piden entregar copia a las familias, dejar constancia y publicarlo o tenerlo disponible.",
+   "s": [
+    [
+     "parv_ori_ri"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Según las orientaciones para el reglamento interno en educación parvularia, ¿qué se sugiere elaborar para la muda?",
+   "o": [
+    "Un protocolo específico para la muda de niños y niñas",
+    "Una lista de niños que se demoran",
+    "Un horario único para todo el jardín sin excepciones",
+    "Nada, la muda no se regula"
+   ],
+   "c": 0,
+   "e": "Las orientaciones sugieren un protocolo específico para la muda.",
+   "s": [
+    [
+     "parv_ori_ri"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Según Chile Crece Contigo, ¿qué conviene hacer periódicamente con los juguetes de los niños?",
+   "o": [
+    "Lavarlos con cloro una vez al año",
+    "Revisarlos para ver si tienen partes rotas o peligrosas",
+    "Cambiarlos por pantallas",
+    "Dejar que los niños decidan cuáles botar"
+   ],
+   "c": 1,
+   "e": "Chile Crece Contigo recomienda revisar los juguetes periódicamente para detectar partes rotas o peligrosas.",
+   "s": [
+    [
+     "parv_chcc_seg"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Según las orientaciones para el reglamento interno en educación parvularia, ¿qué medicamentos se sugiere administrar en el jardín, siempre con receta?",
+   "o": [
+    "Solo los de cada 6 u 8 horas; los de 12 horas o una vez al día deberían darse en el hogar",
+    "Todos los que la familia envíe, con o sin receta",
+    "Solo los que se dan una vez al día",
+    "Ninguno, nunca, aunque haya receta"
+   ],
+   "c": 0,
+   "e": "Las orientaciones sugieren dar en el jardín solo los de cada 6 u 8 horas y dejar al hogar los de 12 horas o diarios.",
+   "s": [
+    [
+     "parv_ori_ri"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Un niño del nivel medio juega en los juegos del patio con una bufanda larga. ¿Qué riesgo advierte Chile Crece Contigo?",
+   "o": [
+    "Que se ensucie",
+    "Ninguno, la bufanda lo protege del frío",
+    "Que se le olvide en el patio",
+    "Que pueda ahorcarse si la bufanda se engancha"
+   ],
+   "c": 3,
+   "e": "Chile Crece Contigo advierte que los niños pueden ahorcarse si la bufanda se engancha en alguna cosa.",
+   "s": [
+    [
+     "parv_chcc_seg"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Según las orientaciones para el reglamento interno en educación parvularia, ¿qué protocolo debe contener el reglamento para niños y niñas del espectro autista?",
+   "o": [
+    "Un protocolo de expulsión",
+    "Un protocolo de desregulación emocional y conductual",
+    "Un protocolo para reducir su jornada sin consultar",
+    "Ninguno distinto de los demás"
+   ],
+   "c": 1,
+   "e": "Las orientaciones incluyen un protocolo de desregulación emocional y conductual para niños y niñas del espectro autista.",
+   "s": [
+    [
+     "parv_ori_ri"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "¿Qué modificó en 2026 la Res. Ex. 651 de la Superintendencia de Educación en la Circular 860?",
+   "o": [
+    "Los niveles de las Bases Curriculares",
+    "El valor del seguro escolar",
+    "El procedimiento de baja por ausencia injustificada",
+    "El calendario de vacaciones de invierno"
+   ],
+   "c": 2,
+   "e": "La Res. Ex. 651 de 2026 modificó el procedimiento de baja por ausencia injustificada de la Circular 860.",
+   "s": [
+    [
+     "parv_r651"
+    ]
+   ]
+  }
+ ]
+}

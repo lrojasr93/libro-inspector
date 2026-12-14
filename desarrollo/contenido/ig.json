@@ -1,0 +1,332 @@
+{
+ "fuentes": {},
+ "fichas": [
+  {
+   "t": "Buen trato y conductos formales",
+   "r": "Desde la Ley 21.809, estudiantes y apoderados deben mantener siempre un buen trato con todo el personal y canalizar sus inquietudes por los conductos formales que fija el establecimiento. El/la inspector/a orienta al apoderado hacia ese conducto.",
+   "s": [
+    [
+     "l21809",
+     "art. 1, nuevo art. 16 A LGE"
+    ]
+   ]
+  },
+  {
+   "t": "Deber de reportar",
+   "r": "Funcionarios y adultos de la comunidad deben reportar al equipo directivo, o a quien defina el reglamento interno, toda información sobre hechos que puedan ser acoso, violencia o discriminación. Ver y callar no es una opción.",
+   "s": [
+    [
+     "l21809",
+     "art. 16 E letra f) LGE"
+    ]
+   ]
+  },
+  {
+   "t": "Revisión de mochilas",
+   "r": "La Ley 21.827 permite que el reglamento interno regule la revisión de mochilas y efectos personales. La hace personal autorizado y capacitado, sin contacto físico y nunca revisando la ropa puesta. Está prohibido pedir que el estudiante se desnude.",
+   "s": [
+    [
+     "l21827",
+     "art. 1, nuevo art. 16 J LGE"
+    ]
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "q": "Un apoderado molesto llega al patio exigiendo hablar con un profesor en plena clase. Según la Ley 21.809, ¿qué corresponde?",
+   "o": [
+    "Dejarlo pasar a la sala para evitar un problema mayor",
+    "Orientarlo a canalizar su inquietud por los conductos formales del establecimiento",
+    "Pedirle que se retire sin darle ninguna alternativa",
+    "Llamar de inmediato a Carabineros"
+   ],
+   "c": 1,
+   "e": "La ley exige a los apoderados buen trato y canalizar inquietudes por los conductos formales establecidos.",
+   "s": [
+    [
+     "l21809",
+     "art. 16 A LGE"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "q": "Durante una revisión de mochilas regulada por el reglamento interno, un estudiante se niega a mostrarla. ¿Qué indica la Ley 21.827?",
+   "o": [
+    "Revisarla por la fuerza, porque está autorizado",
+    "Dejarlo volver a la sala sin avisar a nadie",
+    "No forzarla, avisar de inmediato a la familia y mantenerlo supervisado fuera de la sala",
+    "Suspenderlo por tres días"
+   ],
+   "c": 2,
+   "e": "La revisión no puede forzarse: se notifica de inmediato a los padres y el estudiante queda supervisado en un espacio distinto a la sala.",
+   "s": [
+    [
+     "l21827",
+     "art. 16 J LGE"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "q": "Según la Ley 21.827, si en una revisión se encuentran objetos prohibidos, el establecimiento debe:",
+   "o": [
+    "Avisar de inmediato a los padres y a Carabineros o PDI",
+    "Guardar el objeto y devolverlo a fin de año",
+    "Solo anotarlo en el libro de clases",
+    "Esperar a la reunión de apoderados para informar"
+   ],
+   "c": 0,
+   "e": "La ley ordena notificar de inmediato a los padres y a Carabineros o la PDI.",
+   "s": [
+    [
+     "l21827",
+     "art. 16 J LGE"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "q": "La Ley 21.827 agregó al art. 10 de la LGE que la violencia contra docentes, asistentes o estudiantes:",
+   "o": [
+    "Solo se sanciona si ocurre dentro de la sala",
+    "Es una vulneración grave que habilita medidas inmediatas, proporcionales y fundadas para su contención",
+    "Debe resolverse siempre mediante mediación entre las partes",
+    "Solo puede ser abordada por la Superintendencia"
+   ],
+   "c": 1,
+   "e": "El nuevo inciso la califica como vulneración grave y permite medidas inmediatas, proporcionales y fundadas, según el reglamento interno.",
+   "s": [
+    [
+     "l21827",
+     "art. 1"
+    ],
+    [
+     "lge",
+     "art. 10 inciso final"
+    ]
+   ]
+  }
+ ],
+ "casos": [
+  {
+   "n": 2,
+   "titulo": "Pelea en el recreo largo",
+   "intro": "En el recreo, dos estudiantes de 8° básico se golpean cerca de la cancha. Un grupo graba con celulares. Uno de ellos sangra por la nariz. Tú eres el/la inspector/a de turno en ese sector.",
+   "pasos": [
+    {
+     "q": "¿Qué haces primero?",
+     "o": [
+      {
+       "t": "Separas a los estudiantes con apoyo de otro adulto, pides que el grupo se aleje y llevas al herido a primeros auxilios.",
+       "p": 2,
+       "f": "Correcto: la ley habilita medidas inmediatas y proporcionales para contener la violencia y lo primero es la seguridad."
+      },
+      {
+       "t": "Gritas desde lejos que se detengan y esperas que paren solos.",
+       "p": 1,
+       "f": "Intentas intervenir, pero sin contener de verdad la situación ni atender al herido."
+      },
+      {
+       "t": "Quitas los celulares a todos antes de ocuparte de la pelea.",
+       "p": 0,
+       "f": "Primero va la seguridad de las personas; los celulares pueden esperar."
+      }
+     ]
+    },
+    {
+     "q": "Ya separados y atendido el herido, ¿qué sigue?",
+     "o": [
+      {
+       "t": "Le cuentas al profesor jefe en el pasillo, sin dejar nada escrito.",
+       "p": 1,
+       "f": "Informar ayuda, pero debe llegar a quien corresponde y quedar registrado."
+      },
+      {
+       "t": "Reportas lo ocurrido al equipo directivo o a quien indique el reglamento interno.",
+       "p": 2,
+       "f": "Bien: la ley exige reportar hechos de violencia al equipo directivo o a quien defina el reglamento."
+      },
+      {
+       "t": "Conversas tú con ambos y das por cerrado el tema.",
+       "p": 0,
+       "f": "No basta tu gestión individual: los hechos de violencia deben reportarse."
+      }
+     ]
+    },
+    {
+     "q": "¿Cómo dejas constancia?",
+     "o": [
+      {
+       "t": "Escribes «se pelearon porque son conflictivos».",
+       "p": 0,
+       "f": "Es una opinión, no un hecho, y perjudica el debido proceso."
+      },
+      {
+       "t": "Anotas solo «pelea en el patio».",
+       "p": 1,
+       "f": "Faltan datos clave: hora, personas involucradas y lo observado."
+      },
+      {
+       "t": "Registras hora, lugar, personas y lo que viste y escuchaste, sin opinar.",
+       "p": 2,
+       "f": "Así el registro sirve al procedimiento con imparcialidad y debido proceso."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Primero contener y proteger, con medidas proporcionales",
+    "Reportar al equipo directivo o a quien defina el reglamento",
+    "Registrar hechos, no opiniones",
+    "El procedimiento sigue el reglamento interno"
+   ],
+   "s": [
+    [
+     "l21827",
+     "art. 1"
+    ],
+    [
+     "lge",
+     "art. 10"
+    ],
+    [
+     "l21809",
+     "art. 16 E LGE"
+    ]
+   ]
+  }
+ ],
+ "vf": [
+  {
+   "a": "Desde la Ley 21.809, los apoderados deben canalizar sus inquietudes por los conductos formales del establecimiento.",
+   "v": true,
+   "e": "El nuevo art. 16 A de la LGE lo establece junto con el deber de buen trato.",
+   "s": [
+    [
+     "l21809",
+     "art. 16 A LGE"
+    ]
+   ]
+  },
+  {
+   "a": "El deber de reportar hechos de acoso o violencia es solo de los profesores jefes.",
+   "v": false,
+   "e": "Recae en los funcionarios y en los adultos de la comunidad educativa.",
+   "s": [
+    [
+     "l21809",
+     "art. 16 E letra f) LGE"
+    ]
+   ]
+  },
+  {
+   "a": "En una revisión de mochilas se puede pedir al estudiante que se saque la ropa si hay sospecha fundada.",
+   "v": false,
+   "e": "La ley lo prohíbe estrictamente y no permite revisar la ropa puesta.",
+   "s": [
+    [
+     "l21827",
+     "art. 16 J LGE"
+    ]
+   ]
+  },
+  {
+   "a": "Una revisión excepcional en privado requiere al menos dos adultos, uno del equipo de convivencia, y un acta escrita y firmada.",
+   "v": true,
+   "e": "Además, se entrega copia del acta al estudiante y a su apoderado.",
+   "s": [
+    [
+     "l21827",
+     "art. 16 J LGE"
+    ]
+   ]
+  },
+  {
+   "a": "Las medidas de revisión de mochilas de la Ley 21.827 se aplican aunque el reglamento interno no las haya incorporado.",
+   "v": false,
+   "e": "Rigen una vez incorporadas al reglamento interno y comunicadas a la comunidad.",
+   "s": [
+    [
+     "l21827",
+     "art. transitorio"
+    ]
+   ]
+  },
+  {
+   "a": "Toda medida disciplinaria o reparatoria debe ir acompañada de medidas formativas.",
+   "v": true,
+   "e": "Así lo exige la Ley 21.809.",
+   "s": [
+    [
+     "l21809",
+     "art. 16 E LGE"
+    ]
+   ]
+  },
+  {
+   "a": "La investigación de una falta de un estudiante puede durar el tiempo que el colegio estime, sin límite.",
+   "v": false,
+   "e": "Las etapas y plazos deben estar en el reglamento, con un máximo de dos meses para estudiantes.",
+   "s": [
+    [
+     "l21809",
+     "art. 16 E letra g) LGE"
+    ]
+   ]
+  },
+  {
+   "a": "El reglamento interno debe actualizarse al menos cada cuatro años, con participación de todos los estamentos.",
+   "v": true,
+   "e": "Lo establece el nuevo art. 16 H de la LGE.",
+   "s": [
+    [
+     "l21809",
+     "art. 16 H LGE"
+    ]
+   ]
+  }
+ ],
+ "orden": [
+  {
+   "t": "Ordena los pasos ante una pelea entre estudiantes en el patio.",
+   "pasos": [
+    "Contener la situación y separar a los involucrados con apoyo de otro adulto",
+    "Atender al herido y alejar a los espectadores",
+    "Reportar al equipo directivo o a quien indique el reglamento interno",
+    "Registrar los hechos observados, sin opiniones",
+    "Apoyar el procedimiento del reglamento, que incluye medidas formativas"
+   ],
+   "e": "Primero la seguridad, luego el aviso a quien corresponde y el registro que sostiene un procedimiento justo.",
+   "s": [
+    [
+     "lge",
+     "art. 10"
+    ],
+    [
+     "l21809",
+     "art. 16 E LGE"
+    ]
+   ]
+  },
+  {
+   "t": "Ordena los pasos ante un estudiante que se niega a la revisión de su mochila.",
+   "pasos": [
+    "No forzar la revisión ni tener contacto físico",
+    "Avisar de inmediato a la familia",
+    "Mantener al estudiante supervisado en un espacio distinto a la sala",
+    "Si el apoderado llega y la negativa sigue, el apoderado retira las pertenencias",
+    "El establecimiento informa a la Oficina Local de la Niñez"
+   ],
+   "e": "Es la secuencia que fija la Ley 21.827 para resguardar la seguridad y los derechos del estudiante.",
+   "s": [
+    [
+     "l21827",
+     "art. 16 J LGE"
+    ]
+   ]
+  }
+ ]
+}

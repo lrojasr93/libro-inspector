@@ -1,0 +1,574 @@
+{
+ "fichas": [
+  {
+   "et": 1,
+   "t": "Violencia contra docentes",
+   "r": "Con la Ley 21.809, la violencia física o psicológica contra profesionales de la educación, incluida la cometida por medios tecnológicos, reviste especial gravedad cuando ocurre en el ejercicio de sus funciones. Si un docente es víctima de un delito, el director debe denunciarlo.",
+   "s": [
+    [
+     "l21809",
+     "art. 5 (Estatuto Docente)"
+    ],
+    [
+     "cpp",
+     "art. 175"
+    ]
+   ]
+  },
+  {
+   "et": 2,
+   "t": "Otras formas de ciberacoso",
+   "r": "Denigración: publicar información falsa, cruel o despectiva sobre alguien. Suplantación de identidad: enviar mensajes ofensivos haciéndose pasar por la víctima, incluso desde su cuenta. Outing: revelar secretos, información privada o imágenes íntimas de una persona.",
+   "s": [
+    [
+     "viol_ciber"
+    ]
+   ]
+  },
+  {
+   "et": 3,
+   "t": "El monitoreo de la violencia",
+   "r": "El equipo de convivencia puede revisar conflictos, hechos de violencia y alertas en reuniones semanales o quincenales, y hacer un seguimiento detallado de cada incidente para evaluar si las medidas funcionaron. Tus registros claros y oportunos son la base de ese monitoreo.",
+   "s": [
+    [
+     "viol_cart10",
+     "p. 15"
+    ]
+   ]
+  },
+  {
+   "et": 4,
+   "t": "Cuando un apoderado agrede",
+   "r": "La agresión de un apoderado o estudiante a un trabajador es violencia en el trabajo ejercida por terceros. Las medidas disciplinarias o reparatorias deben ir siempre acompañadas de medidas formativas, y el procedimiento escolar se coordina con el de la Ley Karin para evitar la sobreintervención.",
+   "s": [
+    [
+     "l21809",
+     "art. 16 B LGE"
+    ],
+    [
+     "l21643"
+    ]
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "et": 1,
+   "q": "Un grupo de estudiantes publica en TikTok insultos contra una profesora. Según la Ley 21.809, esta violencia:",
+   "o": [
+    "No cuenta, porque ocurrió fuera del colegio",
+    "Solo se aborda si la profesora presenta una demanda",
+    "Reviste especial gravedad, también cuando se comete por medios tecnológicos",
+    "Se resuelve con una mediación obligatoria"
+   ],
+   "c": 2,
+   "e": "La ley considera especialmente grave la violencia contra profesionales de la educación, incluida la tecnológica.",
+   "s": [
+    [
+     "l21809",
+     "art. 5 (Estatuto Docente)"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Alguien crea una cuenta con el nombre y la foto de una estudiante y desde ahí envía mensajes ofensivos a sus compañeros. ¿Cómo se llama esta forma de ciberacoso?",
+   "o": [
+    "Suplantación de identidad",
+    "Flaming",
+    "Doxing",
+    "Happy slapping"
+   ],
+   "c": 0,
+   "e": "La suplantación consiste en enviar mensajes ofensivos haciéndose pasar por la víctima.",
+   "s": [
+    [
+     "viol_ciber"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Aparecen rayados con insultos contra una estudiante en la puerta del baño. Según la Cartilla 10, es un ejemplo de:",
+   "o": [
+    "Un conflicto sin importancia",
+    "Violencia física",
+    "Daño a la infraestructura sin relación con la convivencia",
+    "Violencia indirecta"
+   ],
+   "c": 3,
+   "e": "La Cartilla 10 menciona los rayados en el baño o en murallas como ejemplo de violencia indirecta.",
+   "s": [
+    [
+     "viol_cart10",
+     "p. 9"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "En un colegio particular subvencionado, una asistente denuncia ante el sostenedor que un apoderado la amenaza a diario. Según la Ley Karin, ¿qué debe hacer el empleador?",
+   "o": [
+    "Esperar el resultado de la investigación antes de actuar",
+    "Adoptar de inmediato medidas de resguardo, como separar espacios o redistribuir la jornada",
+    "Pedirle a la asistente que lo resuelva conversando con el apoderado",
+    "Derivar el caso al centro de padres"
+   ],
+   "c": 1,
+   "e": "El empleador debe adoptar de manera inmediata las medidas de resguardo necesarias.",
+   "s": [
+    [
+     "l21643",
+     "art. 211-B bis Código del Trabajo"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Se aplicará una medida a un apoderado que insultó y empujó a un inspector. Según la Ley 21.809, ¿qué debe acompañar siempre a las medidas disciplinarias o reparatorias en estos casos?",
+   "o": [
+    "Una multa",
+    "La cancelación de matrícula de su pupilo",
+    "Una denuncia a Carabineros",
+    "Medidas formativas"
+   ],
+   "c": 3,
+   "e": "La ley exige que las medidas ante conductas de terceros contra trabajadores vayan siempre acompañadas de medidas formativas.",
+   "s": [
+    [
+     "l21809",
+     "art. 16 B LGE"
+    ]
+   ]
+  }
+ ],
+ "casos": [
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "La cuenta falsa",
+   "intro": "Una estudiante de 1° medio llega llorando a inspectoría. Alguien creó una cuenta con su nombre y su foto, y desde ahí envía mensajes ofensivos a sus compañeros, que ahora la culpan a ella.",
+   "pasos": [
+    {
+     "q": "¿Qué haces primero?",
+     "o": [
+      {
+       "t": "Le pides que responda desde su cuenta real aclarando que no es ella.",
+       "p": 1,
+       "f": "Aclarar puede ayudar después, pero primero se acoge y se evita reaccionar en caliente."
+      },
+      {
+       "t": "La llevas a un lugar tranquilo, la escuchas y validas lo que siente, sin culparla.",
+       "p": 2,
+       "f": "Acoger a la víctima es el primer paso."
+      },
+      {
+       "t": "Le dices que cierre todas sus redes y así se acaba el problema.",
+       "p": 0,
+       "f": "Cerrar sus redes no detiene la suplantación y carga a la víctima con la solución."
+      }
+     ]
+    },
+    {
+     "q": "¿Qué haces con lo que te contó?",
+     "o": [
+      {
+       "t": "Esperas a saber quién creó la cuenta antes de informar.",
+       "p": 0,
+       "f": "No hace falta identificar al autor para reportar; eso se aborda en el procedimiento."
+      },
+      {
+       "t": "Lo comentas con su profesor jefe en el pasillo.",
+       "p": 1,
+       "f": "El profesor jefe debe saberlo, pero el reporte formal va a quien indique el reglamento, con reserva."
+      },
+      {
+       "t": "Lo reportas al equipo directivo o a quien indique el reglamento, porque puede ser acoso escolar.",
+       "p": 2,
+       "f": "Con la Ley 21.809 tienes el deber de reportar."
+      }
+     ]
+    },
+    {
+     "q": "¿Cómo se informa a la familia?",
+     "o": [
+      {
+       "t": "Se conversa con sus apoderados, sin ocultar ni minimizar lo ocurrido.",
+       "p": 2,
+       "f": "La familia debe conocer los hechos con claridad."
+      },
+      {
+       "t": "Se envía un mensaje al grupo de apoderados del curso contando el caso.",
+       "p": 0,
+       "f": "Exponer el caso en un grupo masivo vulnera la confidencialidad."
+      },
+      {
+       "t": "Se le pide a la estudiante que ella se lo cuente a su familia.",
+       "p": 1,
+       "f": "Ella puede contarlo, pero el colegio debe informar directamente a su familia."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Acoger sin culpar a la víctima.",
+    "La suplantación es una forma de ciberacoso.",
+    "Reportar sin esperar a identificar al autor.",
+    "Informar a la familia sin minimizar."
+   ],
+   "s": [
+    [
+     "viol_ciber"
+    ],
+    [
+     "l21809",
+     "art. 16 B y 16 E letra f LGE"
+    ],
+    [
+     "viol_cart10",
+     "p. 20"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "Rayados en el baño",
+   "intro": "En la ronda de la mañana encuentras, en el baño que usa 7° básico, rayados con el nombre de una estudiante e insultos de connotación sexual. Todavía no llegan estudiantes.",
+   "pasos": [
+    {
+     "q": "¿Qué haces con los rayados?",
+     "o": [
+      {
+       "t": "Los borras de inmediato sin avisar a nadie.",
+       "p": 1,
+       "f": "Borrarlos protege, pero sin registro ni aviso no se aborda lo que hay detrás."
+      },
+      {
+       "t": "Los dejas para que el curso vea las consecuencias.",
+       "p": 0,
+       "f": "Mantenerlos prolonga el daño a la estudiante."
+      },
+      {
+       "t": "Registras lugar, hora y contenido, informas al equipo de convivencia y pides que se borren cuanto antes.",
+       "p": 2,
+       "f": "Registrar permite actuar y borrarlos pronto evita que sigan dañando."
+      }
+     ]
+    },
+    {
+     "q": "¿Cómo te acercas a la estudiante nombrada?",
+     "o": [
+      {
+       "t": "Coordinas con el profesor jefe o convivencia para conversar con ella en privado y con cuidado.",
+       "p": 2,
+       "f": "La Cartilla 10 sugiere conversar en privado y coordinar con el equipo."
+      },
+      {
+       "t": "La llamas frente a su curso para contarle lo que encontraste.",
+       "p": 0,
+       "f": "Exponerla frente al curso la revictimiza."
+      },
+      {
+       "t": "Esperas a que ella venga a contarte si le pasa algo.",
+       "p": 1,
+       "f": "Respetar su ritmo importa, pero dejar pasar los hechos es un error."
+      }
+     ]
+    },
+    {
+     "q": "¿Qué más puede hacer el equipo?",
+     "o": [
+      {
+       "t": "Sancionar a todo el curso hasta que aparezca el autor.",
+       "p": 0,
+       "f": "Una sanción colectiva sin procedimiento no es proporcional ni formativa."
+      },
+      {
+       "t": "Aumentar la vigilancia del baño, sin hablar con el curso.",
+       "p": 1,
+       "f": "Supervisar ayuda, pero no cambia la dinámica del grupo."
+      },
+      {
+       "t": "Trabajar con el curso como testigos, para romper la ley del silencio y abordar el contenido sexista.",
+       "p": 2,
+       "f": "Trabajar con los testigos es una forma efectiva de cortar el acoso."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Los rayados son violencia indirecta.",
+    "Registrar, informar y borrar pronto.",
+    "Acercarse en privado a la afectada.",
+    "Trabajar con los testigos."
+   ],
+   "s": [
+    [
+     "viol_cart10",
+     "pp. 9, 18-21"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "titulo": "Burlas a la profesora en redes",
+   "intro": "Un viernes en la noche, estudiantes de 3° medio suben un video editado que se burla de una profesora, con insultos y su nombre completo. El lunes la profesora llega afectada a inspectoría.",
+   "pasos": [
+    {
+     "q": "¿Qué haces?",
+     "o": [
+      {
+       "t": "Le recomiendas que lo converse con el profesor jefe del curso.",
+       "p": 1,
+       "f": "El profesor jefe puede ayudar, pero el hecho se reporta al equipo directivo."
+      },
+      {
+       "t": "La acoges y lo reportas de inmediato al equipo directivo: es violencia especialmente grave, aunque haya ocurrido fuera del colegio y por redes.",
+       "p": 2,
+       "f": "La ley incluye la violencia por medios tecnológicos contra docentes."
+      },
+      {
+       "t": "Le dices que no lo tome en serio, que son bromas de adolescentes.",
+       "p": 0,
+       "f": "Normalizar la violencia deja sin protección a la profesora."
+      }
+     ]
+    },
+    {
+     "q": "¿Cómo se aborda a los estudiantes que hicieron el video?",
+     "o": [
+      {
+       "t": "Se les pide que lo borren y se olvida el tema.",
+       "p": 1,
+       "f": "Bajar el video ayuda, pero el hecho requiere procedimiento y medidas formativas."
+      },
+      {
+       "t": "Se les expulsa de inmediato para dar una señal.",
+       "p": 0,
+       "f": "La expulsión es excepcional y exige un procedimiento previo."
+      },
+      {
+       "t": "Con un procedimiento según el reglamento, escuchándolos y aplicando medidas proporcionales y formativas.",
+       "p": 2,
+       "f": "Debido proceso y proporcionalidad, con foco formativo."
+      }
+     ]
+    },
+    {
+     "q": "Si el video incluyera amenazas que podrían ser delito, ¿qué corresponde?",
+     "o": [
+      {
+       "t": "Que la profesora decida sola si denuncia; el colegio no tiene rol.",
+       "p": 0,
+       "f": "Si un docente es víctima de un delito, el director debe denunciar."
+      },
+      {
+       "t": "Averiguar en inspectoría quién escribió las amenazas antes de avisar.",
+       "p": 0,
+       "f": "No investigas delitos: eso corresponde a la Fiscalía."
+      },
+      {
+       "t": "Que el director lo denuncie, como exige la ley, sin perjuicio de que la profesora también pueda hacerlo.",
+       "p": 2,
+       "f": "Es una obligación del director según el art. 175 del Código Procesal Penal."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "La violencia digital contra docentes es especialmente grave.",
+    "Reportar al equipo directivo.",
+    "Procedimiento justo y medidas formativas.",
+    "Si hay delito, el director denuncia."
+   ],
+   "s": [
+    [
+     "l21809",
+     "art. 5 (Estatuto Docente)"
+    ],
+    [
+     "cpp",
+     "art. 175"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "titulo": "Amenazas a la salida",
+   "intro": "En un colegio particular subvencionado, un apoderado de pre-kínder espera casi todos los días a una asistente de párvulos a la salida y la amenaza, porque cree que descuida a su hija. Ella te lo cuenta asustada.",
+   "pasos": [
+    {
+     "q": "¿Qué haces?",
+     "o": [
+      {
+       "t": "Le dices que es parte del trabajo y que no se lo tome personal.",
+       "p": 0,
+       "f": "Es violencia en el trabajo ejercida por terceros, no algo que deba soportar."
+      },
+      {
+       "t": "La acoges, le explicas que puede denunciarlo al empleador o a la Inspección del Trabajo e informas a la dirección.",
+       "p": 2,
+       "f": "La Ley Karin le da esos canales y el colegio debe saberlo."
+      },
+      {
+       "t": "Le aconsejas cambiar por su cuenta su hora de salida.",
+       "p": 1,
+       "f": "Puede ayudar, pero el resguardo es responsabilidad del empleador."
+      }
+     ]
+    },
+    {
+     "q": "La asistente presenta la denuncia. ¿Qué corresponde al empleador?",
+     "o": [
+      {
+       "t": "Adoptar de inmediato medidas de resguardo, como reorganizar espacios o jornada, y ofrecer atención psicológica temprana.",
+       "p": 2,
+       "f": "Las medidas de resguardo son inmediatas."
+      },
+      {
+       "t": "Esperar el fin de la investigación para actuar.",
+       "p": 0,
+       "f": "La ley exige medidas de resguardo desde la denuncia."
+      },
+      {
+       "t": "Cambiar a la niña de curso para alejar al apoderado.",
+       "p": 0,
+       "f": "Las medidas no deben afectar los derechos de la niña."
+      }
+     ]
+    },
+    {
+     "q": "El reglamento permite restringir el ingreso de apoderados que agreden. ¿Qué cuidado se debe tener?",
+     "o": [
+      {
+       "t": "Prohibir también que la niña asista hasta que su apoderado se disculpe.",
+       "p": 0,
+       "f": "La niña no puede pagar por la conducta del adulto."
+      },
+      {
+       "t": "Aplicarla de palabra, sin dejar registro.",
+       "p": 1,
+       "f": "Restringir puede corresponder, pero debe quedar fundado y registrado."
+      },
+      {
+       "t": "Garantizar el derecho a la educación de la niña y acompañar la medida con medidas formativas.",
+       "p": 2,
+       "f": "Así lo exigen las Leyes 21.827 y 21.809."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Es violencia en el trabajo ejercida por terceros.",
+    "Denuncia al empleador o a la Inspección del Trabajo.",
+    "Resguardo inmediato.",
+    "Proteger siempre el derecho a la educación del niño o niña."
+   ],
+   "s": [
+    [
+     "l21643",
+     "arts. 2 y 211-B bis Código del Trabajo"
+    ],
+    [
+     "l21809",
+     "art. 16 B LGE"
+    ],
+    [
+     "l21827"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "Siempre sola",
+   "intro": "En los recreos ves que una niña de 5° básico siempre está sola. Hoy la encuentras llorando: dice que sus compañeras no la dejan jugar y se ríen cuando se acerca.",
+   "pasos": [
+    {
+     "q": "¿Qué haces?",
+     "o": [
+      {
+       "t": "Les pides a las compañeras que la incluyan en el juego en ese momento.",
+       "p": 1,
+       "f": "Puede aliviar el momento, pero forzar la inclusión no aborda lo que pasa."
+      },
+      {
+       "t": "Le dices que busque otras amigas.",
+       "p": 0,
+       "f": "Desconoce lo que vive y deja la solución en ella."
+      },
+      {
+       "t": "Te acercas, la acompañas a un lugar tranquilo y la escuchas sin presionarla.",
+       "p": 2,
+       "f": "Primero se acoge con calma."
+      }
+     ]
+    },
+    {
+     "q": "Te cuenta que esto pasa hace semanas. ¿Qué haces con esa información?",
+     "o": [
+      {
+       "t": "Lo reportas al equipo de convivencia y al profesor jefe: la exclusión reiterada puede ser acoso.",
+       "p": 2,
+       "f": "La reiteración y el clima hostil son señales de acoso."
+      },
+      {
+       "t": "Se lo cuentas a su apoderada en la salida, sin informar al colegio.",
+       "p": 1,
+       "f": "La familia debe saber, pero el reporte va al equipo que indique el reglamento."
+      },
+      {
+       "t": "La reúnes con sus compañeras para que se pidan perdón.",
+       "p": 0,
+       "f": "Al inicio no se juntan las partes: se conversa por separado."
+      }
+     ]
+    },
+    {
+     "q": "¿Cómo se puede trabajar con el curso?",
+     "o": [
+      {
+       "t": "Con una charla general sobre amistad, sin seguimiento.",
+       "p": 1,
+       "f": "Ayuda a prevenir, pero sin seguimiento no cambia la dinámica."
+      },
+      {
+       "t": "Con acciones con el grupo de testigos, para que no se instale la ley del silencio y se anime a ayudar.",
+       "p": 2,
+       "f": "Trabajar con los testigos es clave para romper el acoso."
+      },
+      {
+       "t": "Contando al curso lo que le pasa a ella para generar empatía.",
+       "p": 0,
+       "f": "Exponer su situación la estigmatiza."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Acoger sin presionar.",
+    "La exclusión reiterada puede ser acoso.",
+    "Reportar al equipo de convivencia.",
+    "Trabajar con los testigos."
+   ],
+   "s": [
+    [
+     "viol_cart10",
+     "pp. 20-21"
+    ],
+    [
+     "l21809",
+     "art. 16 B y 16 E letra f LGE"
+    ]
+   ]
+  }
+ ]
+}

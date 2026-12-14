@@ -1,0 +1,22 @@
+{
+ "ig":   {"n":1,"nombre":"Inspectoría General y Gestión Escolar","f":["f1","f2","f3","f5","f8","f13","f14","f20","f46"],"p":["p1","p2","p3","p42","p43","p8","p45","p10","p46","p49"],"c":["c4","c5"]},
+ "conv": {"n":2,"nombre":"Convivencia Escolar y Mediación de Conflictos","f":["f9","f11","f12","f16","f18","f19","f21","f31","f32","f33","f34","f35","f36","f37","f40"],"p":["p7","p9","p13","p15","p16","p26","p27","p28","p29","p30","p31","p32","p44","p47"],"c":[]},
+ "tea":  {"n":3,"nombre":"Inclusión Educativa y Trastorno del Espectro Autista (TEA)","f":["f48","f49","f52","f59","f60","f61","f62","f63","f64","f65"],"p":["p50","p54","p55","p56","p58","p59","p60"],"c":["c11"]},
+ "tutor":{"n":4,"nombre":"Tutor Sombra y Acompañamiento Individual","f":["f75","f76","f77","f78"],"p":["p62","p68"],"c":["c12"]},
+ "crisis":{"n":5,"nombre":"Regulación Emocional y Manejo de Crisis Conductuales","f":["f50","f51","f53","f54","f55","f56","f57","f58"],"p":["p51","p52","p53","p57","p61"],"c":["c10"]},
+ "tdah": {"n":6,"nombre":"TDAH y Funciones Ejecutivas","f":[],"p":[],"c":[]},
+ "di":   {"n":7,"nombre":"Discapacidad Intelectual y Apoyos Educativos","f":["f71","f72","f73","f74"],"p":["p63","p64","p65","p70"],"c":[]},
+ "fis":  {"n":8,"nombre":"Discapacidad Física, Visual y Auditiva","f":["f66","f67","f68"],"p":["p67","p69"],"c":[]},
+ "der":  {"n":9,"nombre":"Protección de Derechos de Niños, Niñas y Adolescentes","f":["f15","f22","f24","f25","f26","f28","f29","f30"],"p":["p12","p17","p19","p20","p21","p22","p23","p25"],"c":["c2","c7"]},
+ "viol": {"n":10,"nombre":"Prevención de la Violencia y el Acoso Escolar","f":["f6","f17","f23"],"p":["p4","p14","p18"],"c":["c3"]},
+ "seg":  {"n":11,"nombre":"Seguridad Escolar y Prevención de Riesgos","f":["f10","f38","f39","f41","f42","f45","f47"],"p":["p11","p33","p34","p35","p36","p37","p40","p41"],"c":["c1","c6","c9"]},
+ "aux":  {"n":12,"nombre":"Primeros Auxilios en el Entorno Escolar","f":[],"p":[],"c":[]},
+ "sm":   {"n":13,"nombre":"Salud Mental y Bienestar Socioemocional","f":["f27"],"p":["p24","p48"],"c":["c8"]},
+ "parv": {"n":14,"nombre":"Educación Parvularia y Desarrollo Infantil","f":[],"p":[],"c":[]},
+ "asis": {"n":15,"nombre":"Asistencia Escolar y Revinculación Educativa","f":["f43","f44"],"p":["p38","p39"],"c":[]},
+ "adm":  {"n":16,"nombre":"Gestión Administrativa y Documentación Escolar","f":[],"p":[],"c":[]},
+ "com":  {"n":17,"nombre":"Comunicación Efectiva y Atención de Apoderados","f":[],"p":[],"c":[]},
+ "lid":  {"n":18,"nombre":"Liderazgo y Coordinación de Equipos de Inspectoría","f":["f7"],"p":["p6"],"c":[]},
+ "div":  {"n":19,"nombre":"Diversidad, Inclusión y No Discriminación","f":["f69","f70","f79"],"p":["p66"],"c":[]},
+ "etica":{"n":20,"nombre":"Ética Profesional y Límites del Rol del Inspector","f":["f4"],"p":["p5"],"c":[]}
+}

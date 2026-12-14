@@ -1,0 +1,134 @@
+{
+ "fichas": [
+  {"et": 1, "t": "Política Nacional de Convivencia", "r": "La Ley 21.809 encarga al Mineduc una Política Nacional de Convivencia Educativa con vigencia de ocho años, complementada por un Plan de Acción Nacional. La política de 2024 sigue vigente hasta mayo de 2030. El Plan de Gestión de cada colegio sigue sus lineamientos.", "s": [["l21809", "art. 16 C y 16 D LGE; art. tercero transitorio"]]},
+  {"et": 3, "t": "Elegir cómo abordar el conflicto", "r": "Antes de aplicar una medida, se conversa con las personas involucradas. Luego se clasifica el conflicto según su intensidad y alcance, y se elige la modalidad: negociación, mediación, conciliación, arbitraje o sanción. Si no es pertinente, se usan otras estrategias o se deriva a la red.", "s": [["conv_gcc", "puntos 2, 3 y 5"]]},
+  {"et": 4, "t": "Un lugar y un equipo para mediar", "r": "La gestión colaborativa de conflictos necesita un espacio exclusivo, como una sala de convivencia, que permita confidencialidad y trabajar sin interrupciones. Por eso no se media en el pasillo ni frente al curso. También requiere un equipo y reuniones de coordinación periódicas.", "s": [["conv_gcc", "puntos 6, 7 y 10"]]}
+ ],
+ "preguntas": [
+  {"n": 1, "et": 1, "q": "Según la Ley 21.809, ¿cuántos años de vigencia tiene la Política Nacional de Convivencia Educativa?", "o": ["Cuatro años", "Ocho años", "Diez años", "Es indefinida"], "c": 1, "e": "La ley fija una vigencia de ocho años, complementada con un Plan de Acción Nacional.", "s": [["l21809", "art. 16 C LGE"]]},
+  {"n": 1, "et": 3, "q": "Un profesor te pide aplicar de inmediato una medida a dos estudiantes que discutieron en clases. Según el Decálogo de Gestión Colaborativa de Conflictos, ¿qué conviene hacer antes?", "o": ["Citar a los apoderados para informar la sanción", "Aplicar la medida más leve del reglamento", "Dialogar con las personas involucradas", "Enviar el caso a la Superintendencia"], "c": 2, "e": "El decálogo indica que antes de abordar el conflicto o aplicar una medida es necesario dialogar con las personas involucradas.", "s": [["conv_gcc", "punto 2"]]},
+  {"n": 2, "et": 4, "q": "Con la entrada en vigencia de la Ley 21.809, ¿qué pasó con quienes eran encargados de convivencia escolar?", "o": ["Debieron postular de nuevo al cargo", "Quedaron como asesores sin funciones", "Fueron reemplazados por el Consejo Escolar", "Pasaron a ser coordinadores de convivencia, sin perder su empleo por ese cambio"], "c": 3, "e": "Una disposición transitoria establece que los encargados pasan a ser coordinadores de convivencia sin perder su empleo por la entrada en vigencia de la ley.", "s": [["l21809", "art. cuarto transitorio"]]}
+ ],
+ "casos": [
+  {
+   "n": 1, "et": 3,
+   "titulo": "El malentendido entre amigas",
+   "intro": "Dos estudiantes de 8° básico, amigas desde chicas, dejaron de hablarse por un mensaje que una creyó que hablaba mal de ella. Una de ellas llega a inspectoría y dice que quiere arreglarlo, pero no sabe cómo.",
+   "pasos": [
+    {"q": "¿Cómo la recibes?", "o": [
+     {"t": "Le dices que son cosas de amigas y que ya se les pasará.", "p": 0, "f": "Minimizar el conflicto impide abordarlo a tiempo."},
+     {"t": "La escuchas con calma, parafraseas lo que cuenta y le preguntas qué necesita.", "p": 2, "f": "La escucha activa ayuda a distinguir lo que pide de lo que de verdad le importa."},
+     {"t": "Llamas de inmediato a la otra estudiante para que conversen frente a ti.", "p": 1, "f": "Reunirlas puede servir después, pero primero se dialoga con cada una por separado."}
+    ]},
+    {"q": "La otra estudiante también quiere conversar. ¿Qué propones?", "o": [
+     {"t": "Que cada una escriba una carta de disculpas y la lea frente al curso.", "p": 0, "f": "Una reparación impuesta y pública no es voluntaria y las expone."},
+     {"t": "Que negocien solas cuando quieran, sin un adulto.", "p": 1, "f": "La negociación sin tercero es posible, pero ambas pidieron ayuda y un mediador facilita el diálogo."},
+     {"t": "Que el equipo de convivencia les ofrezca una mediación voluntaria en una sala tranquila y privada.", "p": 2, "f": "La mediación es voluntaria y necesita un espacio que resguarde la confidencialidad."}
+    ]},
+    {"q": "Llegan a un acuerdo. ¿Qué sigue?", "o": [
+     {"t": "Les pides que se den un abrazo para cerrar el tema.", "p": 0, "f": "La Cartilla 6 advierte no forzar gestos de reconciliación."},
+     {"t": "Se registra el acuerdo y se hace seguimiento para ver si se cumple y si ambas quedaron conformes.", "p": 2, "f": "Monitorear los acuerdos permite ajustarlos si hace falta."},
+     {"t": "Das el conflicto por cerrado y no vuelves a preguntar.", "p": 1, "f": "El acuerdo es un buen paso, pero sin seguimiento no sabes si se sostiene."}
+    ]}
+   ],
+   "claves": ["Escuchar con calma y sin minimizar.", "La mediación es voluntaria y en un espacio privado.", "No forzar la reconciliación.", "Registrar y monitorear el acuerdo."],
+   "s": [["conv_cart6"], ["conv_gcc", "puntos 7 y 9"], ["l21809", "art. 16 E letra k LGE"]]
+  },
+  {
+   "n": 2, "et": 4,
+   "titulo": "«Suspéndalo hoy mismo»",
+   "intro": "En 2° medio, un estudiante le responde de forma grosera a una profesora y sale de la sala dando un portazo. La profesora llega a inspectoría y exige que lo suspendan «hoy mismo, por una semana».",
+   "pasos": [
+    {"q": "¿Qué haces primero?", "o": [
+     {"t": "Le dices a la profesora que lo vea directamente con el director.", "p": 1, "f": "La decisión no es tuya, pero el estudiante fuera de la sala necesita atención y los hechos, registro."},
+     {"t": "Ubicas al estudiante, verificas que esté bien y registras lo que relata la profesora.", "p": 2, "f": "Primero se resguarda al estudiante que salió de la sala y se deja registro de los hechos."},
+     {"t": "Preparas la suspensión que pide la profesora para respaldarla.", "p": 0, "f": "Una suspensión exige un procedimiento previo y no se decide por presión."}
+    ]},
+    {"q": "Al conversar, el estudiante dice que la profesora lo humilló frente al curso. ¿Cómo sigues?", "o": [
+     {"t": "Le dices que eso no importa, porque él faltó el respeto primero.", "p": 0, "f": "Todas las versiones deben ser oídas: es parte del debido proceso."},
+     {"t": "Le pides que lo escriba y guardas la hoja en tu cajón.", "p": 1, "f": "Su relato debe quedar registrado, pero además hay que informarlo."},
+     {"t": "Registras su versión y la informas, junto con la de la profesora, al coordinador de convivencia.", "p": 2, "f": "La violencia de un adulto hacia un estudiante es especialmente grave y también se reporta."}
+    ]},
+    {"q": "La profesora insiste en una semana de suspensión. ¿Qué le explicas?", "o": [
+     {"t": "Que la suspensión no supera 5 días hábiles, requiere un procedimiento justo y la ley prefiere medidas formativas proporcionales.", "p": 2, "f": "Debido proceso, proporcionalidad y preferencia por lo formativo."},
+     {"t": "Que una semana es poco y deberían pedir la expulsión.", "p": 0, "f": "La expulsión es excepcional y requiere un procedimiento con informe de una comisión."},
+     {"t": "Que decide la dirección, sin dar más explicaciones.", "p": 1, "f": "Es cierto, pero conviene explicar los límites de la suspensión y el debido proceso."}
+    ]}
+   ],
+   "claves": ["Resguardar al estudiante y registrar.", "Escuchar todas las versiones.", "El maltrato de un adulto también se reporta.", "Suspensión máxima de 5 días hábiles, con debido proceso."],
+   "s": [["l21809", "art. 16 B y 16 E LGE"], ["c482"]]
+  },
+  {
+   "n": 2, "et": 4,
+   "titulo": "Mediación después del golpe",
+   "intro": "En el camarín, un estudiante de 1° medio golpea a un compañero, que debe ser llevado a urgencia con la nariz hinchada. Al día siguiente, el apoderado del agresor propone «una mediación para que se den la mano y no pase a mayores».",
+   "pasos": [
+    {"q": "¿Qué le respondes sobre la mediación?", "o": [
+     {"t": "Que lo consultarás con la familia del estudiante agredido.", "p": 1, "f": "Escuchar a esa familia importa, pero la mediación no procede ante hechos que pueden ser delito."},
+     {"t": "Que sí, porque la mediación siempre es mejor que una sanción.", "p": 0, "f": "La ley excluye la gestión colaborativa ante hechos constitutivos de delito."},
+     {"t": "Que la mediación no se aplica a hechos que pueden ser delito y que el caso sigue el procedimiento del reglamento.", "p": 2, "f": "Así lo establece la Ley 21.809 para la gestión colaborativa de conflictos."}
+    ]},
+    {"q": "¿Qué pasa con la posible denuncia?", "o": [
+     {"t": "Informas de inmediato a la dirección: directores, inspectores y profesores deben denunciar los delitos ocurridos en el establecimiento dentro de 24 horas.", "p": 2, "f": "Es una obligación legal de los funcionarios."},
+     {"t": "Primero entrevistas a todos los testigos para armar el caso.", "p": 1, "f": "Registrar lo que sabes ayuda, pero investigar delitos corresponde a la Fiscalía y el aviso no se retrasa."},
+     {"t": "Esperas que la familia del agredido decida si denuncia.", "p": 0, "f": "La obligación de denunciar de los funcionarios no depende de la familia."}
+    ]},
+    {"q": "Mientras dura el procedimiento, ¿cómo se protege al estudiante agredido?", "o": [
+     {"t": "No se hace nada hasta que termine la investigación.", "p": 0, "f": "Las medidas de protección se aplican desde que el colegio conoce los hechos."},
+     {"t": "Se le pide que se quede en casa hasta que todo se aclare.", "p": 0, "f": "La protección no puede cortar la trayectoria educativa de quien fue agredido."},
+     {"t": "Se adoptan medidas de protección, como separar de aula a los involucrados, desde que el colegio conoce los hechos.", "p": 2, "f": "La ley contempla la separación de aula como medida de protección."}
+    ]}
+   ],
+   "claves": ["La mediación no aplica a hechos que pueden ser delito.", "Los inspectores deben denunciar delitos en 24 horas.", "Investigar delitos corresponde a la Fiscalía.", "Medidas de protección desde que se conocen los hechos."],
+   "s": [["l21809", "art. 16 E letras j y k LGE"], ["cpp", "arts. 175 y 176"]]
+  },
+  {
+   "n": 1, "et": 3,
+   "titulo": "La mordida en kínder",
+   "intro": "En el patio de kínder, dos niños se disputan un juguete y uno muerde al otro en el brazo. Queda una marca roja, sin herida abierta. A la salida, la mamá del niño mordido exige que «suspendan al que muerde».",
+   "pasos": [
+    {"q": "En el momento, ¿qué haces?", "o": [
+     {"t": "Retas al niño que mordió frente al grupo para que aprenda.", "p": 0, "f": "Exponer a un niño frente a sus compañeros no es una medida pedagógica."},
+     {"t": "Les quitas el juguete a ambos y sigues vigilando.", "p": 1, "f": "Cortas la disputa, pero falta atender al niño mordido y avisar a la educadora."},
+     {"t": "Separas a los niños con calma, revisas la mordida y avisas a la educadora a cargo.", "p": 2, "f": "Primero se protege y se atiende, coordinando con la educadora."}
+    ]},
+    {"q": "¿Qué le respondes a la mamá?", "o": [
+     {"t": "Que entiendes su molestia, que en parvularia no se aplican medidas disciplinarias y que el equipo trabajará medidas pedagógicas para desarrollar la empatía.", "p": 2, "f": "Así lo establece la Ley 21.809 para la educación parvularia."},
+     {"t": "Que el niño será suspendido por tres días.", "p": 0, "f": "En educación parvularia no se pueden aplicar medidas disciplinarias."},
+     {"t": "Que no es tu tema y que hable con la educadora.", "p": 1, "f": "Puedes derivar, pero conviene acoger su molestia y explicar el enfoque."}
+    ]},
+    {"q": "La mamá pide el teléfono de la familia del otro niño para «hablar con ellos». ¿Qué haces?", "o": [
+     {"t": "Se lo das para que lo resuelvan entre adultos.", "p": 0, "f": "Los datos de otra familia solo se usan para la finalidad con que se recogieron."},
+     {"t": "Le dices que el colegio hablará con la otra familia, sin explicar más.", "p": 1, "f": "Bien no entregar el dato, pero falta explicar cómo se abordará con cada familia."},
+     {"t": "No se lo das y le explicas que el equipo conversará con cada familia por separado, sin ocultar ni minimizar lo ocurrido.", "p": 2, "f": "Se informa a cada familia por separado y se resguardan los datos."}
+    ]}
+   ],
+   "claves": ["Proteger y atender al niño afectado.", "En parvularia no hay medidas disciplinarias, sí pedagógicas.", "Hablar con cada familia por separado.", "No entregar datos de otras familias."],
+   "s": [["l21809", "art. 16 E LGE"], ["conv_ori21809", "p. 9"], ["viol_cart10", "p. 20"], ["l21719", "art. 3 letra b"]]
+  },
+  {
+   "n": 1, "et": 3,
+   "titulo": "«Ese profe me tiene mala»",
+   "intro": "Un estudiante de 3° medio llega muy molesto a inspectoría. Dice que un profesor lo trata injustamente y que hoy lo volvió a sacar de la sala. Exige que lo cambien de curso «o se va del liceo».",
+   "pasos": [
+    {"q": "¿Cómo abordas la conversación?", "o": [
+     {"t": "Lo escuchas, reflejas su molestia y le preguntas qué necesita detrás de lo que pide.", "p": 2, "f": "Distinguir posición e interés ayuda a encontrar una salida."},
+     {"t": "Le dices que los profesores siempre tienen la razón y que vuelva a clases.", "p": 0, "f": "Descalificar su relato cierra el diálogo y desconoce su derecho a ser escuchado."},
+     {"t": "Le pides que espere en silencio hasta que se calme y luego lo mandas a clases.", "p": 1, "f": "Dar tiempo sirve si está alterado, pero después hay que escucharlo."}
+    ]},
+    {"q": "¿Qué haces con lo que te contó?", "o": [
+     {"t": "Lo anotas en tu cuaderno personal por si vuelve a pasar.", "p": 1, "f": "Registrar es bueno, pero debe quedar en el registro oficial e informarse."},
+     {"t": "Vas a la sala a encarar al profesor frente al curso.", "p": 0, "f": "Encarar a un colega en público escala el conflicto y expone a todos."},
+     {"t": "Informas al profesor jefe y al coordinador de convivencia, y le explicas al estudiante el canal de reclamos del reglamento.", "p": 2, "f": "El reglamento interno debe tener canales para recibir denuncias y reclamos."}
+    ]},
+    {"q": "El coordinador propone una conversación mediada entre el estudiante y el profesor. ¿Qué condición es clave?", "o": [
+     {"t": "Que el estudiante pida disculpas antes de empezar.", "p": 0, "f": "Exigir disculpas previas rompe la imparcialidad de la mediación."},
+     {"t": "Que ambos acepten voluntariamente y estén calmados.", "p": 2, "f": "La mediación es voluntaria y requiere calma y confianza."},
+     {"t": "Que participe el curso completo como testigo.", "p": 0, "f": "La mediación es confidencial y no se hace frente al grupo."}
+    ]}
+   ],
+   "claves": ["Escuchar sin descalificar ni tomar partido.", "Registrar en el canal oficial e informar.", "Dar a conocer el canal de reclamos.", "La mediación es voluntaria y confidencial."],
+   "s": [["conv_cart6"], ["l21809", "art. 16 E letras e y k LGE"]]
+  }
+ ]
+}

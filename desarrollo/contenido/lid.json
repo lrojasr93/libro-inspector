@@ -1,0 +1,586 @@
+{
+ "fuentes": {
+  "l21109": {
+   "n": "Ley 21.109, Estatuto de los asistentes de la educación pública",
+   "org": "BCN · Ley Chile",
+   "u": "https://www.bcn.cl/leychile/navegar?idNorma=1123513"
+  },
+  "lid_crit": {
+   "n": "Orientaciones para la prevención y el manejo de emergencias ante situaciones críticas que impactan gravemente el bienestar de las comunidades educativas (2024)",
+   "org": "Mineduc · Cultura Educativa",
+   "u": "https://culturaeducativa.mineduc.gob.cl/wp-content/uploads/2024/05/Orientaciones-Prevencion-y-Manejo-Situaciones-Criticas-MINEDUC-2024.pdf"
+  },
+  "lid_mbdle": {
+   "n": "Marco para la Buena Dirección y el Liderazgo Escolar (ficha)",
+   "org": "Mineduc · Ayuda Mineduc",
+   "u": "https://www.ayudamineduc.cl/ficha/marco-para-la-buena-direccion-y-liderazgo-escolar"
+  },
+  "lid_eid": {
+   "n": "Estándares Indicativos de Desempeño",
+   "org": "Mineduc · Liderazgo Educativo",
+   "u": "https://liderazgoeducativo.mineduc.cl/estandares-indicativos-de-desempeno/"
+  }
+ },
+ "fichas": [
+  {
+   "t": "Función docente-directiva",
+   "r": "El Estatuto Docente la define como la función profesional de nivel superior que se ocupa de la dirección, administración, supervisión y coordinación de la educación. En la educación municipal, el director designa y remueve al inspector general.",
+   "s": [
+    [
+     "estatuto",
+     "arts. 7 y 7 bis"
+    ]
+   ]
+  },
+  {
+   "t": "Deberes de los equipos directivos",
+   "r": "La LGE les exige liderar los establecimientos a su cargo y promover en los docentes el desarrollo profesional necesario para cumplir sus metas educativas.",
+   "s": [
+    [
+     "lge",
+     "art. 10 letra e)"
+    ]
+   ]
+  },
+  {
+   "t": "Categorías de asistentes",
+   "r": "La Ley 19.464 distingue funciones profesionales, de paradocencia y de servicios auxiliares. En la educación pública de los Servicios Locales, la Ley 21.109 usa cuatro categorías: profesional, técnica, administrativa y auxiliar.",
+   "s": [
+    [
+     "l19464",
+     "art. 2"
+    ],
+    [
+     "l21109",
+     "art. 5"
+    ]
+   ]
+  },
+  {
+   "t": "Formación del equipo",
+   "r": "Los asistentes tienen derecho a participar en programas de perfeccionamiento. En la educación pública, la Ley 21.109 establece que participan en actividades formativas acordes a sus funciones.",
+   "s": [
+    [
+     "l19464",
+     "art. 5"
+    ],
+    [
+     "l21109",
+     "art. 13"
+    ]
+   ]
+  },
+  {
+   "t": "Equipo de convivencia educativa",
+   "r": "Desde la Ley 21.809, el equipo de convivencia es liderado por un/a coordinador/a de convivencia educativa, profesional con jornada completa. El equipo elabora el Plan de gestión de convivencia, que aprueba el director.",
+   "s": [
+    [
+     "l21809",
+     "arts. 15 y 16 D LGE"
+    ]
+   ]
+  },
+  {
+   "t": "Roles con subrogantes",
+   "r": "Mineduc recomienda asignar claramente cada rol ante emergencias, con encargados y subrogantes. Así, si alguien falta en un turno, otra persona ya sabe qué hacer.",
+   "s": [
+    [
+     "lid_crit",
+     "p. 11"
+    ]
+   ]
+  },
+  {
+   "t": "Ley Karin: medidas de resguardo",
+   "r": "Recibida una denuncia de acoso o violencia, el empleador debe adoptar de inmediato medidas de resguardo, como separar espacios físicos, redistribuir la jornada o dar atención psicológica temprana.",
+   "s": [
+    [
+     "l21643",
+     "art. 211-B bis Código del Trabajo"
+    ]
+   ]
+  },
+  {
+   "t": "Ley Karin: investigación",
+   "r": "La investigación es reservada, debe oír a ambas partes y concluir en 30 días. Si el empleador no investiga internamente, deriva la denuncia a la Inspección del Trabajo en 3 días.",
+   "s": [
+    [
+     "l21643",
+     "arts. 211-B y 211-C Código del Trabajo"
+    ]
+   ]
+  },
+  {
+   "t": "Mejora continua",
+   "r": "Tras un evento crítico se documentan los antecedentes para ajustar el protocolo y se fija un periodo de seguimiento a las personas afectadas. Los Estándares Indicativos de Desempeño buscan apoyar la mejora continua.",
+   "s": [
+    [
+     "lid_crit",
+     "pp. 26-27"
+    ],
+    [
+     "lid_eid"
+    ]
+   ]
+  },
+  {
+   "t": "Marco para la Buena Dirección",
+   "r": "Documento del CPEIP de Mineduc, actualizado en 2014, que agrupa las prácticas de liderazgo escolar en cinco dimensiones y describe los recursos personales necesarios para ejercerlas.",
+   "s": [
+    [
+     "lid_mbdle"
+    ]
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "q": "Según el Estatuto Docente, la función docente-directiva se ocupa de:",
+   "o": [
+    "Solo hacer clases",
+    "La dirección, administración, supervisión y coordinación de la educación",
+    "El aseo y mantención",
+    "Solo la atención de apoderados"
+   ],
+   "c": 1,
+   "e": "Así la define el art. 7 del Estatuto Docente.",
+   "s": [
+    [
+     "estatuto",
+     "art. 7"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "q": "¿En qué categorías clasifica la Ley 21.109 a los asistentes de la educación pública?",
+   "o": [
+    "Docente, directiva y técnica",
+    "Paradocente y auxiliar",
+    "Inspector, portero y secretario",
+    "Profesional, técnica, administrativa y auxiliar"
+   ],
+   "c": 3,
+   "e": "El art. 5 de la Ley 21.109 fija esas cuatro categorías.",
+   "s": [
+    [
+     "l21109",
+     "art. 5"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "q": "¿Quién lidera el equipo de convivencia educativa según la Ley 21.809?",
+   "o": [
+    "El inspector general",
+    "El presidente del centro de padres",
+    "El/la coordinador/a de convivencia educativa",
+    "El sostenedor"
+   ],
+   "c": 2,
+   "e": "La ley crea la coordinación de convivencia educativa para liderar el equipo.",
+   "s": [
+    [
+     "l21809",
+     "art. 15 LGE"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "q": "Al organizar turnos de inspectoría para emergencias, Mineduc recomienda:",
+   "o": [
+    "Asignar cada rol con un encargado y un subrogante",
+    "Que una sola persona haga todo",
+    "Decidir los roles en el momento",
+    "Dejar los roles solo a los docentes"
+   ],
+   "c": 0,
+   "e": "Asignar roles claros con encargados y subrogantes evita vacíos.",
+   "s": [
+    [
+     "lid_crit",
+     "p. 11"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "q": "Según la Ley Karin, ¿dónde puede presentar una denuncia un inspector acosado?",
+   "o": [
+    "Solo ante Carabineros",
+    "Solo por escrito ante la Superintendencia",
+    "Solo ante el centro de padres",
+    "En el establecimiento o ante la Inspección del Trabajo, por escrito o verbalmente"
+   ],
+   "c": 3,
+   "e": "La denuncia puede hacerse por escrito o de forma verbal ante el empleador o la Inspección del Trabajo.",
+   "s": [
+    [
+     "l21643",
+     "art. 211-B bis Código del Trabajo"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "q": "¿Qué derecho reconoce la Ley 19.464 a los asistentes de la educación?",
+   "o": [
+    "Elegir a sus estudiantes",
+    "No registrar asistencia",
+    "Trabajar en un ambiente tolerante y de respeto mutuo",
+    "Aplicar sanciones sin procedimiento"
+   ],
+   "c": 2,
+   "e": "Lo establece su art. 4 bis.",
+   "s": [
+    [
+     "l19464",
+     "art. 4 bis"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "q": "Según la Ley Karin, una conducta de hostigamiento constituye acoso laboral:",
+   "o": [
+    "Solo si se repite al menos tres veces",
+    "Solo si la comete una jefatura",
+    "Aunque ocurra una sola vez, si causa menoscabo, maltrato o humillación",
+    "Solo si hay testigos"
+   ],
+   "c": 2,
+   "e": "La ley considera acoso laboral la conducta ocurrida una sola vez o de manera reiterada.",
+   "s": [
+    [
+     "l21643",
+     "art. 2 Código del Trabajo"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "q": "Una vez recibido el informe de investigación por Ley Karin, ¿en qué plazo deben aplicarse las medidas o sanciones?",
+   "o": [
+    "Dentro de los 15 días siguientes",
+    "Dentro de 6 meses",
+    "Al final del año escolar",
+    "No hay plazo"
+   ],
+   "c": 0,
+   "e": "La ley fija 15 días y exige comunicar el resultado a ambas partes.",
+   "s": [
+    [
+     "l21643",
+     "art. 211-E Código del Trabajo"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "q": "Antes de contratar a un asistente de la educación pública, la Ley 21.109 exige:",
+   "o": [
+    "Un examen de conocimientos generales",
+    "Un informe de idoneidad psicológica para trabajar con menores",
+    "Una carta de recomendación de un apoderado",
+    "Cinco años de experiencia"
+   ],
+   "c": 1,
+   "e": "El art. 4 exige ese informe, limitado a la aptitud para trabajar con menores.",
+   "s": [
+    [
+     "l21109",
+     "art. 4"
+    ]
+   ]
+  }
+ ],
+ "casos": [
+  {
+   "n": 1,
+   "titulo": "Un turno sin cubrir",
+   "intro": "Eres coordinador/a del equipo de inspectoría. Un lunes, dos inspectores avisan que no llegarán. El recreo largo empieza en 20 minutos y hay tres sectores que cubrir.",
+   "pasos": [
+    {
+     "q": "¿Qué haces primero?",
+     "o": [
+      {
+       "t": "Activas a los subrogantes ya definidos para esos sectores.",
+       "p": 2,
+       "f": "Correcto: tener roles con subrogantes evita improvisar."
+      },
+      {
+       "t": "Dejas sin cubrir el sector más alejado.",
+       "p": 0,
+       "f": "Deja a estudiantes sin supervisión."
+      },
+      {
+       "t": "Cubres tú solo/a dos sectores a la vez.",
+       "p": 1,
+       "f": "Muestra compromiso, pero no es una cobertura real."
+      }
+     ]
+    },
+    {
+     "q": "No hay subrogantes suficientes. ¿Qué sigue?",
+     "o": [
+      {
+       "t": "Acortas el recreo sin avisar a nadie.",
+       "p": 1,
+       "f": "Reduce el riesgo, pero sin coordinación ni autorización."
+      },
+      {
+       "t": "Informas a dirección y pides apoyo de otros funcionarios según la organización del colegio.",
+       "p": 2,
+       "f": "Bien: la jefatura debe saberlo para decidir apoyos."
+      },
+      {
+       "t": "Pides a un estudiante de 4° medio que vigile.",
+       "p": 0,
+       "f": "La supervisión es tarea de adultos del establecimiento."
+      }
+     ]
+    },
+    {
+     "q": "Al terminar el día, ¿qué haces?",
+     "o": [
+      {
+       "t": "Nada, ya pasó.",
+       "p": 0,
+       "f": "Se pierde la oportunidad de mejorar."
+      },
+      {
+       "t": "Reclamas en el grupo de WhatsApp por los ausentes.",
+       "p": 1,
+       "f": "Expresa un problema, pero no por el canal ni de la forma adecuada."
+      },
+      {
+       "t": "Registras lo ocurrido y propones ajustar el plan de turnos y subrogancias.",
+       "p": 2,
+       "f": "Correcto: documentar y ajustar es mejora continua."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Roles definidos con subrogantes",
+    "Informar a la jefatura",
+    "La supervisión es tarea de adultos",
+    "Registrar y ajustar el plan"
+   ],
+   "s": [
+    [
+     "lid_crit",
+     "p. 11 y p. 27"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "titulo": "Conflicto dentro del equipo",
+   "intro": "Una inspectora te cuenta, llorando, que un colega del equipo la descalifica a gritos frente a estudiantes y que esta semana la empujó en la bodega. Tú coordinas el equipo de inspectoría.",
+   "pasos": [
+    {
+     "q": "¿Qué haces primero?",
+     "o": [
+      {
+       "t": "La escuchas en privado y le informas que puede denunciar por Ley Karin ante el colegio o la Inspección del Trabajo.",
+       "p": 2,
+       "f": "Correcto: la orientas sobre su derecho a denunciar por escrito o verbalmente."
+      },
+      {
+       "t": "Juntas a ambos para que se den la mano.",
+       "p": 0,
+       "f": "Una posible agresión no se resuelve con una conciliación improvisada."
+      },
+      {
+       "t": "Le dices que lo hablarás con él a solas.",
+       "p": 1,
+       "f": "Buscas actuar, pero sin el procedimiento ni la reserva que exige la ley."
+      }
+     ]
+    },
+    {
+     "q": "Ella presenta la denuncia. ¿Qué medidas corresponden?",
+     "o": [
+      {
+       "t": "Cambiarla a ella de turno sin consultarle.",
+       "p": 1,
+       "f": "Separar ayuda, pero la medida no debe perjudicar a quien denuncia."
+      },
+      {
+       "t": "Que el empleador adopte de inmediato medidas de resguardo, como separar espacios o redistribuir turnos.",
+       "p": 2,
+       "f": "Bien: la ley exige medidas de resguardo inmediatas."
+      },
+      {
+       "t": "Esperar el resultado de la investigación para cambiar algo.",
+       "p": 0,
+       "f": "Las medidas de resguardo no esperan el final de la investigación."
+      }
+     ]
+    },
+    {
+     "q": "¿Cómo actúas durante la investigación?",
+     "o": [
+      {
+       "t": "Cuentas al equipo lo que pasó para que tengan cuidado.",
+       "p": 0,
+       "f": "Rompe la reserva y puede afectar a ambas partes."
+      },
+      {
+       "t": "Te mantienes al margen y no colaboras.",
+       "p": 1,
+       "f": "Respetas la reserva, pero debes colaborar con la investigación."
+      },
+      {
+       "t": "Guardas reserva, entregas la información que te pidan y no comentas el caso con el equipo.",
+       "p": 2,
+       "f": "Correcto: la investigación es reservada y debe oír a ambas partes."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Orientar a denunciar por Ley Karin",
+    "Medidas de resguardo inmediatas",
+    "Investigación reservada que oye a ambas partes",
+    "No improvisar conciliaciones ante agresiones"
+   ],
+   "s": [
+    [
+     "l21643",
+     "arts. 211-B, 211-B bis y 211-C Código del Trabajo"
+    ]
+   ]
+  }
+ ],
+ "vf": [
+  {
+   "a": "En la educación municipal, el director tiene la atribución de designar y remover al inspector general.",
+   "v": true,
+   "e": "Lo establece el art. 7 bis del Estatuto Docente.",
+   "s": [
+    [
+     "estatuto",
+     "art. 7 bis"
+    ]
+   ]
+  },
+  {
+   "a": "La Ley 21.109 rige a los asistentes de la educación de colegios particulares subvencionados.",
+   "v": false,
+   "e": "Regula a los asistentes de los establecimientos de los Servicios Locales de Educación Pública.",
+   "s": [
+    [
+     "l21109",
+     "art. 1"
+    ]
+   ]
+  },
+  {
+   "a": "El Plan de gestión de convivencia lo elabora el equipo o el coordinador de convivencia y lo aprueba el director.",
+   "v": true,
+   "e": "Así lo dispone el nuevo art. 16 D de la LGE.",
+   "s": [
+    [
+     "l21809",
+     "art. 16 D LGE"
+    ]
+   ]
+  },
+  {
+   "a": "Una denuncia verbal por Ley Karin no tiene validez.",
+   "v": false,
+   "e": "Se puede denunciar verbalmente; se levanta un acta firmada y se entrega copia.",
+   "s": [
+    [
+     "l21643",
+     "art. 211-B bis Código del Trabajo"
+    ]
+   ]
+  },
+  {
+   "a": "La investigación interna por Ley Karin debe concluir en un plazo de 30 días.",
+   "v": true,
+   "e": "La ley fija ese plazo.",
+   "s": [
+    [
+     "l21643",
+     "art. 211-C Código del Trabajo"
+    ]
+   ]
+  },
+  {
+   "a": "Los asistentes de la educación pública no tienen derecho a capacitación.",
+   "v": false,
+   "e": "La Ley 21.109 establece que participan en actividades formativas.",
+   "s": [
+    [
+     "l21109",
+     "art. 13"
+    ]
+   ]
+  },
+  {
+   "a": "Los equipos directivos deben promover el desarrollo profesional de los docentes.",
+   "v": true,
+   "e": "Es un deber del art. 10 letra e) de la LGE.",
+   "s": [
+    [
+     "lge",
+     "art. 10 letra e)"
+    ]
+   ]
+  },
+  {
+   "a": "La Ley 21.827 exige reportar cada semestre el número de revisiones de mochilas realizadas.",
+   "v": true,
+   "e": "Es un dato de gestión que luego permite evaluar la efectividad de la medida.",
+   "s": [
+    [
+     "l21827",
+     "art. 16 J LGE"
+    ]
+   ]
+  }
+ ],
+ "orden": [
+  {
+   "t": "Ordena los pasos ante una denuncia de acoso laboral en el equipo.",
+   "pasos": [
+    "Escuchar a la persona en privado y orientarla sobre la denuncia",
+    "Recibir la denuncia escrita o verbal, con acta firmada",
+    "Adoptar de inmediato medidas de resguardo",
+    "Investigar con reserva, oyendo a ambas partes, en 30 días",
+    "Aplicar medidas y comunicar el resultado dentro de 15 días"
+   ],
+   "e": "Es la secuencia que fija la Ley Karin: proteger primero, investigar con debido proceso y resolver en plazo.",
+   "s": [
+    [
+     "l21643",
+     "arts. 211-B a 211-E Código del Trabajo"
+    ]
+   ]
+  },
+  {
+   "t": "Ordena los pasos para mejorar la gestión de inspectoría tras un incidente complejo.",
+   "pasos": [
+    "Documentar todos los antecedentes del incidente",
+    "Revisar qué funcionó y qué falló en los roles y turnos",
+    "Ajustar el protocolo y la asignación de roles con subrogantes",
+    "Dar seguimiento a las personas afectadas",
+    "Comunicar los cambios al equipo"
+   ],
+   "e": "Documentar y revisar permite ajustar el protocolo y cuidar a los afectados, en una lógica de mejora continua.",
+   "s": [
+    [
+     "lid_crit",
+     "pp. 11, 26-27"
+    ]
+   ]
+  }
+ ]
+}

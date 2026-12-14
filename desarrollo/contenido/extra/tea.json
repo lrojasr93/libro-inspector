@@ -1,0 +1,574 @@
+{
+ "fichas": [
+  {
+   "et": 1,
+   "t": "Neurodiversidad",
+   "r": "Minsal entiende las variaciones en el funcionamiento cerebral como algo natural y un componente valioso de la diversidad humana. La Ley 21.545 la describe como variabilidad natural. Para el colegio, el foco está en dar apoyos y ajustar el entorno, no en cambiar a la persona.",
+   "s": [
+    [
+     "tea_ot",
+     "p. 15 y 27"
+    ],
+    [
+     "l21545"
+    ]
+   ]
+  },
+  {
+   "et": 2,
+   "t": "Camuflaje: cuando no se nota",
+   "r": "Minsal describe el camuflaje como el proceso por el que una persona autista aprende a ocultar sus rasgos para adaptarse a las normas sociales. En niñas y mujeres el diagnóstico suele llegar más tarde. Que un estudiante parezca adaptado no significa que no necesite apoyo.",
+   "s": [
+    [
+     "tea_ot",
+     "p. 11 y 19"
+    ]
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Desencadenantes que tú puedes ver",
+   "r": "Los lineamientos PAEC incluyen entre los desencadenantes el acoso escolar, la exclusión o invisibilización por parte de los pares y el agobio por exceso de demandas, que puede terminar en ausentismo. Si ves burlas, aislamiento o faltas repetidas, infórmalo al equipo que lleva el PAEC.",
+   "s": [
+    [
+     "tea_paec",
+     "p. 28-29"
+    ]
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Pausas sensoriales acordadas",
+   "r": "El PAEC puede incluir pausas breves de movimiento o balanceo para bajar el estrés sensorial, y un lugar seguro donde guardar sus objetos de autorregulación. Si un estudiante usa una pausa acordada, no es una «salida sin permiso»: se le facilita y se verifica que esté en el lugar definido.",
+   "s": [
+    [
+     "tea_paec",
+     "p. 30-32"
+    ]
+   ]
+  },
+  {
+   "et": 4,
+   "t": "Ajustes que no bajan la exigencia",
+   "r": "El Decreto 83 define adecuaciones de acceso: cómo se presenta la información, cómo responde el estudiante, el entorno (ruido, luz) y el tiempo, por ejemplo más tiempo o descansos en una prueba. Reducen barreras «sin disminuir las expectativas de aprendizaje». No son un privilegio.",
+   "s": [
+    [
+     "d83"
+    ]
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "et": 1,
+   "q": "Según Minsal, ¿cómo entiende la neurodiversidad las variaciones en el funcionamiento cerebral?",
+   "o": [
+    "Como fallas que la escuela debe corregir",
+    "Como algo natural y un componente valioso de la diversidad humana",
+    "Como etapas que desaparecen en la adolescencia",
+    "Como conductas que dependen solo de la crianza"
+   ],
+   "c": 1,
+   "e": "Minsal las describe como naturales y parte valiosa de la diversidad humana.",
+   "s": [
+    [
+     "tea_ot",
+     "p. 15"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Una apoderada te pregunta quién confirma si su hijo es autista. Según Minsal (2025):",
+   "o": [
+    "El profesor jefe, tras observarlo un semestre",
+    "El/la inspector/a, con el registro de anotaciones",
+    "Un profesional médico, a partir de una evaluación interdisciplinaria",
+    "Cualquier profesional del PIE, en una sola sesión"
+   ],
+   "c": 2,
+   "e": "La confirmación diagnóstica la hace un profesional médico tras una evaluación interdisciplinaria, que puede requerir más de una sesión.",
+   "s": [
+    [
+     "tea_ot",
+     "p. 31"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "En los recreos ves que un grupo deja siempre fuera a Javiera, estudiante autista, y ella empezó a faltar los lunes. ¿Qué haces?",
+   "o": [
+    "Lo informas al equipo que lleva su PAEC: la exclusión de pares y el agobio pueden desencadenar crisis y ausentismo",
+    "Esperas a que ella lo cuente, porque no es tu tema",
+    "Le pides a Javiera que se esfuerce más por integrarse",
+    "Citas a la apoderada solo para hablar de las faltas"
+   ],
+   "c": 0,
+   "e": "Los lineamientos PAEC nombran la exclusión por pares y el agobio, que puede derivar en ausentismo, como desencadenantes.",
+   "s": [
+    [
+     "tea_paec",
+     "p. 28-29"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Martín, estudiante autista, sale de la sala con la tarjeta de pausa que acordó su PAEC y camina hacia el patio techado. Tú:",
+   "o": [
+    "Lo devuelves a la sala y anotas una salida sin permiso",
+    "Le facilitas la pausa acordada y verificas que esté en el lugar definido",
+    "Llamas a su apoderado para que lo retire",
+    "Le pides que explique por escrito por qué salió"
+   ],
+   "c": 1,
+   "e": "Las pausas sensoriales acordadas son una estrategia preventiva del PAEC, no una falta.",
+   "s": [
+    [
+     "tea_paec",
+     "p. 30-31"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "En una prueba, Rocío, estudiante autista, rinde en una sala tranquila y con más tiempo. Un compañero reclama que es injusto. Según el Decreto 83:",
+   "o": [
+    "Tiene razón: todos deben rendir en igualdad de condiciones",
+    "Es una adecuación de objetivos que baja la exigencia",
+    "Solo es válido si lo decide el/la inspector/a ese día",
+    "Es una adecuación de acceso que reduce barreras sin disminuir las expectativas de aprendizaje"
+   ],
+   "c": 3,
+   "e": "Las adecuaciones de acceso cambian el entorno o el tiempo, no lo que se espera que aprenda.",
+   "s": [
+    [
+     "d83"
+    ]
+   ]
+  }
+ ],
+ "casos": [
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "La salida al museo",
+   "intro": "El 6° básico irá a un museo interactivo, que suele estar lleno y con ruido. Catalina es autista y su PAEC indica anticipar los cambios con apoyo visual. Tú acompañas al curso junto a la profesora jefe.",
+   "pasos": [
+    {
+     "q": "Una semana antes, ¿qué aportas?",
+     "o": [
+      {
+       "t": "Coordino con la profesora y el equipo del PAEC para anticiparle la salida con apoyo visual, y que los adultos que van conozcan lo acordado.",
+       "p": 2,
+       "f": "Anticipar un lugar bullicioso con apoyo visual y que los adultos conozcan el plan es prevención."
+      },
+      {
+       "t": "Le aviso a Catalina el mismo día, para que no se ponga ansiosa antes.",
+       "p": 0,
+       "f": "La falta de anticipación es un desencadenante: los cambios se anticipan."
+      },
+      {
+       "t": "Sugiero que Catalina no vaya, para evitar problemas.",
+       "p": 0,
+       "f": "Excluirla por su condición sería discriminación arbitraria."
+      }
+     ]
+    },
+    {
+     "q": "En el museo, Catalina se tapa los oídos y se queda quieta en medio de la multitud. ¿Qué haces?",
+     "o": [
+      {
+       "t": "Le digo que tiene que seguir con el grupo como todos.",
+       "p": 0,
+       "f": "Insistir aumenta la sobrecarga sensorial."
+      },
+      {
+       "t": "La llevo con calma a un sector más tranquilo, con su adulto de referencia, y le ofrezco sus apoyos sensoriales.",
+       "p": 2,
+       "f": "Reducir estímulos y acompañar es lo que indican los lineamientos."
+      },
+      {
+       "t": "La dejo sentada sola en la entrada mientras el curso sigue.",
+       "p": 1,
+       "f": "Bajar los estímulos ayuda, pero no puede quedar sin un adulto a cargo."
+      }
+     ]
+    },
+    {
+     "q": "De vuelta en el colegio, ¿cómo cierras?",
+     "o": [
+      {
+       "t": "No informo nada porque al final se calmó.",
+       "p": 0,
+       "f": "Lo ocurrido se registra y se informa según el PAEC."
+      },
+      {
+       "t": "Lo comento en la sala de profesores para que todos sepan.",
+       "p": 1,
+       "f": "Informar es correcto, pero solo a quienes trabajan con ella: el PAEC es confidencial."
+      },
+      {
+       "t": "Registro lo ocurrido, lo informo al equipo del PAEC y a la familia al término de la jornada, y aporto ideas para la próxima salida.",
+       "p": 2,
+       "f": "Registro, aviso a la familia y aprendizaje para ajustar el plan."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Anticipar los lugares bulliciosos con apoyo visual.",
+    "Los adultos de la salida conocen el PAEC.",
+    "Reducir estímulos sin dejarla sola.",
+    "Registrar e informar para ajustar el plan."
+   ],
+   "s": [
+    [
+     "tea_paec",
+     "p. 30-33 y 54"
+    ],
+    [
+     "l21545"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 3,
+   "titulo": "Burlas en el comedor",
+   "intro": "En el almuerzo, tres estudiantes de 2° medio imitan los movimientos repetitivos de Joaquín, que es autista, y lo graban con el celular. Joaquín deja su bandeja y se aleja tapándose la cara.",
+   "pasos": [
+    {
+     "q": "¿Qué haces en el momento?",
+     "o": [
+      {
+       "t": "Le pido a Joaquín que intente no moverse así, para que no lo molesten.",
+       "p": 0,
+       "f": "El problema es la burla, no su forma de regularse."
+      },
+      {
+       "t": "Reto a los tres en voz alta frente a todo el comedor.",
+       "p": 1,
+       "f": "Detener la burla es correcto, pero exponer la situación puede aumentar la tensión."
+      },
+      {
+       "t": "Detengo la burla, pido que guarden los celulares y me acerco a Joaquín para ofrecerle un lugar tranquilo con un adulto de confianza.",
+       "p": 2,
+       "f": "Primero se detiene la agresión y se protege al estudiante afectado."
+      }
+     ]
+    },
+    {
+     "q": "Joaquín está más tranquilo. ¿Qué sigue?",
+     "o": [
+      {
+       "t": "Le pregunto qué necesita, aviso al adulto de referencia de su PAEC y le permito retomar su almuerzo en un espacio con menos gente.",
+       "p": 2,
+       "f": "Escucharlo y activar sus apoyos ayuda a que no escale a una crisis."
+      },
+      {
+       "t": "Lo mando a clases como si nada hubiera pasado.",
+       "p": 0,
+       "f": "Una situación de acoso es un desencadenante conocido: necesita apoyo."
+      },
+      {
+       "t": "Llamo a su apoderada para que lo retire de inmediato.",
+       "p": 1,
+       "f": "Avisar a la familia corresponde, pero el retiro es excepcional."
+      }
+     ]
+    },
+    {
+     "q": "¿Cómo sigues con los tres estudiantes y el video?",
+     "o": [
+      {
+       "t": "Les pido borrar el video y lo dejo ahí.",
+       "p": 1,
+       "f": "Frenar la difusión ayuda, pero el hecho debe registrarse y reportarse."
+      },
+      {
+       "t": "Registro los hechos y los informo al equipo de convivencia como posible acoso, para que se active el protocolo y el debido proceso.",
+       "p": 2,
+       "f": "El colegio debe ofrecer espacios sin violencia y abordar el acoso por protocolo."
+      },
+      {
+       "t": "Suspendo a los tres de inmediato por tres días.",
+       "p": 0,
+       "f": "Las medidas se deciden con debido proceso, según el reglamento interno."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Detener la burla y proteger.",
+    "No pedir al estudiante que oculte su forma de regularse.",
+    "Activar los apoyos de su PAEC.",
+    "Reportar como posible acoso con debido proceso."
+   ],
+   "s": [
+    [
+     "tea_paec",
+     "p. 28-29"
+    ],
+    [
+     "l21545"
+    ],
+    [
+     "l21809"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "titulo": "Los lunes de Amanda",
+   "intro": "Revisando la asistencia ves que Amanda, de 8° básico y autista, faltó cinco lunes seguidos. Su madre explica por teléfono que llega «agotada» del fin de semana y de la semana anterior, y que en las mañanas se niega a salir de la casa.",
+   "pasos": [
+    {
+     "q": "¿Cómo respondes a la madre?",
+     "o": [
+      {
+       "t": "Le explico que con más faltas su hija puede repetir y que debe obligarla a venir.",
+       "p": 0,
+       "f": "Amenazar no aborda la causa y daña la relación con la familia."
+      },
+      {
+       "t": "La escucho, le agradezco el aviso y le digo que lo informaré al equipo de su PAEC para buscar juntos qué la está agobiando.",
+       "p": 2,
+       "f": "Acoger y canalizar al equipo permite buscar la causa."
+      },
+      {
+       "t": "Le digo que no se preocupe, que lo importante es que descanse.",
+       "p": 1,
+       "f": "Acoger está bien, pero el ausentismo debe informarse al equipo."
+      }
+     ]
+    },
+    {
+     "q": "En el equipo se comenta que Amanda tiene semanas con muchas pruebas y talleres. ¿Qué aportas?",
+     "o": [
+      {
+       "t": "Propongo que se le apliquen anotaciones por inasistencia para que la familia reaccione.",
+       "p": 0,
+       "f": "Sancionar no ayuda cuando el ausentismo puede venir del agobio."
+      },
+      {
+       "t": "Sugiero que sea la familia quien decida sola qué días viene.",
+       "p": 1,
+       "f": "La familia participa, pero el plan se acuerda con el equipo."
+      },
+      {
+       "t": "Aporto el registro de asistencia y lo que observo en los recreos, porque el agobio por exceso de demandas puede llevar al ausentismo.",
+       "p": 2,
+       "f": "Los lineamientos PAEC señalan el agobio como desencadenante que puede derivar en ausentismo."
+      }
+     ]
+    },
+    {
+     "q": "Se acuerdan ajustes en su PAEC. ¿Cuál es tu tarea?",
+     "o": [
+      {
+       "t": "Hacer seguimiento semanal de su asistencia e informar al equipo cualquier cambio, según lo acordado.",
+       "p": 2,
+       "f": "El PAEC define seguimiento; tus registros muestran si los ajustes funcionan."
+      },
+      {
+       "t": "Ninguna: el PAEC solo le corresponde al PIE.",
+       "p": 0,
+       "f": "Quienes trabajan con la estudiante deben conocer y apoyar el plan."
+      },
+      {
+       "t": "Contarle al curso por qué Amanda falta, para que la entiendan.",
+       "p": 0,
+       "f": "La información del PAEC es confidencial."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "El ausentismo puede venir del agobio.",
+    "Acoger a la familia, no amenazar.",
+    "Aportar registros al equipo del PAEC.",
+    "Seguimiento y confidencialidad."
+   ],
+   "s": [
+    [
+     "tea_paec",
+     "p. 24 y 28-29"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "titulo": "Llega con su PAEC anterior",
+   "intro": "En marzo se incorpora a 3° básico Bastián, estudiante autista que viene de otro colegio. Su padre te entrega en inspectoría el PAEC que tenía allá y pregunta quién lo va a leer.",
+   "pasos": [
+    {
+     "q": "¿Qué haces con el documento?",
+     "o": [
+      {
+       "t": "Lo recibo, registro la entrega y lo hago llegar al equipo de convivencia o PIE, que elaborará el plan del nuevo colegio con la familia.",
+       "p": 2,
+       "f": "El plan se elabora con la familia y el equipo; tu rol es canalizarlo de forma segura."
+      },
+      {
+       "t": "Lo fotocopio y lo dejo en la sala de profesores para que todos lo lean.",
+       "p": 0,
+       "f": "El PAEC es confidencial y lo administran docentes, asistentes y la familia, según lo que corresponda."
+      },
+      {
+       "t": "Le digo al padre que aquí no se usan esos planes.",
+       "p": 0,
+       "f": "La ley exige acompañar a los estudiantes autistas; su plan anterior es un insumo valioso."
+      }
+     ]
+    },
+    {
+     "q": "El primer día, el padre pregunta qué pasa si Bastián se desregula antes de que exista el nuevo PAEC. ¿Qué respondes?",
+     "o": [
+      {
+       "t": "Que mientras tanto lo mejor es que se quede en la casa.",
+       "p": 0,
+       "f": "No se puede condicionar su asistencia a que exista el plan."
+      },
+      {
+       "t": "Que el colegio tiene un protocolo de desregulación en su reglamento, que el equipo considerará lo que funcionaba antes y que se le avisará por la vía más rápida.",
+       "p": 2,
+       "f": "El protocolo del reglamento rige para todos, y el plan anterior orienta mientras se elabora el nuevo."
+      },
+      {
+       "t": "Que le pregunte directamente a la profesora jefe.",
+       "p": 1,
+       "f": "Ella participará, pero conviene darle la información clara del protocolo."
+      }
+     ]
+    },
+    {
+     "q": "¿Qué haces en sus primeras semanas?",
+     "o": [
+      {
+       "t": "Lo trato igual que al resto para que no se sienta distinto.",
+       "p": 1,
+       "f": "El trato es igual en dignidad, pero sus apoyos son distintos."
+      },
+      {
+       "t": "Espero a que pase algo para conocerlo.",
+       "p": 0,
+       "f": "La prevención empieza antes de la primera crisis."
+      },
+      {
+       "t": "Me presento, le muestro con calma los espacios (portería, patio, inspectoría) y aviso al equipo lo que observe en recreos y transiciones.",
+       "p": 2,
+       "f": "Conocer los espacios y anticipar ayuda en las transiciones; tus observaciones alimentan el plan."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "El PAEC es confidencial.",
+    "Canalizar el plan anterior al equipo.",
+    "El protocolo de desregulación rige mientras tanto.",
+    "Anticipar espacios y transiciones."
+   ],
+   "s": [
+    [
+     "tea_paec",
+     "p. 24 y 31"
+    ],
+    [
+     "c586"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "titulo": "La prueba en sala aparte",
+   "intro": "Rocío, de 3° medio, es autista. Su plan indica que rinde las pruebas largas en una sala tranquila y con 20 minutos más. Hoy tú cuidas esa sala. Al tocar el timbre, el profesor de la asignatura entra a pedir la prueba.",
+   "pasos": [
+    {
+     "q": "El profesor dice: «se terminó el tiempo, como para todos». ¿Qué haces?",
+     "o": [
+      {
+       "t": "Le quito la prueba a Rocío para evitar un conflicto con el profesor.",
+       "p": 0,
+       "f": "Se estaría incumpliendo un ajuste acordado."
+      },
+      {
+       "t": "Le digo al profesor que no se meta, que eso lo decide el PIE.",
+       "p": 1,
+       "f": "Defender el ajuste es correcto, pero el tono debe ser respetuoso."
+      },
+      {
+       "t": "Le recuerdo con respeto que el plan de Rocío le da 20 minutos más y le propongo que yo la entrego al terminar.",
+       "p": 2,
+       "f": "Las adecuaciones de tiempo son parte de su plan y no son un privilegio."
+      }
+     ]
+    },
+    {
+     "q": "Un compañero que pasa por fuera dice: «¿por qué ella sí tiene más tiempo?». ¿Qué respondes?",
+     "o": [
+      {
+       "t": "Le explico, sin datos personales, que algunos estudiantes tienen ajustes para rendir en igualdad de condiciones y que no bajan la exigencia.",
+       "p": 2,
+       "f": "Se explica el sentido del ajuste sin exponer a la estudiante."
+      },
+      {
+       "t": "Le cuento que Rocío es autista y por eso tiene ese beneficio.",
+       "p": 0,
+       "f": "No se revela información personal de una estudiante."
+      },
+      {
+       "t": "Le digo que no es asunto suyo.",
+       "p": 1,
+       "f": "Cuida la reserva, pero se puede explicar con respeto."
+      }
+     ]
+    },
+    {
+     "q": "Rocío termina y te dice que el ruido del pasillo la desconcentró. ¿Qué haces?",
+     "o": [
+      {
+       "t": "Le digo que tendrá que acostumbrarse.",
+       "p": 0,
+       "f": "El entorno es una dimensión de las adecuaciones de acceso."
+      },
+      {
+       "t": "Registro lo que dijo y lo informo al equipo PIE para revisar las condiciones de la sala.",
+       "p": 2,
+       "f": "El ruido y la luz se consideran en las adecuaciones del entorno."
+      },
+      {
+       "t": "Le ofrezco repetir la prueba otro día sin consultar.",
+       "p": 0,
+       "f": "Los cambios se acuerdan con el equipo y el profesor."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Las adecuaciones de acceso no bajan la exigencia.",
+    "Cumplir el ajuste acordado con respeto.",
+    "Explicar sin exponer datos personales.",
+    "Informar al equipo si el entorno falla."
+   ],
+   "s": [
+    [
+     "d83"
+    ],
+    [
+     "tea_paec",
+     "p. 24"
+    ]
+   ]
+  }
+ ]
+}

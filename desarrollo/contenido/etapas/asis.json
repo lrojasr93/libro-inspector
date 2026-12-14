@@ -1,0 +1,400 @@
+{
+ "fuentes": {
+  "asis_d67": {
+   "n": "Decreto 67 de 2018, normas mínimas nacionales sobre evaluación, calificación y promoción",
+   "org": "BCN · Ley Chile",
+   "u": "https://www.bcn.cl/leychile/navegar?idNorma=1127255"
+  }
+ },
+ "etapas": {
+  "f176": 1,
+  "f183": 1,
+  "f184": 1,
+  "f44": 2,
+  "f175": 2,
+  "f177": 2,
+  "f178": 2,
+  "f180": 3,
+  "f181": 3,
+  "f182": 3,
+  "f43": 4,
+  "f179": 4,
+  "p38": 1,
+  "p180": 1,
+  "p182": 1,
+  "p187": 1,
+  "p39": 2,
+  "p178": 2,
+  "p181": 2,
+  "p184": 2,
+  "p183": 3,
+  "p185": 3,
+  "p179": 4,
+  "p186": 4,
+  "c33": 3,
+  "c34": 4,
+  "r143": 1,
+  "r145": 1,
+  "r141": 2,
+  "r144": 2,
+  "r147": 3,
+  "r148": 3,
+  "r149": 3,
+  "r150": 3,
+  "r142": 4,
+  "r146": 4
+ },
+ "lecturas": [
+  {
+   "et": 1,
+   "t": "Por qué cada día de clases cuenta",
+   "p": [
+    "La asistencia no es solo un trámite administrativo. Mineduc pide entenderla como un asunto pedagógico: estar en clases es clave para aprender y formarse. Por eso la asistencia también se enseña, y la responsabilidad es compartida entre estudiantes, familias y todo el equipo del establecimiento. Es una tarea de todos los días, no solo de fin de año.",
+    "La norma pone un piso. El Decreto 67 de 2018 establece que, en cuanto a asistencia, son promovidos los estudiantes que asisten al menos al 85% de las clases del calendario escolar. Pero ese piso no basta para detectar problemas a tiempo, porque un estudiante puede faltar mucho sin llegar todavía a ese límite.",
+    "Por eso Mineduc también mira el ausentismo crónico: faltar el 10% o más del año, cerca de 20 días o un mes de clases. Toda ausencia cuenta, con o sin justificación. Faltar seguido afecta el aprendizaje de la lectura, la escritura y las matemáticas básicas. Además, quien tiene ausentismo crónico un año tiene muchas más probabilidades de repetirlo el año siguiente, y la inasistencia es el principal predictor del retiro escolar.",
+    "Para enfrentar esto, Mineduc lanzó en 2022 un plan de promoción de la asistencia y la permanencia escolar. Desde 2023, Equipos Territoriales de Revinculación visitan hogares de estudiantes desmatriculados o con inasistencia grave, en conjunto con municipios, Servicios Locales de Educación Pública y redes locales. En el colegio, el/la inspector/a cumple un rol clave: registra la asistencia con cuidado, detecta patrones y avisa a tiempo al equipo."
+   ],
+   "s": [
+    [
+     "asis_idps_consejo"
+    ],
+    [
+     "asis_d67",
+     "art. 10"
+    ],
+    [
+     "asis_idps_gestion"
+    ],
+    [
+     "asist"
+    ],
+    [
+     "asis_plan22"
+    ],
+    [
+     "asis_equipos23"
+    ]
+   ],
+   "preguntas": [
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿cómo pide Mineduc entender la asistencia?",
+     "o": [
+      "Como un asunto pedagógico",
+      "Como un trámite administrativo",
+      "Como un tema solo de la familia",
+      "Como un requisito para el uniforme"
+     ],
+     "c": 0,
+     "e": "Mineduc plantea el ausentismo como un problema pedagógico y no administrativo.",
+     "s": [
+      [
+       "asis_idps_consejo"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿quiénes comparten la responsabilidad por la asistencia?",
+     "o": [
+      "Solo el inspector",
+      "Estudiantes, familias y todo el equipo del establecimiento",
+      "Solo los apoderados",
+      "Solo la Superintendencia"
+     ],
+     "c": 1,
+     "e": "El documento de Mineduc señala que todos son responsables de la asistencia.",
+     "s": [
+      [
+       "asis_idps_consejo"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, el ausentismo crónico equivale aproximadamente a faltar:",
+     "o": [
+      "Dos días al año",
+      "Una semana al año",
+      "Unos 20 días o un mes de clases",
+      "Medio año"
+     ],
+     "c": 2,
+     "e": "Faltar el 10% del año equivale a cerca de 20 días o un mes de clases.",
+     "s": [
+      [
+       "asis_idps_consejo"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 1,
+     "q": "Según la lectura, ¿qué aprendizajes afecta faltar seguido?",
+     "o": [
+      "Solo la educación física",
+      "Ninguno, si el estudiante estudia en casa",
+      "Solo las asignaturas artísticas",
+      "La lectura, la escritura y las matemáticas básicas"
+     ],
+     "c": 3,
+     "e": "El documento de Mineduc señala que afecta la lectura, la escritura y las habilidades matemáticas básicas.",
+     "s": [
+      [
+       "asis_idps_consejo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "et": 3,
+   "t": "Seguimiento de la asistencia paso a paso",
+   "p": [
+    "El seguimiento parte con un buen registro. El libro de clases, en papel o digital, debe tener el registro de control de asistencia. En el libro digital queda constancia de cada ingreso, modificación o eliminación de datos, y la información se respalda por al menos cinco años. Por eso el registro debe ser exacto desde el primer momento.",
+    "Luego se analizan los datos. La ficha IDPS de Mineduc propone calcular la asistencia acumulada de cada estudiante: los días asistidos divididos por los días que ha estado matriculado. Con eso se identifica a quienes tienen 90% de asistencia o menos, es decir, ausentismo crónico. Conviene repetir el cálculo por ciclos y cursos, revisar quiénes ya tenían ausentismo crónico el año anterior y hacer el ejercicio cada mes.",
+    "Con los resultados se arma una nómina para los profesores jefes, resguardando la confidencialidad. Cuando aparece un caso, se conversa con la familia: se explica por qué importa asistir, sin presentarlo como una norma arbitraria, y se pregunta qué dificulta la asistencia.",
+    "Si hay barreras, como cuidar hermanos, trabajar o problemas de salud, el/la inspector/a las registra y las deriva al equipo de apoyo o a la dirección. Mineduc propone tutorías con apoyo afectivo y académico, seguimiento de casos con apoyo psicosocial y comunicación frecuente con las familias. Si un estudiante deja de venir y no se logra contactar a la familia, se informa de inmediato a la dirección para activar los apoyos."
+   ],
+   "s": [
+    [
+     "asis_ede"
+    ],
+    [
+     "asis_idps_gestion"
+    ],
+    [
+     "asis_idps_consejo"
+    ],
+    [
+     "asis_ret20"
+    ]
+   ],
+   "preguntas": [
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, ¿cómo se calcula la asistencia acumulada de un estudiante?",
+     "o": [
+      "Días asistidos divididos por los días del año completo, aunque haya llegado en junio",
+      "Días asistidos divididos por los días que ha estado matriculado",
+      "Número de atrasos dividido por las anotaciones",
+      "Promedio de asistencia del curso"
+     ],
+     "c": 1,
+     "e": "La ficha IDPS divide los días asistidos por los días que el estudiante ha estado matriculado.",
+     "s": [
+      [
+       "asis_idps_gestion"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, ¿a quiénes se entrega la nómina de estudiantes con ausentismo crónico?",
+     "o": [
+      "A los profesores jefes, resguardando la confidencialidad",
+      "A todos los apoderados del curso",
+      "A los estudiantes, en el diario mural",
+      "A la radio local"
+     ],
+     "c": 0,
+     "e": "La ficha IDPS propone crear la nómina para los profesores jefes y resguardar la confidencialidad.",
+     "s": [
+      [
+       "asis_idps_gestion"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "Según la lectura, ¿por cuánto tiempo, como mínimo, se respalda la información del libro de clases digital?",
+     "o": [
+      "Un mes",
+      "Hasta fin de año",
+      "Cinco años",
+      "No se respalda"
+     ],
+     "c": 2,
+     "e": "El estándar del libro digital exige respaldo de la información por al menos cinco años.",
+     "s": [
+      [
+       "asis_ede"
+      ]
+     ]
+    },
+    {
+     "n": 1,
+     "et": 3,
+     "q": "¿Cuál de estas acciones de acompañamiento propone Mineduc según la lectura?",
+     "o": [
+      "Suspender al estudiante hasta que mejore",
+      "Publicar su nombre para motivarlo",
+      "Esperar a fin de año para ver si repite",
+      "Tutorías con apoyo afectivo y académico"
+     ],
+     "c": 3,
+     "e": "Mineduc propone tutorías, seguimiento psicosocial y comunicación frecuente con las familias.",
+     "s": [
+      [
+       "asis_ret20"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "et": 2,
+   "q": "Según Mineduc, ¿qué es la inasistencia reiterada?",
+   "o": [
+    "Asistir a menos del 50% de las jornadas",
+    "Faltar solo los lunes",
+    "Asistir a más del 85% y al 90% o menos de las jornadas del año",
+    "Llegar atrasado tres veces"
+   ],
+   "c": 2,
+   "e": "La ficha IDPS define la inasistencia reiterada como asistir a más de 85% y a 90% o menos.",
+   "s": [
+    [
+     "asis_idps_gestion"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Ya calculaste el ausentismo crónico de todo el colegio. ¿Qué recomienda la ficha IDPS como siguiente paso?",
+   "o": [
+    "Repetir el cálculo por grupos más pequeños, como ciclos y cursos",
+    "Borrar los datos para empezar de nuevo",
+    "Enviar el resultado a los estudiantes",
+    "Esperar hasta el próximo año"
+   ],
+   "c": 0,
+   "e": "La ficha recomienda hacer el mismo cálculo por ciclos y cursos para ver dónde se concentra el problema.",
+   "s": [
+    [
+     "asis_idps_gestion"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Al revisar la nómina de ausentismo crónico, ¿qué pregunta sugiere hacerse la ficha IDPS?",
+   "o": [
+    "¿Quién tiene mejores notas?",
+    "¿Cuáles de estos estudiantes ya presentaron ausentismo crónico el año pasado?",
+    "¿Qué familias pagan la mensualidad?",
+    "¿Quién vive más cerca del colegio?"
+   ],
+   "c": 1,
+   "e": "La ficha propone revisar quiénes ya tenían ausentismo crónico el año anterior.",
+   "s": [
+    [
+     "asis_idps_gestion"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Un curso mejoró su asistencia este mes. Según la ficha de Mineduc para el consejo de profesores, ¿qué suele tener más impacto?",
+   "o": [
+    "Un premio material, como una torta",
+    "No decir nada para no presionar",
+    "Reconocer el esfuerzo con felicitaciones",
+    "Comparar públicamente con el peor curso"
+   ],
+   "c": 2,
+   "e": "La ficha señala que reconocer el esfuerzo puede impactar más que un premio superficial.",
+   "s": [
+    [
+     "asis_idps_consejo"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "et": 3,
+   "q": "Según la ficha de Mineduc para el consejo de profesores, ¿qué espacios sirven para que estudiantes y familias tomen conciencia de la importancia de asistir?",
+   "o": [
+    "Solo las citaciones por mala conducta",
+    "La hora de Orientación, el Consejo de Curso y las reuniones de apoderados",
+    "Únicamente los actos de fin de año",
+    "Ninguno: basta con el reglamento"
+   ],
+   "c": 1,
+   "e": "La ficha propone usar Orientación, Consejo de Curso y reuniones de apoderados.",
+   "s": [
+    [
+     "asis_idps_consejo"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Un estudiante faltó tres días porque representó al colegio en un torneo deportivo autorizado. Según el Decreto 67, ¿cómo se consideran esos días?",
+   "o": [
+    "Como inasistencia injustificada",
+    "Como asistencia regular",
+    "Como inasistencia justificada que igual descuenta",
+    "No se registran"
+   ],
+   "c": 1,
+   "e": "El Decreto 67 considera asistencia regular la participación en eventos previamente autorizados por el establecimiento.",
+   "s": [
+    [
+     "asis_d67",
+     "art. 10"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Según el Decreto 67, ¿quién puede autorizar la promoción de un estudiante con menos de 85% de asistencia?",
+   "o": [
+    "El inspector general por sí solo",
+    "El profesor jefe",
+    "El centro de padres",
+    "El director, junto al jefe técnico-pedagógico y consultando al Consejo de Profesores"
+   ],
+   "c": 3,
+   "e": "El artículo 10 entrega esa decisión al director con el jefe técnico-pedagógico, previa consulta al Consejo de Profesores.",
+   "s": [
+    [
+     "asis_d67",
+     "art. 10"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "et": 4,
+   "q": "Según la ficha IDPS de Mineduc, ¿desde qué nivel de inasistencia se habla de ausentismo crónico severo?",
+   "o": [
+    "Más de un 20% de inasistencia",
+    "Más de un 5% de inasistencia",
+    "Exactamente un 10%",
+    "Solo con más de 60 días seguidos"
+   ],
+   "c": 0,
+   "e": "El anexo de la ficha IDPS define ausentismo crónico severo como más de un 20% de inasistencia.",
+   "s": [
+    [
+     "asis_idps_gestion"
+    ]
+   ]
+  }
+ ]
+}

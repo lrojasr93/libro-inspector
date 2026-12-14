@@ -1,0 +1,628 @@
+{
+ "fuentes": {
+  "l19628": {
+   "n": "Ley 19.628 sobre protección de la vida privada (datos personales)",
+   "org": "BCN · Ley Chile",
+   "u": "https://www.bcn.cl/leychile/navegar?idNorma=141599"
+  },
+  "com_crit": {
+   "n": "Orientaciones para la prevención y el manejo de emergencias ante situaciones críticas que impactan gravemente el bienestar de las comunidades educativas (2024)",
+   "org": "Mineduc · Cultura Educativa",
+   "u": "https://culturaeducativa.mineduc.gob.cl/wp-content/uploads/2024/05/Orientaciones-Prevencion-y-Manejo-Situaciones-Criticas-MINEDUC-2024.pdf"
+  },
+  "com_agencia": {
+   "n": "Taller «Promovamos la participación de las familias» (2023)",
+   "org": "Agencia de Calidad de la Educación",
+   "u": "https://agenciaeducacion.cl/wp-content/uploads/2025/01/Taller-Promovamos-la-participacion-de-las-familias.pdf"
+  },
+  "com_polfam": {
+   "n": "Política de Participación de las Familias y la Comunidad en Instituciones Educativas (nota de lanzamiento, 2017)",
+   "org": "Mineduc",
+   "u": "https://www.mineduc.cl/?p=15262"
+  }
+ },
+ "fichas": [
+  {
+   "t": "Derechos de los apoderados",
+   "r": "La LGE reconoce a padres, madres y apoderados el derecho a ser informados sobre el rendimiento, la convivencia y el proceso educativo de sus hijos, y a ser escuchados y participar en lo que les corresponde.",
+   "s": [
+    [
+     "lge",
+     "art. 10 letra b)"
+    ]
+   ]
+  },
+  {
+   "t": "Deberes de los apoderados",
+   "r": "Entre otros: educar a sus hijos, informarse, respetar la normativa interna y dar un trato respetuoso a toda la comunidad educativa. También deben supervisar el uso de celulares de sus hijos.",
+   "s": [
+    [
+     "lge",
+     "art. 10 letra b)"
+    ]
+   ]
+  },
+  {
+   "t": "Escucha activa",
+   "r": "Es poner atención a lo que la otra persona quiere comunicar. Se practica parafraseando lo que dice y reflejando cómo se siente: «Entiendo que está preocupada porque…».",
+   "s": [
+    [
+     "com_crit",
+     "p. 10"
+    ]
+   ]
+  },
+  {
+   "t": "Comunicación respetuosa",
+   "r": "Un vínculo de respeto y buen trato es la base de una relación de reciprocidad con las familias. El colegio debe ofrecer canales expeditos de comunicación y participación para todas las familias por igual.",
+   "s": [
+    [
+     "com_agencia"
+    ]
+   ]
+  },
+  {
+   "t": "Corresponsabilidad",
+   "r": "La política Mineduc de participación de las familias se basa, entre otros principios, en la corresponsabilidad en la tarea formativa y en la escuela como principal agente de involucramiento de las familias.",
+   "s": [
+    [
+     "com_polfam"
+    ]
+   ]
+  },
+  {
+   "t": "Calma ante situaciones tensas",
+   "r": "Mineduc recalca que en situaciones críticas lo más importante es mantener la calma. Habla con voz tranquila, escucha sin interrumpir y no respondas a las provocaciones.",
+   "s": [
+    [
+     "com_crit",
+     "p. 18"
+    ],
+    [
+     "dec",
+     "p. 8"
+    ]
+   ]
+  },
+  {
+   "t": "Agresión de un apoderado",
+   "r": "Las agresiones de apoderados contra funcionarios son violencia en el trabajo ejercida por terceros, y el colegio debe aplicar los protocolos del reglamento interno. La Ley 21.827 permite además suspender su derecho de ingreso al establecimiento.",
+   "s": [
+    [
+     "l21809",
+     "art. 16 B LGE"
+    ],
+    [
+     "l21827",
+     "art. 7"
+    ]
+   ]
+  },
+  {
+   "t": "Citación formal obligatoria",
+   "r": "El apoderado debe comparecer a toda citación formal del colegio en el marco de medidas disciplinarias o protocolos de convivencia, en persona o por un medio remoto idóneo. Solo se excusa por causa justificada y acreditada.",
+   "s": [
+    [
+     "estatuto",
+     "art. 8 bis"
+    ],
+    [
+     "l21827",
+     "art. 3"
+    ]
+   ]
+  },
+  {
+   "t": "Derecho a ser oído",
+   "r": "Ante una medida disciplinaria, el estudiante y su apoderado tienen derecho a ser oídos, presentar descargos y pedir reconsideración. Comunicar un incidente incluye informarles cómo ejercer ese derecho.",
+   "s": [
+    [
+     "l21809",
+     "art. 16 E letra i) LGE"
+    ]
+   ]
+  },
+  {
+   "t": "Límites y reserva",
+   "r": "Con un apoderado se habla solo de su propio hijo o hija. La información de otros estudiantes es reservada: quien trabaja con datos personales debe guardar secreto.",
+   "s": [
+    [
+     "l19628",
+     "art. 7"
+    ]
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "q": "Según la LGE, ¿sobre qué tienen derecho a ser informados los apoderados?",
+   "o": [
+    "Sobre las sanciones de otros estudiantes del curso",
+    "Sobre el rendimiento, la convivencia y el proceso educativo de sus hijos",
+    "Sobre la vida personal de los docentes",
+    "Solo sobre las notas finales"
+   ],
+   "c": 1,
+   "e": "El art. 10 letra b) de la LGE reconoce ese derecho respecto de sus hijos.",
+   "s": [
+    [
+     "lge",
+     "art. 10 letra b)"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "q": "¿Cuál es un deber de los apoderados según la LGE?",
+   "o": [
+    "Revisar los registros de otros estudiantes",
+    "Elegir a los inspectores",
+    "Aprobar el reglamento interno",
+    "Respetar la normativa interna y tratar con respeto a la comunidad"
+   ],
+   "c": 3,
+   "e": "La LGE les exige respetar la normativa interna y brindar un trato respetuoso.",
+   "s": [
+    [
+     "lge",
+     "art. 10 letra b)"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "q": "¿Qué frase refleja escucha activa?",
+   "o": [
+    "«Entiendo que usted está molesta porque a su hijo lo retaron frente al curso.»",
+    "«Eso no es así, usted está exagerando.»",
+    "«Ya, ya, después vemos.»",
+    "«Hable con otra persona, no es mi tema.»"
+   ],
+   "c": 0,
+   "e": "Parafrasear y reflejar la emoción es la base de la escucha activa.",
+   "s": [
+    [
+     "com_crit",
+     "p. 10"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "q": "Un apoderado empieza a gritarte en la entrada. ¿Qué es lo primero?",
+   "o": [
+    "Gritarle más fuerte para que se calle",
+    "Darle la espalda e irte",
+    "Mantener la calma, hablar con voz tranquila y escucharlo",
+    "Grabarlo con tu celular y subirlo a redes"
+   ],
+   "c": 2,
+   "e": "Mantener la calma es lo más importante en situaciones críticas.",
+   "s": [
+    [
+     "com_crit",
+     "p. 18"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "q": "Una apoderada pregunta qué castigo recibió el niño que empujó a su hija. ¿Qué respondes?",
+   "o": [
+    "Le cuentas todo para tranquilizarla",
+    "Le das el teléfono del otro apoderado",
+    "Le explicas que no puedes informar sobre otro estudiante, pero que el caso se está abordando según el reglamento",
+    "Le dices que no pasó nada"
+   ],
+   "c": 2,
+   "e": "La información de otros estudiantes es reservada, pero puedes informarle cómo se aborda el caso de su hija.",
+   "s": [
+    [
+     "l19628",
+     "art. 7"
+    ],
+    [
+     "lge",
+     "art. 10 letra b)"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "q": "¿Qué dice la Agencia de Calidad sobre los canales con las familias?",
+   "o": [
+    "El colegio debe establecer canales expeditos de participación e involucramiento",
+    "Deben limitarse a una reunión al año",
+    "Solo deben usarse con el centro de padres",
+    "Deben ser solo digitales"
+   ],
+   "c": 0,
+   "e": "La Agencia espera canales expeditos e inclusivos para todas las familias.",
+   "s": [
+    [
+     "com_agencia"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "q": "La Ley 21.827 establece que los colegios deben realizar reuniones de apoderados:",
+   "o": [
+    "Solo cuando haya un problema",
+    "Periódicamente, según su reglamento interno",
+    "Una vez al año",
+    "Nunca, porque son voluntarias"
+   ],
+   "c": 1,
+   "e": "El nuevo art. 16 K de la LGE exige realizarlas periódicamente.",
+   "s": [
+    [
+     "l21827",
+     "art. 1, art. 16 K LGE"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "q": "Según la Ley 21.809, la agresión de un apoderado a un inspector es:",
+   "o": [
+    "Un asunto privado entre ambos",
+    "Solo una falta leve del estudiante",
+    "Una materia exclusiva de Carabineros",
+    "Violencia en el trabajo ejercida por terceros, que activa los protocolos del reglamento interno"
+   ],
+   "c": 3,
+   "e": "El art. 16 B de la LGE la califica así y obliga a aplicar los protocolos.",
+   "s": [
+    [
+     "l21809",
+     "art. 16 B LGE"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "q": "Sobre la suspensión del ingreso de un apoderado agresor (Ley 21.827), es correcto que:",
+   "o": [
+    "Puede aplicarse aunque el reglamento interno no la regule",
+    "Impide al estudiante seguir asistiendo a clases",
+    "Debe estar regulada en el reglamento interno y resguardar el derecho a la educación del estudiante",
+    "Solo procede si hubo agresión física"
+   ],
+   "c": 2,
+   "e": "Se aplica según el procedimiento del reglamento y protege el derecho a la educación del hijo; incluye agresiones físicas, verbales o digitales.",
+   "s": [
+    [
+     "l21827",
+     "art. 7 y art. transitorio"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "q": "Un apoderado citado formalmente por un protocolo de convivencia dice que no irá porque «no tiene tiempo». ¿Qué establece la ley?",
+   "o": [
+    "Que puede no asistir si avisa",
+    "Que la comparecencia es obligatoria y solo se excusa por causa justificada y acreditada, pudiendo ser remota",
+    "Que el colegio debe cerrar el caso",
+    "Que basta con que el estudiante lleve un recado"
+   ],
+   "c": 1,
+   "e": "El art. 8 bis del Estatuto Docente, modificado por la Ley 21.827, lo exige.",
+   "s": [
+    [
+     "estatuto",
+     "art. 8 bis"
+    ],
+    [
+     "l21827",
+     "art. 3"
+    ]
+   ]
+  }
+ ],
+ "casos": [
+  {
+   "n": 1,
+   "titulo": "Entrevista con una mamá preocupada",
+   "intro": "Una mamá llega a inspectoría sin citación. Dice que su hijo de 5° básico llega triste a la casa y que cree que lo molestan en el recreo.",
+   "pasos": [
+    {
+     "q": "¿Cómo inicias la conversación?",
+     "o": [
+      {
+       "t": "La recibes en un lugar tranquilo, te presentas y la escuchas sin interrumpir.",
+       "p": 2,
+       "f": "Correcto: la escucha activa y el buen trato abren la comunicación."
+      },
+      {
+       "t": "Le dices que vuelva otro día con hora.",
+       "p": 1,
+       "f": "Puede ser necesario agendar, pero sin escucharla pierdes información importante."
+      },
+      {
+       "t": "La atiendes en el pasillo, frente a otros apoderados.",
+       "p": 0,
+       "f": "No resguardas la reserva de la conversación."
+      }
+     ]
+    },
+    {
+     "q": "Mientras habla, ¿qué haces?",
+     "o": [
+      {
+       "t": "Tomas nota en silencio sin decir nada.",
+       "p": 1,
+       "f": "Registrar ayuda, pero falta mostrar que la estás escuchando."
+      },
+      {
+       "t": "Parafraseas lo que dice y reflejas su preocupación.",
+       "p": 2,
+       "f": "Bien: así ella siente que la entendiste y tú confirmas los datos."
+      },
+      {
+       "t": "Le aseguras que en este colegio no hay acoso.",
+       "p": 0,
+       "f": "Niegas su relato sin conocer los hechos."
+      }
+     ]
+    },
+    {
+     "q": "¿Cómo cierras la entrevista?",
+     "o": [
+      {
+       "t": "Le prometes que el agresor será suspendido.",
+       "p": 0,
+       "f": "No puedes anticipar medidas: hay un procedimiento con debido proceso."
+      },
+      {
+       "t": "Le dices que vas a vigilar el recreo y que te avise si se repite.",
+       "p": 1,
+       "f": "Vigilar sirve, pero debes reportar la situación por la vía formal."
+      },
+      {
+       "t": "Le explicas que reportarás lo informado a quien indica el reglamento y que el colegio la contactará por la vía formal.",
+       "p": 2,
+       "f": "Correcto: un posible acoso se reporta y la familia queda informada del paso siguiente."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Escuchar en un lugar reservado",
+    "Parafrasear y reflejar emociones",
+    "No prometer sanciones",
+    "Reportar y explicar el siguiente paso formal"
+   ],
+   "s": [
+    [
+     "com_crit",
+     "p. 10"
+    ],
+    [
+     "l21809",
+     "art. 16 E LGE"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "titulo": "Un apoderado fuera de control",
+   "intro": "A la salida, un apoderado entra al hall gritando que su hija fue sancionada injustamente. Insulta a la inspectora de turno y se acerca de forma amenazante. Hay estudiantes mirando.",
+   "pasos": [
+    {
+     "q": "¿Qué haces primero?",
+     "o": [
+      {
+       "t": "Mantienes la calma, hablas con voz baja y firme, pides apoyo a otro adulto y alejas a los estudiantes.",
+       "p": 2,
+       "f": "Correcto: calma, seguridad de los niños y no quedarse solo/a."
+      },
+      {
+       "t": "Le respondes los insultos para que te respete.",
+       "p": 0,
+       "f": "Escala el conflicto y expone a los estudiantes."
+      },
+      {
+       "t": "Le dices que se calme o llamas a Carabineros, sin alejar a los estudiantes.",
+       "p": 1,
+       "f": "Pones un límite, pero olvidas proteger a los niños que miran."
+      }
+     ]
+    },
+    {
+     "q": "El apoderado baja un poco el tono. ¿Cómo sigues?",
+     "o": [
+      {
+       "t": "Le dices que vuelva mañana.",
+       "p": 1,
+       "f": "Pospones, pero sin orientarlo hacia el conducto formal."
+      },
+      {
+       "t": "Reconoces su molestia, le explicas su derecho a presentar descargos y pedir reconsideración, y le indicas cómo hacerlo.",
+       "p": 2,
+       "f": "Bien: canalizas su reclamo por la vía formal que la ley le garantiza."
+      },
+      {
+       "t": "Le dices que la sanción no se puede cambiar.",
+       "p": 0,
+       "f": "Desconoces su derecho a ser oído y a pedir reconsideración."
+      }
+     ]
+    },
+    {
+     "q": "Terminado el episodio, ¿qué corresponde?",
+     "o": [
+      {
+       "t": "Olvidarlo, porque ya se calmó.",
+       "p": 0,
+       "f": "La agresión a funcionarios debe abordarse por protocolo."
+      },
+      {
+       "t": "Contarlo solo a tus colegas.",
+       "p": 1,
+       "f": "Buscar apoyo es válido, pero el hecho debe llegar por la vía formal."
+      },
+      {
+       "t": "Registrar los hechos y reportarlos a dirección, porque es violencia en el trabajo y puede activar las medidas del reglamento.",
+       "p": 2,
+       "f": "Correcto: el colegio debe aplicar sus protocolos y puede suspender su ingreso si el reglamento lo regula."
+      }
+     ]
+    }
+   ],
+   "claves": [
+    "Calma y seguridad de los estudiantes primero",
+    "Nunca enfrentar solo/a a un adulto agresivo",
+    "Canalizar el reclamo: descargos y reconsideración",
+    "Registrar y reportar: es violencia en el trabajo"
+   ],
+   "s": [
+    [
+     "com_crit",
+     "p. 18"
+    ],
+    [
+     "l21809",
+     "arts. 16 B y 16 E LGE"
+    ],
+    [
+     "l21827",
+     "art. 7"
+    ]
+   ]
+  }
+ ],
+ "vf": [
+  {
+   "a": "Los apoderados tienen derecho a ser escuchados y a participar en el proceso educativo de sus hijos.",
+   "v": true,
+   "e": "Lo reconoce el art. 10 letra b) de la LGE.",
+   "s": [
+    [
+     "lge",
+     "art. 10 letra b)"
+    ]
+   ]
+  },
+  {
+   "a": "Escuchar activamente significa preparar tu respuesta mientras el otro habla.",
+   "v": false,
+   "e": "Es poner atención a lo que el otro quiere comunicar, parafrasear y reflejar su emoción.",
+   "s": [
+    [
+     "com_crit",
+     "p. 10"
+    ]
+   ]
+  },
+  {
+   "a": "La Ley 21.827 permite suspender el ingreso de apoderados que agredan de forma digital a un funcionario.",
+   "v": true,
+   "e": "Incluye agresiones físicas, verbales o digitales, según el procedimiento del reglamento interno.",
+   "s": [
+    [
+     "l21827",
+     "art. 7"
+    ]
+   ]
+  },
+  {
+   "a": "Suspender el ingreso de un apoderado agresor implica que su hijo deja de asistir a clases.",
+   "v": false,
+   "e": "La medida debe resguardar el derecho a la educación del estudiante.",
+   "s": [
+    [
+     "l21827",
+     "art. 7"
+    ]
+   ]
+  },
+  {
+   "a": "Con un apoderado se puede comentar la situación disciplinaria de otros estudiantes si ayuda a aclarar los hechos.",
+   "v": false,
+   "e": "Es información reservada: quien trabaja con datos personales debe guardar secreto.",
+   "s": [
+    [
+     "l19628",
+     "art. 7"
+    ]
+   ]
+  },
+  {
+   "a": "Las políticas del colegio deben aspirar a convocar e incluir a todas las familias por igual.",
+   "v": true,
+   "e": "Es una de las ideas centrales de la Agencia de Calidad.",
+   "s": [
+    [
+     "com_agencia"
+    ]
+   ]
+  },
+  {
+   "a": "Un apoderado puede excusarse de una citación formal solo por causa justificada y acreditada.",
+   "v": true,
+   "e": "Así lo establece el art. 8 bis del Estatuto Docente.",
+   "s": [
+    [
+     "estatuto",
+     "art. 8 bis"
+    ]
+   ]
+  },
+  {
+   "a": "La política Mineduc de participación de las familias considera a la familia como única responsable de la formación.",
+   "v": false,
+   "e": "Uno de sus principios es la corresponsabilidad entre familia y escuela.",
+   "s": [
+    [
+     "com_polfam"
+    ]
+   ]
+  }
+ ],
+ "orden": [
+  {
+   "t": "Ordena los pasos de una entrevista con un apoderado.",
+   "pasos": [
+    "Recibirlo en un lugar reservado y presentarte",
+    "Escucharlo sin interrumpir",
+    "Parafrasear y confirmar lo que entendiste",
+    "Explicar qué harás y por qué vía formal seguirá el caso",
+    "Registrar la entrevista y los acuerdos"
+   ],
+   "e": "Primero se escucha y comprende; luego se orienta y se deja constancia para el seguimiento.",
+   "s": [
+    [
+     "com_crit",
+     "p. 10"
+    ],
+    [
+     "com_agencia"
+    ]
+   ]
+  },
+  {
+   "t": "Ordena los pasos ante un apoderado que agrede verbalmente a un funcionario.",
+   "pasos": [
+    "Mantener la calma y pedir apoyo a otro adulto",
+    "Alejar a los estudiantes del lugar",
+    "Ofrecer el conducto formal para su reclamo",
+    "Registrar los hechos con precisión",
+    "Reportar a dirección para aplicar el protocolo del reglamento interno"
+   ],
+   "e": "Primero se protege a las personas; luego se canaliza el reclamo y se activa el protocolo por violencia en el trabajo.",
+   "s": [
+    [
+     "com_crit",
+     "p. 18"
+    ],
+    [
+     "l21809",
+     "arts. 16 A y 16 B LGE"
+    ]
+   ]
+  }
+ ]
+}

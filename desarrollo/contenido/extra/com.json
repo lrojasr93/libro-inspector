@@ -1,0 +1,103 @@
+{
+ "fichas": [
+  {"et": 2, "t": "Familias recién llegadas", "r": "Mineduc recuerda que una familia migrante debe aprender desde cero cómo funciona el sistema escolar chileno. Conviene explicar lo que una familia chilena daría por obvio, como saludos, despedidas o el uso de tú y usted, y verificar que el mensaje se entendió.", "s": [["conv_cart2", "pp. 14-15"]]},
+  {"et": 2, "t": "Conflicto no es violencia", "r": "Para que haya conflicto, ambas partes deben reconocerlo. Si una no lo reconoce, puede tratarse de abuso de poder o violencia, que no es lo mismo. Distinguirlo cambia la respuesta: un conflicto se gestiona; la violencia se reporta y activa protocolos.", "s": [["conv_cart6", "p. 8"]]},
+  {"et": 3, "t": "Negociar, mediar o arbitrar", "r": "Negociación: las partes buscan solas la solución. Mediación: un tercero neutral las ayuda a acordar. Arbitraje pedagógico: un tercero neutral decide el acuerdo. Para mediar, las partes deben estar calmadas y debe existir confianza.", "s": [["conv_cart6", "pp. 12-13"]]},
+  {"et": 3, "t": "Sin abrazos forzados", "r": "Tras un conflicto, Mineduc aconseja no forzar reconciliaciones como «dense un abrazo ahora que está resuelto». El conflicto está ligado a emociones y no se cierra solo con un acuerdo. Mejor acordar cómo seguir y hacer seguimiento.", "s": [["conv_cart6", "pp. 9-10"]]},
+  {"et": 4, "t": "A quién se notifica", "r": "Las medidas se notifican al padre, madre o apoderado. Si el estudiante es mayor de edad, basta con notificarlo a él o ella directamente. La notificación debe indicar el plazo para pedir reconsideración.", "s": [["conv_ori21809", "p. 9"], ["l21809", "art. 16 E letra i LGE"]]}
+ ],
+ "preguntas": [
+  {"n": 1, "et": 1, "q": "Según la Agencia de Calidad, ¿cómo es deseable que participen las familias?", "o": ["Solo cuando las cita el colegio", "De forma organizada e institucionalizada, sin inhibir otras formas de participar", "Solo a través del centro de alumnos", "Únicamente en las reuniones de apoderados"], "c": 1, "e": "El taller de la Agencia propone una participación organizada, sin cerrar otras formas.", "s": [["com_agencia"]]},
+  {"n": 1, "et": 2, "q": "¿Qué diferencia la mediación del arbitraje pedagógico según la Política Nacional de Convivencia Educativa?", "o": ["La mediación la hace un profesor y el arbitraje un inspector", "No hay diferencia", "El arbitraje no necesita un tercero", "En la mediación el tercero ayuda a acordar; en el arbitraje el tercero decide el acuerdo"], "c": 3, "e": "La Cartilla 6 define ambos con un tercero neutral, pero solo en el arbitraje ese tercero decide.", "s": [["conv_cart6", "p. 12"]]},
+  {"n": 1, "et": 3, "q": "Un padre recién llegado al país no entiende por qué debe justificar las inasistencias de su hija. ¿Qué recomienda Mineduc?", "o": ["Explicarle el funcionamiento del sistema sin darlo por obvio y verificar que entendió", "Entregarle el reglamento completo y pedirle que lo lea", "Derivarlo a la embajada de su país", "Decirle que así son las reglas en Chile"], "c": 0, "e": "Las familias migrantes aprenden el sistema desde cero y los mensajes deben tomar resguardos para entenderse.", "s": [["conv_cart2", "pp. 14-15"]]},
+  {"n": 2, "et": 3, "q": "Según la LGE, ¿qué principios rigen los mecanismos de gestión colaborativa de conflictos?", "o": ["Obligatoriedad, rapidez y sanción", "Jerarquía, disciplina y orden", "Voluntariedad, confidencialidad, igualdad, imparcialidad y neutralidad", "Publicidad, celeridad y eficiencia"], "c": 2, "e": "La Ley 21.809 fijó esos cinco principios en el art. 16 E letra k de la LGE.", "s": [["l21809", "art. 16 E letra k LGE"]]},
+  {"n": 2, "et": 4, "q": "Una estudiante de 4° medio que ya cumplió 18 años recibe una medida disciplinaria. ¿A quién se notifica?", "o": ["Solo a su madre, porque es la apoderada", "Basta con notificarla directamente a ella", "Al Consejo Escolar", "A nadie: las medidas se informan al curso"], "c": 1, "e": "Si el estudiante es mayor de edad, la notificación directa es suficiente.", "s": [["conv_ori21809", "p. 9"]]}
+ ],
+ "casos": [
+  {"n": 1, "et": 3, "titulo": "El comunicado que no se entendió", "intro": "Un apoderado que llegó hace poco al país se presenta molesto a las 8:15. Su hija de 4° básico aparece con tres inasistencias «sin justificar» y él no entiende el comunicado que recibió.",
+   "pasos": [
+    {"q": "¿Cómo inicias la conversación?", "o": [
+     {"t": "Le digo que lea bien el comunicado.", "p": 0, "f": "Lo deja solo con un texto que no entendió."},
+     {"t": "Lo saludo, me presento y le pregunto qué le preocupa.", "p": 2, "f": "Un inicio cordial abre el diálogo."},
+     {"t": "Le explico de inmediato el reglamento de asistencia.", "p": 1, "f": "Es información útil, pero primero hay que escucharlo."}]},
+    {"q": "Te das cuenta de que no conoce cómo se justifican las faltas en Chile. ¿Qué haces?", "o": [
+     {"t": "Le explico el procedimiento paso a paso, con palabras simples, y le pido que me cuente con sus palabras lo que entendió.", "p": 2, "f": "Explicas sin dar por obvio y verificas la comprensión."},
+     {"t": "Le entrego una fotocopia del reglamento.", "p": 1, "f": "Sirve de respaldo, pero no reemplaza la explicación."},
+     {"t": "Le digo que todos los apoderados lo saben.", "p": 0, "f": "Es una frase que avergüenza y bloquea."}]},
+    {"q": "¿Cómo cierras?", "o": [
+     {"t": "Le digo que la próxima vez no habrá excusa.", "p": 0, "f": "Una amenaza bloquea la relación."},
+     {"t": "Cierro sin registrar porque fue solo una duda.", "p": 1, "f": "Resolviste la duda, pero no queda constancia para el equipo."},
+     {"t": "Registro la atención y aviso al profesor jefe para que apoye la acogida de la familia.", "p": 2, "f": "Mineduc recomienda una primera acogida que facilite la adaptación."}]}
+   ],
+   "claves": ["Escuchar antes de explicar.", "No dar por obvio el sistema chileno.", "Verificar que se entendió.", "Registrar y coordinar la acogida."],
+   "s": [["conv_cart2", "pp. 14-15"], ["conv_cart6", "p. 17"]]},
+  {"n": 1, "et": 3, "titulo": "La pelota de 6° básico", "intro": "Después del recreo, dos estudiantes de 6° básico siguen discutiendo en el pasillo porque ambos dicen que la pelota era suya. Ninguno golpeó al otro. Ya están más tranquilos y los dos aceptan conversar.",
+   "pasos": [
+    {"q": "¿Qué mecanismo usas?", "o": [
+     {"t": "Les anoto una falta a los dos.", "p": 0, "f": "Es un conflicto reconocido por ambos, que se puede gestionar."},
+     {"t": "Una mediación: ambos reconocen el conflicto, están calmados y aceptan conversar.", "p": 2, "f": "Se dan las condiciones para mediar."},
+     {"t": "Decido yo quién se queda con la pelota.", "p": 1, "f": "Es un arbitraje; sirve si no pueden acordar, pero pierden la oportunidad de resolverlo ellos."}]},
+    {"q": "Durante la conversación, ¿qué haces?", "o": [
+     {"t": "Les doy un sermón sobre compartir.", "p": 0, "f": "Sermonear bloquea la comunicación."},
+     {"t": "Dejo que hable el que tenga más razón.", "p": 0, "f": "Pierdes la neutralidad."},
+     {"t": "Explico las reglas, cada uno cuenta su versión, parafraseo y les pido que propongan soluciones.", "p": 2, "f": "Son pasos de la mediación que propone Mineduc."}]},
+    {"q": "Llegan a un acuerdo. ¿Cómo cierras?", "o": [
+     {"t": "Repaso el acuerdo, registro lo ocurrido y reviso en unos días si se cumplió.", "p": 2, "f": "Cierre claro con registro y seguimiento."},
+     {"t": "Les pido que se den un abrazo.", "p": 1, "f": "Mineduc aconseja no forzar reconciliaciones."},
+     {"t": "Los mando a clases sin más.", "p": 1, "f": "Falta registrar y hacer seguimiento."}]}
+   ],
+   "claves": ["Mediar si ambos reconocen el conflicto y están calmados.", "Tercero neutral.", "No sermonear ni forzar abrazos.", "Registro y seguimiento."],
+   "s": [["conv_cart6", "pp. 9-13"], ["l21809", "art. 16 E letra k LGE"]]},
+  {"n": 2, "et": 4, "titulo": "«Yo no tengo problema con ellos»", "intro": "Una profesora te pide «mediar» entre un estudiante de 8° básico y un grupo de compañeros que lleva semanas burlándose de él y excluyéndolo. Él te dice: «yo no tengo problema con ellos, son ellos los que me molestan».",
+   "pasos": [
+    {"q": "¿Cómo interpretas la situación?", "o": [
+     {"t": "No es un conflicto entre iguales: él no lo reconoce como tal y hay hostigamiento reiterado, que podría ser acoso.", "p": 2, "f": "Si una parte no reconoce el conflicto, puede haber abuso de poder o violencia."},
+     {"t": "Es un conflicto normal entre compañeros.", "p": 0, "f": "Desconoce el hostigamiento reiterado."},
+     {"t": "Hay que mediar igual para que se entiendan.", "p": 1, "f": "Mediar entre quien hostiga y quien lo sufre puede exponer más al estudiante."}]},
+    {"q": "¿Qué haces con la información?", "o": [
+     {"t": "Llamo al grupo para advertirles.", "p": 0, "f": "Actuar solo puede empeorar la situación y no activa el protocolo."},
+     {"t": "Lo reporto al equipo directivo o a quien fije el reglamento, para que se active el protocolo.", "p": 2, "f": "Es el deber de reportar de la Ley 21.809."},
+     {"t": "Espero a ver si se repite.", "p": 0, "f": "Ya se repite hace semanas."}]},
+    {"q": "¿Qué le dices al estudiante?", "o": [
+     {"t": "Que no le dé importancia.", "p": 0, "f": "Minimiza lo que vive."},
+     {"t": "Que si lo vuelven a molestar, responda igual.", "p": 0, "f": "Incita a la violencia."},
+     {"t": "Que le creo, que hizo bien en contarlo y que el colegio va a actuar para protegerlo.", "p": 2, "f": "Valida su relato y le da seguridad."}]}
+   ],
+   "claves": ["Si una parte no reconoce el conflicto, puede ser violencia.", "No mediar el hostigamiento.", "Reportar para activar el protocolo.", "Validar al estudiante."],
+   "s": [["conv_cart6", "p. 8"], ["l21809", "art. 16 E letra f LGE"]]},
+  {"n": 2, "et": 4, "titulo": "La madre de una estudiante adulta", "intro": "Una estudiante de 4° medio de 18 años fue notificada directamente de una medida disciplinaria. Su madre, que figura como apoderada, llama por teléfono molesta porque «nadie le avisó» y pide que le leas la resolución.",
+   "pasos": [
+    {"q": "¿Cómo respondes al llamado?", "o": [
+     {"t": "Le digo que es problema de su hija.", "p": 0, "f": "Es una respuesta que cierra el diálogo."},
+     {"t": "Escucho su molestia con calma y le explico que, como su hija es mayor de edad, la ley permite notificarla directamente.", "p": 2, "f": "Escuchas y explicas con fundamento."},
+     {"t": "Le pido disculpas porque el colegio se equivocó.", "p": 0, "f": "No hubo error: la notificación directa es válida."}]},
+    {"q": "Insiste en que le leas la resolución por teléfono. ¿Qué haces?", "o": [
+     {"t": "Se la leo completa.", "p": 0, "f": "Por teléfono no verificas identidad y entregas información por un canal informal."},
+     {"t": "Le sugiero conversar con su hija y, si quiere una reunión, la oriento a pedirla por el conducto formal.", "p": 2, "f": "Respetas el canal formal y abres una vía de diálogo."},
+     {"t": "Le resumo lo principal sin detalles.", "p": 1, "f": "Busca ayudar, pero sigue siendo un canal no verificado."}]},
+    {"q": "¿Qué te aseguras de que sepa la estudiante?", "o": [
+     {"t": "El plazo que tiene para pedir reconsideración.", "p": 2, "f": "La notificación debe informar ese plazo."},
+     {"t": "Que su madre llamó molesta.", "p": 1, "f": "Puede ser útil, pero lo clave es su derecho a reconsideración."},
+     {"t": "Que no vale la pena apelar.", "p": 0, "f": "Desalienta un derecho."}]}
+   ],
+   "claves": ["Mayor de edad: notificación directa.", "Escuchar con calma.", "Información por canal formal.", "Informar el plazo de reconsideración."],
+   "s": [["conv_ori21809", "p. 9"], ["l21809", "art. 16 E letra i LGE"]]},
+  {"n": 1, "et": 3, "titulo": "Avisar un accidente por teléfono", "intro": "En Educación Física, un estudiante de 7° básico se torció el tobillo. Ya está atendido en enfermería y se activará el seguro escolar. Debes llamar a su madre, que está trabajando.",
+   "pasos": [
+    {"q": "¿Cómo inicias la llamada?", "o": [
+     {"t": "«Señora, su hijo tuvo un accidente grave en el colegio».", "p": 0, "f": "Alarma sin necesidad y sin información útil."},
+     {"t": "Me identifico, le digo primero que su hijo está atendido y luego le cuento qué pasó.", "p": 2, "f": "Dar primero la información que tranquiliza ayuda a escuchar el resto."},
+     {"t": "Le pregunto si puede venir, sin decir para qué.", "p": 1, "f": "Genera angustia y no informa."}]},
+    {"q": "La madre se angustia y habla muy rápido. ¿Qué haces?", "o": [
+     {"t": "Mantengo la voz tranquila, la escucho y le doy información concreta: dónde está su hijo y qué debe hacer.", "p": 2, "f": "Calma y datos claros."},
+     {"t": "Le pido que se calme o corto.", "p": 0, "f": "Ordenar o amenazar bloquea la comunicación."},
+     {"t": "Le digo que no es para tanto.", "p": 1, "f": "Busca tranquilizar, pero minimiza su preocupación."}]},
+    {"q": "Al terminar la llamada, ¿qué haces?", "o": [
+     {"t": "Nada más: ella ya sabe.", "p": 0, "f": "Falta registrar el aviso."},
+     {"t": "Lo comento en el grupo de apoderados del curso.", "p": 0, "f": "Expone al estudiante."},
+     {"t": "Registro hora y contenido del aviso, según el protocolo de accidentes.", "p": 2, "f": "El registro respalda el protocolo y el seguro escolar."}]}
+   ],
+   "claves": ["Identificarse y decir primero que está atendido.", "Voz tranquila e información concreta.", "No minimizar ni alarmar.", "Registrar el aviso."],
+   "s": [["seguro"], ["com_crit"], ["conv_cart6", "pp. 16-17"]]}
+ ]
+}

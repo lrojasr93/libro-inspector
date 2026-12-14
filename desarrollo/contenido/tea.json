@@ -1,0 +1,50 @@
+{
+  "fuentes": {
+    "tea_ot": { "n": "Orientaciones Técnicas: Atención integral de personas con diagnóstico de Trastorno del Espectro Autista a lo largo del curso de vida, Capítulo 1 (2025)", "org": "Ministerio de Salud", "u": "https://diprece.minsal.cl/wp-content/uploads/2025/10/2025.10.09_OT-AUTISMO-Capitulo-1.pdf" },
+    "tea_guia08": { "n": "Guía de apoyo técnico-pedagógico: necesidades educativas especiales en Educación Parvularia. Autismo (2008)", "org": "Mineduc · Educación Especial", "u": "https://especial.mineduc.cl/wp-content/uploads/sites/31/2016/08/GuiaAutismo.pdf" },
+    "tea_paec": { "n": "Lineamientos para la elaboración de planes de acompañamiento emocional y conductual (PAEC) del estudiantado autista, Ley 21.545 (2025)", "org": "Mineduc · Educación Especial", "u": "https://especial.mineduc.cl/wp-content/uploads/sites/31/2025/11/LINEAMIENTOS-PAEC-Ley-Autismo-21.545.pdf" }
+  },
+  "fichas": [
+    { "t": "Dos áreas centrales del autismo", "r": "Minsal describe dos áreas: diferencias en la comunicación y la interacción social, y conductas e intereses restringidos y repetitivos. Las personas autistas son un grupo muy diverso: cada una necesita apoyos distintos, que van del nivel 1 al 3.", "s": [["tea_ot", "cap. 1, pp. 8, 16 y 17"]] },
+    { "t": "Anticipar con apoyos visuales", "r": "Los cambios no previstos y la falta de anticipación generan estrés. Agendas visuales, pictogramas, fotos u objetos reales ayudan a saber qué viene, dónde y en qué orden. Se adaptan a cada estudiante y se introducen de a poco.", "s": [["tea_paec", "pp. 29 a 31, 51 y 52"], ["tea_guia08", "pp. 25 y 28"]] }
+  ],
+  "preguntas": [
+    { "n": 1, "q": "Un estudiante autista se tapa los oídos cada vez que suena el timbre. ¿Qué puede explicar esa reacción?", "o": ["Falta de disciplina", "Una mayor sensibilidad a ciertos sonidos, propia de su procesamiento sensorial", "Que no le gusta la clase que sigue", "Que busca llamar la atención de sus compañeros"], "c": 1, "e": "Algunos niños y niñas autistas son muy sensibles al ruido, la luz o los olores; Minsal describe la hiper o hiporreactividad a estímulos sensoriales.", "s": [["tea_ot", "cap. 1, p. 38"], ["tea_guia08", "p. 9"]] },
+    { "n": 1, "q": "¿Qué forma de dar una instrucción es más adecuada para un estudiante autista?", "o": ["Una explicación larga con varios ejemplos", "Una frase irónica para hacerla más amena", "Una frase corta y concreta, con apoyo visual si lo usa, dándole tiempo para responder", "Repetirla más fuerte si no responde de inmediato"], "c": 2, "e": "La guía Mineduc recomienda lenguaje claro y breve, evitar frases largas o metáforas y esperar su respuesta sin apurarlo.", "s": [["tea_guia08", "pp. 14, 31 y 39"]] },
+    { "n": 2, "q": "El recreo cambia de patio sin aviso y Benjamín, estudiante autista, se angustia. ¿Qué medida preventiva recomiendan los lineamientos Mineduc?", "o": ["Anticipar los cambios por medios de comunicación efectivos, como una secuencia visual, y contar con protocolos para las transiciones", "No decirle nada para que se acostumbre", "Dejarlo en la sala durante todos los recreos", "Pedir a la familia que lo retire cuando haya cambios"], "c": 0, "e": "Los lineamientos señalan los cambios no previstos como estresores y proponen anticipación y protocolos de transición.", "s": [["tea_paec", "pp. 29 a 31"]] },
+    { "n": 2, "q": "Según los lineamientos Mineduc para el PAEC, los elementos sensoriales (por ejemplo, un objeto para apretar) se deben permitir:", "o": ["Solo cuando el estudiante ya está en crisis", "Nunca, porque distraen al curso", "Solo durante el recreo", "De forma preventiva y no solo como reacción"], "c": 3, "e": "El documento indica permitir juguetes o elementos sensoriales de forma preventiva y no reactiva.", "s": [["tea_paec", "p. 31"]] }
+  ],
+  "casos": [
+    { "n": 1, "titulo": "Cambio de sala", "intro": "Mateo, de 5° básico, es autista y su PAEC indica que se le anticipen los cambios con su agenda visual. Hoy su curso tendrá clases en el laboratorio porque están reparando su sala. El laboratorio tiene eco y un extractor ruidoso.", "pasos": [
+      { "q": "A primera hora sabes del cambio de sala. ¿Qué haces?", "o": [
+        { "t": "Avisas al profesor jefe o al equipo PIE para que le anticipen el cambio a Mateo con su agenda visual antes de llegar.", "p": 2, "f": "Bien: anticipar con el medio que el estudiante usa reduce la incertidumbre." },
+        { "t": "Se lo dices tú de palabra cuando lo ves en el pasillo.", "p": 1, "f": "Avisar ayuda, pero sin el apoyo que él usa y sin coordinar con el equipo puede no bastar." },
+        { "t": "No dices nada: ya se adaptará.", "p": 0, "f": "Los cambios no previstos son un estresor frecuente; la anticipación es una medida preventiva clave." }
+      ] },
+      { "q": "Mateo llega a la puerta del laboratorio, se tapa los oídos y no quiere entrar. ¿Cómo actúas?", "o": [
+        { "t": "Le explicas con detalle por qué tiene que entrar igual que sus compañeros.", "p": 1, "f": "La intención es buena, pero las explicaciones largas son difíciles de procesar en un momento de angustia." },
+        { "t": "Le hablas con frases cortas y calmadas, buscas reducir el ruido o un lugar más tranquilo cerca y le das tiempo.", "p": 2, "f": "Bien: lenguaje simple, control del estímulo sensorial y tiempo para responder." },
+        { "t": "Lo tomas del brazo y lo haces entrar.", "p": 0, "f": "Forzarlo aumenta la angustia; el contacto físico no pedido debe evitarse." }
+      ] },
+      { "q": "Mateo se calma y entra a clases. ¿Qué haces después?", "o": [
+        { "t": "Lo anotas como falta por no obedecer.", "p": 0, "f": "No se sanciona una conducta vinculada a su condición; corresponde ajustar los apoyos." },
+        { "t": "Lo comentas de pasada en la sala de profesores.", "p": 1, "f": "Compartir es útil, pero debe llegar al equipo responsable del PAEC por la vía formal." },
+        { "t": "Informas al profesor jefe o al equipo PIE lo ocurrido, para que se considere al revisar el PAEC.", "p": 2, "f": "Bien: el PAEC se revisa y ajusta según lo que vive el estudiante." }
+      ] }
+    ], "claves": ["Anticipar los cambios con el apoyo visual que el estudiante usa.", "Reducir estímulos sensoriales molestos, como ruido y eco.", "Hablar con frases cortas y dar tiempo para responder.", "Informar al equipo para ajustar el PAEC, sin sancionar."], "s": [["tea_paec", "pp. 23, 29 a 34"], ["tea_guia08", "pp. 31 y 39"], ["c586"]] }
+  ],
+  "vf": [
+    { "a": "Las orientaciones técnicas de Minsal de 2025 usan la expresión «persona autista» en lugar de «persona con TEA».", "v": true, "e": "El documento usa «persona autista» y no recomienda «persona con autismo» ni «persona con TEA», por su baja representatividad en la comunidad autista.", "s": [["tea_ot", "cap. 1, pp. 8 y 28"]] },
+    { "a": "Todos los estudiantes autistas necesitan los mismos apoyos.", "v": false, "e": "Minsal describe a las personas autistas como un grupo muy heterogéneo, con distintas necesidades de apoyo.", "s": [["tea_ot", "cap. 1, p. 8"]] },
+    { "a": "Los apoyos visuales pueden ser objetos reales, fotos, dibujos o pictogramas.", "v": true, "e": "Los lineamientos Mineduc mencionan esos formatos y piden adaptarlos a cada estudiante.", "s": [["tea_paec", "pp. 51 y 52"]] },
+    { "a": "Si un estudiante autista no responde de inmediato, conviene repetirle la pregunta varias veces y más rápido.", "v": false, "e": "La guía Mineduc recomienda esperar a que el niño o niña se comunique y no llenar el silencio.", "s": [["tea_guia08", "p. 39"]] },
+    { "a": "Una persona autista puede ser muy sensible o poco sensible a estímulos como ruidos o luces.", "v": true, "e": "Minsal describe la hiper o hiporreactividad a los estímulos sensoriales.", "s": [["tea_ot", "cap. 1, p. 38"], ["tea_paec", "p. 53"]] },
+    { "a": "En un momento de angustia, conviene usar un lenguaje más elaborado para explicarle bien lo que pasa.", "v": false, "e": "Los lineamientos Mineduc piden simplificar el lenguaje en momentos de desafío.", "s": [["tea_paec", "p. 33"]] },
+    { "a": "Para apoyar la relación con compañeros se sugiere empezar con actividades en parejas o grupos pequeños.", "v": true, "e": "La guía Mineduc propone actividades con pocos niños y niñas y un acercamiento gradual.", "s": [["tea_guia08", "p. 37"]] },
+    { "a": "Un estudiante autista siempre entenderá una frase como «estás en las nubes» como una metáfora.", "v": false, "e": "Algunos niños y niñas autistas interpretan literalmente el lenguaje figurado, como las metáforas.", "s": [["tea_guia08", "p. 14"]] }
+  ],
+  "orden": [
+    { "t": "Ordena los pasos para anticipar un cambio de rutina a un estudiante autista.", "pasos": ["Enterarte con tiempo del cambio de horario, sala o actividad", "Avisar al equipo que apoya al estudiante (profesor jefe o PIE)", "Anticiparle el cambio con el apoyo que usa, por ejemplo su agenda visual", "Acompañar la transición en el momento del cambio", "Comentar con el equipo cómo resultó para ajustar los apoyos"], "e": "La anticipación debe ocurrir antes del cambio y con el medio que el estudiante comprende; luego el PAEC se revisa y ajusta.", "s": [["tea_paec", "pp. 23, 30 y 31"]] },
+    { "t": "Ordena cómo dar una instrucción a un estudiante autista.", "pasos": ["Acercarte con calma, sin invadir su espacio", "Decir una frase corta y concreta", "Mostrar el apoyo visual que usa, si lo tiene", "Esperar su respuesta sin llenar el silencio"], "e": "Primero se crea un clima tranquilo, luego se da un mensaje breve apoyado en lo visual y se da tiempo para responder.", "s": [["tea_guia08", "pp. 28, 31 y 39"]] }
+  ]
+}

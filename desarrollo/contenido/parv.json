@@ -1,0 +1,708 @@
+{
+  "fuentes": {
+    "parv_bcep": {
+      "n": "Bases Curriculares de la Educación Parvularia (2018)",
+      "org": "Subsecretaría de Educación Parvularia · Mineduc",
+      "u": "https://parvularia.mineduc.cl/wp-content/uploads/2019/09/Bases_Curriculares_Ed_Parvularia_2018-1.pdf"
+    },
+    "parv_ori_ri": {
+      "n": "Orientaciones para elaborar un Reglamento Interno en Educación Parvularia 2025 (basadas en la Circular 860)",
+      "org": "Subsecretaría de Educación Parvularia · Mineduc",
+      "u": "https://parvularia.mineduc.cl/wp-content/uploads/2021/11/Orientaciones-elaboracion-reglamento-interno.pdf"
+    },
+    "parv_r324": {
+      "n": "Extracto Res. Ex. 324 de 2026: mantiene vigentes las circulares aprobadas por las Res. Ex. 482 y 860 de 2018",
+      "org": "Superintendencia de Educación · Diario Oficial",
+      "u": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/05/07/44443/01/2805316.pdf"
+    },
+    "parv_r651": {
+      "n": "Extracto Res. Ex. 651 de 2026: modifica la Circular 860 en el procedimiento de baja por ausencia injustificada",
+      "org": "Superintendencia de Educación · Diario Oficial",
+      "u": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/07/44568/01/2879515.pdf"
+    },
+    "parv_trans": {
+      "n": "Orientaciones para transiciones educativas en Educación Parvularia (2024)",
+      "org": "Subsecretaría de Educación Parvularia · Mineduc",
+      "u": "https://parvularia.mineduc.cl/wp-content/uploads/2024/05/Orientaciones-para-transiciones-educativas-en-Educacion-Parvularia.pdf"
+    },
+    "parv_famil26": {
+      "n": "Cómo apoyar el proceso de familiarización de niñas y niños 2026",
+      "org": "Subsecretaría de Educación Parvularia · Mineduc",
+      "u": "https://parvularia.mineduc.cl/ingreso-a-jardines-infantiles-2026/"
+    },
+    "parv_junji_ing": {
+      "n": "Junji entrega orientaciones para los primeros días de jardín infantil (2023)",
+      "org": "JUNJI",
+      "u": "https://junji.cl/junji-entrega-orientaciones-para-los-primeros-dias-de-jardin-infantil/"
+    },
+    "parv_chcc_des": {
+      "n": "Desarrollo del niño y la niña",
+      "org": "Chile Crece Contigo",
+      "u": "https://www.crececontigo.gob.cl/tema/desarrollo-del-nino-y-la-nina/"
+    },
+    "parv_chcc_2a3": {
+      "n": "Desarrollo mental: de 2 a 3 años",
+      "org": "Chile Crece Contigo",
+      "u": "https://www.crececontigo.gob.cl/tema/de-2-a-3-anos/"
+    },
+    "parv_chcc_pat": {
+      "n": "Manejo respetuoso de las pataletas",
+      "org": "Chile Crece Contigo",
+      "u": "https://www.crececontigo.gob.cl/tema/manejo-respetuoso-de-las-pataletas/"
+    },
+    "parv_chcc_seg": {
+      "n": "La seguridad infantil",
+      "org": "Chile Crece Contigo",
+      "u": "https://www.crececontigo.gob.cl/tema/la-seguridad-infantil/"
+    },
+    "parv_chcc_les": {
+      "n": "Las lesiones en los niños y en las niñas",
+      "org": "Chile Crece Contigo",
+      "u": "https://www.crececontigo.gob.cl/tema/las-lesiones-en-los-ninos-y-en-las-ninas/"
+    },
+    "parv_chcc_pa": {
+      "n": "Primeros auxilios",
+      "org": "Chile Crece Contigo",
+      "u": "https://www.crececontigo.gob.cl/tema/primeros-auxilios/"
+    }
+  },
+  "fichas": [
+    {
+      "t": "Niveles de educación parvularia",
+      "r": "Las Bases Curriculares organizan tres niveles: Sala Cuna (hacia los 2 años), Medio (hacia los 4) y Transición (hacia los 6). Son referencias flexibles, no plazos rígidos.",
+      "s": [
+        [
+          "parv_bcep",
+          "pp. 41-43"
+        ]
+      ]
+    },
+    {
+      "t": "Cada niño, su ritmo",
+      "r": "El desarrollo abarca lo motor, el lenguaje, el juego y lo socioemocional. Cada niño o niña tiene un ritmo propio y la variación es normal. Los hitos por edad son guías generales.",
+      "s": [
+        [
+          "parv_chcc_des"
+        ]
+      ]
+    },
+    {
+      "t": "Ámbitos y juego",
+      "r": "Las Bases tienen tres ámbitos: Desarrollo Personal y Social, Comunicación Integral, e Interacción y Comprensión del Entorno. El juego es un concepto central y la actividad rectora en el jardín.",
+      "s": [
+        [
+          "parv_bcep",
+          "pp. 26, 32 y 46-94"
+        ]
+      ]
+    },
+    {
+      "t": "Pataletas de 2 a 4 años",
+      "r": "Son frecuentes, normales y esperables, y una forma de comunicar frustración, no de molestar. Ayuda mantener la calma, acompañar y nombrar la emoción. Los gritos y el «tiempo fuera» no ayudan.",
+      "s": [
+        [
+          "parv_chcc_pat"
+        ]
+      ]
+    },
+    {
+      "t": "Supervisión constante",
+      "r": "Los menores de 5 años deben estar vigilados todo el tiempo. Nunca se deja solo a un niño o niña pequeño, y en la muda o el baño se mantiene una mano sobre el bebé.",
+      "s": [
+        [
+          "parv_chcc_seg"
+        ],
+        [
+          "parv_chcc_les"
+        ]
+      ]
+    },
+    {
+      "t": "Accidentes más comunes",
+      "r": "En los más pequeños son más comunes las caídas, las quemaduras y los envenenamientos. Revisa que los juegos sean sólidos, sin bordes filosos y con piso blando, y guarda los productos peligrosos fuera de su alcance.",
+      "s": [
+        [
+          "parv_chcc_les"
+        ],
+        [
+          "parv_chcc_seg"
+        ]
+      ]
+    },
+    {
+      "t": "Rutinas de cuidado",
+      "r": "Alimentación, higiene, sueño y vigilia son oportunidades de aprendizaje y autonomía progresiva. El reglamento interno regula la higiene en la muda, el baño y la alimentación, con énfasis en el lavado de manos.",
+      "s": [
+        [
+          "parv_bcep",
+          "pp. 50-52"
+        ],
+        [
+          "parv_ori_ri",
+          "p. 18"
+        ]
+      ]
+    },
+    {
+      "t": "Conflictos entre párvulos",
+      "r": "Los conflictos entre niños y niñas no dan lugar a medidas disciplinarias. Se usan medidas pedagógicas o formativas: empatía, resolución de conflictos y comprensión de normas. Las sanciones son solo para adultos.",
+      "s": [
+        [
+          "parv_ori_ri",
+          "pp. 22-23"
+        ]
+      ]
+    },
+    {
+      "t": "Familiarización al ingresar",
+      "r": "Cada niño o niña se adapta a su ritmo, con avances y retrocesos. Ayudan una despedida tranquila y breve, un objeto de apego y un breve perfil que la familia entrega al equipo.",
+      "s": [
+        [
+          "parv_famil26"
+        ],
+        [
+          "parv_junji_ing"
+        ]
+      ]
+    },
+    {
+      "t": "Transiciones educativas",
+      "r": "Son hitos de la trayectoria: el ingreso al sistema, el paso entre niveles y el paso a 1° básico. Se acompañan anticipando el cambio, cuidando el vínculo y dialogando con las familias.",
+      "s": [
+        [
+          "parv_trans",
+          "pp. 2-4 y 15-18"
+        ]
+      ]
+    },
+    {
+      "t": "Accidentes y retiros en el reglamento",
+      "r": "El reglamento interno incluye un protocolo de accidentes: cuándo derivar a un centro asistencial y quién avisa a la familia, con contactos de emergencia al día. En retiros anticipados se registra horario, motivo y adulto a cargo.",
+      "s": [
+        [
+          "parv_ori_ri",
+          "pp. 16 y 19-20"
+        ]
+      ]
+    },
+    {
+      "t": "Circular 860 vigente",
+      "r": "La Circular 860 de 2018 de la Superintendencia regula los reglamentos internos de educación parvularia y sigue vigente. En 2026 se modificó su procedimiento de baja por ausencia injustificada.",
+      "s": [
+        [
+          "parv_r324"
+        ],
+        [
+          "parv_r651"
+        ]
+      ]
+    }
+  ],
+  "preguntas": [
+    {
+      "n": 1,
+      "q": "¿Cuántos niveles curriculares tiene la educación parvularia según las Bases Curriculares?",
+      "o": [
+        "Dos",
+        "Cuatro",
+        "Tres",
+        "Seis"
+      ],
+      "c": 2,
+      "e": "Sala Cuna, Medio y Transición.",
+      "s": [
+        [
+          "parv_bcep",
+          "pp. 41-42"
+        ]
+      ]
+    },
+    {
+      "n": 1,
+      "q": "Un niño de 3 años tiene una pataleta en el patio. ¿Qué es lo más adecuado?",
+      "o": [
+        "Gritarle para que se detenga",
+        "Mantener la calma, acompañarlo y nombrar su emoción",
+        "Dejarlo solo a pensar",
+        "Darle todo lo que pide"
+      ],
+      "c": 1,
+      "e": "Una atmósfera tranquila y el acompañamiento le ayudan a recuperar el control.",
+      "s": [
+        [
+          "parv_chcc_pat"
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "q": "Un párvulo muerde a un compañero. Según las orientaciones para el reglamento interno en educación parvularia, ¿qué corresponde?",
+      "o": [
+        "Suspenderlo un día",
+        "Aplicarle una medida disciplinaria escrita",
+        "Cancelar su matrícula",
+        "Usar medidas pedagógicas o formativas, sin sanción"
+      ],
+      "c": 3,
+      "e": "Entre párvulos no hay medidas disciplinarias; las sanciones son solo para adultos.",
+      "s": [
+        [
+          "parv_ori_ri",
+          "pp. 22-23"
+        ]
+      ]
+    },
+    {
+      "n": 1,
+      "q": "Según Chile Crece Contigo, ¿hasta qué edad los niños y niñas deben estar vigilados todo el tiempo?",
+      "o": [
+        "Menores de 5 años",
+        "Hasta los 2 años",
+        "Hasta los 8 años",
+        "Hasta los 10 años"
+      ],
+      "c": 0,
+      "e": "La página indica que los menores de 5 años deben estar vigilados todo el tiempo.",
+      "s": [
+        [
+          "parv_chcc_seg"
+        ]
+      ]
+    },
+    {
+      "n": 1,
+      "q": "Durante la muda de un bebé, ¿qué recomienda Chile Crece Contigo?",
+      "o": [
+        "Dejarlo un momento para buscar pañales",
+        "Mantener una mano sobre el bebé en todo momento",
+        "Pedir a otro niño que lo mire",
+        "Cambiarlo de pie"
+      ],
+      "c": 1,
+      "e": "En la muda, el vestido o el baño se mantiene una mano sobre el bebé.",
+      "s": [
+        [
+          "parv_chcc_les"
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "q": "Según las orientaciones para el reglamento interno en educación parvularia, ¿cómo se administra un medicamento a un párvulo?",
+      "o": [
+        "Con autorización verbal del apoderado",
+        "A criterio del equipo si hay fiebre",
+        "Con receta médica que señale los datos del niño o niña",
+        "Lo decide el inspector/a"
+      ],
+      "c": 2,
+      "e": "Se requiere receta médica con los datos del niño o niña, según lo que regule el reglamento.",
+      "s": [
+        [
+          "parv_ori_ri",
+          "pp. 18-19"
+        ]
+      ]
+    },
+    {
+      "n": 1,
+      "q": "En los primeros días de jardín, ¿qué ayuda al niño o niña?",
+      "o": [
+        "Una despedida tranquila y breve, y un objeto de apego",
+        "Una despedida muy larga",
+        "Prohibir juguetes de la casa",
+        "Que no vaya hasta que deje de llorar"
+      ],
+      "c": 0,
+      "e": "Se recomienda mostrar calma, no extender la despedida y permitir un objeto de apego.",
+      "s": [
+        [
+          "parv_famil26"
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "q": "¿Qué circular de la Superintendencia de Educación regula los reglamentos internos de educación parvularia?",
+      "o": [
+        "Circular 482",
+        "Circular 586",
+        "Circular 1",
+        "Circular 860"
+      ],
+      "c": 3,
+      "e": "La Circular 860 de 2018 sigue vigente; la 482 es para establecimientos escolares.",
+      "s": [
+        [
+          "parv_r324"
+        ],
+        [
+          "parv_ori_ri",
+          "p. 16"
+        ]
+      ]
+    },
+    {
+      "n": 1,
+      "q": "¿Qué lesiones son más comunes en los niños más pequeños?",
+      "o": [
+        "Choques en bicicleta",
+        "Lesiones por deporte competitivo",
+        "Caídas, quemaduras y envenenamientos",
+        "Accidentes laborales"
+      ],
+      "c": 2,
+      "e": "Así lo señala Chile Crece Contigo.",
+      "s": [
+        [
+          "parv_chcc_les"
+        ]
+      ]
+    },
+    {
+      "n": 1,
+      "q": "¿A qué ámbito de las Bases Curriculares pertenece el núcleo Identidad y Autonomía?",
+      "o": [
+        "Desarrollo Personal y Social",
+        "Comunicación Integral",
+        "Interacción y Comprensión del Entorno",
+        "Pensamiento Matemático"
+      ],
+      "c": 0,
+      "e": "Desarrollo Personal y Social incluye Identidad y Autonomía, Convivencia y Ciudadanía, y Corporalidad y Movimiento.",
+      "s": [
+        [
+          "parv_bcep",
+          "pp. 46-59"
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "q": "Un niño de 2 años y medio no presta sus juguetes. Según Chile Crece Contigo, esto es:",
+      "o": [
+        "Una falta que hay que sancionar",
+        "Señal segura de un trastorno",
+        "Motivo para separarlo del grupo",
+        "Esperable: aún no comparte; compartir se aprende con turnos y supervisión"
+      ],
+      "c": 3,
+      "e": "A esa edad aún no comparte ni sigue reglas de juego; el adulto supervisa y enseña a esperar turnos.",
+      "s": [
+        [
+          "parv_chcc_2a3"
+        ]
+      ]
+    }
+  ],
+  "casos": [
+    {
+      "n": 1,
+      "titulo": "Disputa por un juguete",
+      "intro": "En el patio del nivel medio, dos niños de 3 años pelean por un camión. Uno empuja al otro, que cae, llora y tiene un chichón en la frente.",
+      "pasos": [
+        {
+          "q": "¿Qué haces primero?",
+          "o": [
+            {
+              "t": "Te acercas, separas con calma, revisas al niño que cayó y lo acompañas.",
+              "p": 2,
+              "f": "A esta edad el adulto supervisa para que no se hagan daño y atiende primero al lesionado."
+            },
+            {
+              "t": "Les quitas el camión a ambos y sigues con lo que hacías.",
+              "p": 1,
+              "f": "Detienes la pelea, pero no revisas al niño que se golpeó."
+            },
+            {
+              "t": "Retas fuerte al que empujó delante de todos.",
+              "p": 0,
+              "f": "Los gritos no ayudan: el adulto es modelo de cómo manejar las emociones."
+            }
+          ]
+        },
+        {
+          "q": "El niño tiene un chichón, pero está alerta. ¿Qué haces?",
+          "o": [
+            {
+              "t": "Aplicas frío intermitente, observas si sigue consciente y alerta, y avisas a la educadora para activar el protocolo de accidentes.",
+              "p": 2,
+              "f": "Frío intermitente, observación y protocolo, que indica quién avisa a la familia."
+            },
+            {
+              "t": "Aplicas frío, pero no avisas a nadie porque parece leve.",
+              "p": 1,
+              "f": "Todo accidente se informa según el protocolo del reglamento interno."
+            },
+            {
+              "t": "Le das un analgésico para el dolor.",
+              "p": 0,
+              "f": "Los medicamentos solo se dan con receta y según el reglamento; no lo decide el inspector/a."
+            }
+          ]
+        },
+        {
+          "q": "¿Qué haces con el niño que empujó?",
+          "o": [
+            {
+              "t": "Junto a la educadora, nombran lo que sintió, le explican que empujar hace daño y lo ayudan a pedir su turno.",
+              "p": 2,
+              "f": "Es una medida formativa: empatía, resolución de conflictos y comprensión de normas."
+            },
+            {
+              "t": "Lo sientas solo en un rincón a pensar.",
+              "p": 1,
+              "f": "Chile Crece Contigo señala que el «tiempo fuera» no ayuda a manejar las emociones."
+            },
+            {
+              "t": "Le registras una anotación disciplinaria.",
+              "p": 0,
+              "f": "Entre párvulos no se aplican medidas disciplinarias."
+            }
+          ]
+        }
+      ],
+      "claves": [
+        "Supervisar para que no se hagan daño y atender primero al lesionado.",
+        "Golpe en la cabeza: frío intermitente, observar y activar el protocolo.",
+        "Nada de medicamentos sin receta ni protocolo.",
+        "Con párvulos, medidas formativas y no sanciones."
+      ],
+      "s": [
+        [
+          "parv_chcc_2a3"
+        ],
+        [
+          "parv_chcc_pa"
+        ],
+        [
+          "parv_chcc_pat"
+        ],
+        [
+          "parv_ori_ri",
+          "pp. 18-23"
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "titulo": "Marzo en el jardín",
+      "intro": "Es marzo en un jardín con nivel medio. Apoyas la recepción en la entrada y algunos retiros durante la jornada.",
+      "pasos": [
+        {
+          "q": "Una niña llora mucho al separarse de su madre en la entrada. ¿Qué haces?",
+          "o": [
+            {
+              "t": "La recibes con calma, apoyas una despedida tranquila y breve, y le permites quedarse con su peluche.",
+              "p": 2,
+              "f": "Calma, despedida sin extender y objeto de apego favorecen la familiarización."
+            },
+            {
+              "t": "Le pides a la madre que se quede toda la mañana hasta que la niña deje de llorar.",
+              "p": 1,
+              "f": "Un ingreso gradual se acuerda con el equipo; la despedida no conviene alargarla sin necesidad."
+            },
+            {
+              "t": "Le dices a la niña que los niños grandes no lloran.",
+              "p": 0,
+              "f": "El temor es esperable y se acoge con actitud tranquilizadora."
+            }
+          ]
+        },
+        {
+          "q": "A mediodía llega un tío que no conoces a retirar a un niño antes de la hora. ¿Qué haces?",
+          "o": [
+            {
+              "t": "No lo entregas de inmediato: aplicas el procedimiento de retiro del reglamento, consultas a la educadora y la familia, y registras horario, motivo y adulto a cargo.",
+              "p": 2,
+              "f": "El reglamento exige registrar horario, motivo y persona adulta a cargo en los retiros anticipados."
+            },
+            {
+              "t": "Le pides que espere y llamas a la familia, pero no dejas registro del retiro.",
+              "p": 1,
+              "f": "Verificar está bien, pero el retiro debe quedar registrado."
+            },
+            {
+              "t": "Se lo entregas porque dice ser familiar.",
+              "p": 0,
+              "f": "Entregar a un niño sin verificar pone en riesgo su seguridad."
+            }
+          ]
+        },
+        {
+          "q": "La educadora te cuenta que un niño falta hace semanas y la familia no responde. ¿Qué haces?",
+          "o": [
+            {
+              "t": "Informas a la dirección para que el equipo contacte a la familia y aplique el procedimiento del reglamento sobre inasistencias.",
+              "p": 2,
+              "f": "La baja por ausencia injustificada sigue un procedimiento regulado por la Circular 860 y el reglamento."
+            },
+            {
+              "t": "Esperas a ver si vuelve.",
+              "p": 1,
+              "f": "No hacer nada retrasa el contacto con la familia."
+            },
+            {
+              "t": "Le dices a un familiar en la puerta que el niño ya perdió su cupo.",
+              "p": 0,
+              "f": "No le corresponde al inspector/a decidir una baja: hay un procedimiento formal."
+            }
+          ]
+        }
+      ],
+      "claves": [
+        "La familiarización es gradual y a ritmo de cada niño o niña.",
+        "Despedida tranquila y breve, con objeto de apego.",
+        "Retiros anticipados: verificar y registrar horario, motivo y adulto a cargo.",
+        "Las inasistencias prolongadas se derivan a dirección según el reglamento."
+      ],
+      "s": [
+        [
+          "parv_famil26"
+        ],
+        [
+          "parv_ori_ri",
+          "pp. 16-17"
+        ],
+        [
+          "parv_r651"
+        ]
+      ]
+    }
+  ],
+  "vf": [
+    {
+      "a": "Las pataletas entre los 2 y 4 años son frecuentes y esperables.",
+      "v": true,
+      "e": "Chile Crece Contigo las describe como normales y esperables en esa etapa.",
+      "s": [
+        [
+          "parv_chcc_pat"
+        ]
+      ]
+    },
+    {
+      "a": "En educación parvularia se puede aplicar una medida disciplinaria a un párvulo que muerde.",
+      "v": false,
+      "e": "La convivencia entre párvulos no da lugar a medidas disciplinarias.",
+      "s": [
+        [
+          "parv_ori_ri",
+          "p. 22"
+        ]
+      ]
+    },
+    {
+      "a": "Los niveles de las Bases Curriculares son plazos rígidos que cada niño debe cumplir.",
+      "v": false,
+      "e": "Son una referencia que orienta y se aplica con flexibilidad.",
+      "s": [
+        [
+          "parv_bcep",
+          "p. 43"
+        ]
+      ]
+    },
+    {
+      "a": "El «tiempo fuera» y dejar al niño solo a pensar le ayudan a manejar sus emociones.",
+      "v": false,
+      "e": "Chile Crece Contigo recomienda evitarlos y acompañar.",
+      "s": [
+        [
+          "parv_chcc_pat"
+        ]
+      ]
+    },
+    {
+      "a": "Un objeto de apego puede dar seguridad a un niño o niña en sus primeros días de jardín.",
+      "v": true,
+      "e": "Subsecretaría de Educación Parvularia y JUNJI lo recomiendan.",
+      "s": [
+        [
+          "parv_famil26"
+        ],
+        [
+          "parv_junji_ing"
+        ]
+      ]
+    },
+    {
+      "a": "El reglamento interno de un jardín debe incluir un protocolo de actuación ante accidentes de niños y niñas.",
+      "v": true,
+      "e": "Es contenido mínimo, dentro del plan de seguridad.",
+      "s": [
+        [
+          "parv_ori_ri",
+          "p. 19"
+        ]
+      ]
+    },
+    {
+      "a": "El paso de educación parvularia a 1° básico no requiere acompañamiento.",
+      "v": false,
+      "e": "Es una transición clave; el nivel Transición busca favorecer el paso a la educación básica.",
+      "s": [
+        [
+          "parv_trans",
+          "p. 4"
+        ],
+        [
+          "parv_bcep",
+          "p. 42"
+        ]
+      ]
+    },
+    {
+      "a": "Según las Bases Curriculares, el juego es un concepto central en educación parvularia.",
+      "v": true,
+      "e": "Es actividad natural y estrategia pedagógica.",
+      "s": [
+        [
+          "parv_bcep",
+          "p. 32"
+        ]
+      ]
+    }
+  ],
+  "orden": [
+    {
+      "t": "Ordena la respuesta ante la pataleta de un niño de 3 años.",
+      "pasos": [
+        "Cuidar que no se haga daño y mantener la calma",
+        "Acompañarlo con cercanía, con un abrazo o una distracción",
+        "Nombrar la emoción y ofrecerle una alternativa",
+        "Reconocer su esfuerzo cuando logra calmarse",
+        "Conversar después sobre lo ocurrido y otras formas de reaccionar"
+      ],
+      "e": "Primero seguridad y calma; las explicaciones largas se dejan para cuando ya pasó.",
+      "s": [
+        [
+          "parv_chcc_pat"
+        ],
+        [
+          "parv_chcc_2a3"
+        ]
+      ]
+    },
+    {
+      "t": "Ordena la actuación ante un accidente de un párvulo.",
+      "pasos": [
+        "Atender al niño o niña sin moverlo si hay riesgo de lesión",
+        "Avisar a la educadora responsable",
+        "Decidir la derivación a un centro asistencial según el protocolo",
+        "Avisar a la familia con los contactos de emergencia",
+        "Registrar lo ocurrido"
+      ],
+      "e": "Primero la atención; luego el protocolo define derivación y aviso a la familia, y se deja registro.",
+      "s": [
+        [
+          "parv_ori_ri",
+          "pp. 19-20"
+        ],
+        [
+          "parv_chcc_pa"
+        ]
+      ]
+    }
+  ]
+}
